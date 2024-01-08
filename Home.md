@@ -2,5 +2,5 @@
 
 Welcome to the mechatronics systems design course wiki! Click on the lesson from the menu to start learning! The Table of Contents below presents a chronological arrangement of lessons and labs covered throughout this course.
 
-### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Lesson-1:-What-is-Mechatronics-Engineering%3F">Lesson 1: What is Mechatronics Engineering?</a>
+### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Lesson-0:-What-is-Mechatronics-Engineering%3F">Lesson 0: What is Mechatronics Engineering?</a>
 
