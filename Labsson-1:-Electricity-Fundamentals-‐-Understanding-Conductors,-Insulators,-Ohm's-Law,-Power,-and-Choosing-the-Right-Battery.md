@@ -78,7 +78,7 @@ While the **voltage** of the battery is **increased** by this series configurati
 
 **Important safety tip:** Lithium-ion batteries should be charged correctly because improper charging can lead to various safety risks, including overheating, battery damage, and in extreme cases, fires or explosions. It's crucial to use the correct charger and follow the manufacturer's guidelines for charging lithium-ion batteries. Overcharging or using an incompatible charger can cause the battery to become unstable, potentially leading to thermal runaway where the battery overheats and can violently release its stored energy. Additionally, always charge lithium-ion batteries in a safe area away from flammable materials and regularly check for signs of damage or unusual behavior.
 
-- Compare the **capacity (mAh)** of alkaline batterie (AA and AAA) and Lithium-ion batteries. What does a capacity of 1200 mAh mean?  
+- Compare the **capacity (mAh)** of alkaline batteries (AA and AAA) and Lithium-ion batteries. What does a capacity of 1200 mAh mean?  
 
 - How does the **current draw** of a device affect the duration a battery will last, and what happens to the battery's depletion rate when the current draw is higher?
 
