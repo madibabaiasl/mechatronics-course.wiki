@@ -4,3 +4,7 @@ Welcome to the mechatronics systems design course wiki! Click on the lesson from
 
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Lesson-0:-What-is-Mechatronics-Engineering%3F">Lesson 0: What is Mechatronics Engineering?</a>
 
+## <a href="">Module 1: Electricity and Electronics Basics</a>
+### <a href=""> Labsson 1: Electricity Fundamentals ‐ Understanding Conductors, Insulators, Ohm's Law, Power, and Choosing the Right Battery</a>
+
+
