@@ -2,7 +2,7 @@
 
 Electricity, at its core, is all about the **movement of electrons**. These subatomic particles are not just orbiting the nuclei of atoms; they are the key players in the **flow of electric charge**, especially within conductive materials. This **flow of electrons** is what we commonly refer to as **electricity**.
 
-![flow of electricity](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/188c0989-67a7-40c1-88d9-13ad18ee5be5)
+![flow of electricity](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/94086170-42f7-4313-8d20-700a3951ce0a)
 
 These electrons can jump from one atom to another, a process known as electron transfer. This movement is crucial in the **conduction** of electricity in materials. In **conductors**, such as **metals**, electrons move freely and transfer energy, which manifests as **electrical current**. In **insulators**, electrons are tightly bound to their atoms and do not move freely. This lack of free electron movement means that insulators do not conduct electric current well. They are used in electrical systems to prevent unwanted flow of current, providing protection and enhancing safety. Materials like **rubber**, **glass**, and certain **plastics** are common examples of insulators.
 
@@ -43,7 +43,7 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 
 **Resistance** in an electrical circuit can be likened to **friction** in a mechanical system. Just as friction opposes the motion of objects moving across a surface, electrical resistance opposes the flow of electrons through a material. It's a measure of how much a material resists the flow of electric current.
 
-![voltage-current-resistor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/02ec60bc-6765-47cd-afd3-a938d6b704af)
+![voltage-current-resistor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/84d738e9-9fb8-4c66-9199-e99e0c08de2b)
 
 ### Class activity: Voltage, Current, and Batteries 
 - How much is the voltage that pushes the electrons in an AA and AAA battery?
@@ -60,7 +60,7 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 
 <figure>
 <p align="center">
-<img width="290" alt="9v battery casing 6 1 and half v" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/741b02f3-3873-49f4-8c27-bab9ed1f16c3">
+<img width="290" alt="9v battery casing 6 one half v" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1b4633d0-ad1d-49a1-b4fb-4fef2586f78b">
 <figcaption> <p align="center">a 9V battery comprises six AAAA size batteries.</figcaption> </p>
 </p>
 </figure>
@@ -73,7 +73,7 @@ While the **voltage** of the battery is **increased** by this series configurati
 
 <figure>
 <p align="center">
-<img width="199" alt="lithium ion battery" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/a1f6f090-e952-4a24-88bc-8843126a5734">
+<img width="199" alt="lithium ion battery" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/d569a6d5-b657-4bc6-8779-445e04fb68c9">
 <figcaption> <p align="center">a Lithium-ion battery with nominal voltage of about 3.7 V.</figcaption> </p>
 </p>
 </figure>
@@ -96,7 +96,7 @@ Note that the **schematic drawing for a battery** in circuits is as follows:
 
 <figure>
 <p align="center">
-<img width="133" alt="schematic diragram for batteries" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/ccb3f0ad-13ff-4e08-ad78-eca4f746c2c6">
+<img width="133" alt="schematic diragram for batteries" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/d794452a-689b-4840-b5b4-2df96e6bf2e4">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
