@@ -56,7 +56,9 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 
 - The human body can typically feel an electric current above 1 mA, and pain is felt at currents above 5 mA. However, the current needed for serious harm is much higher and usually requires voltages far above what standard batteries can provide. Based on this, discuss why it’s safe to touch the ends of the battery with your fingers.
 
-- 9 v batteries in your kits typically comprise six individual 1.5V cells connected in series. These cells are often similar to the AAAA size, smaller than AAA, and are enclosed within the 9V battery's casing. By connecting these cells **in series**, their individual voltages add up, resulting in a total output of 9 volts. <figure>
+- 9 v batteries in your kits typically comprise six individual 1.5V cells connected in series. These cells are often similar to the AAAA size, smaller than AAA, and are enclosed within the 9V battery's casing. By connecting these cells **in series**, their individual voltages add up, resulting in a total output of 9 volts. 
+
+<figure>
 <p align="center">
 <img width="290" alt="9v battery casing 6 one half v" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1b4633d0-ad1d-49a1-b4fb-4fef2586f78b">
 <figcaption> <p align="center">a 9V battery comprises six AAAA size batteries.</figcaption> </p>
@@ -90,9 +92,7 @@ While the **voltage** of the battery is **increased** by this series configurati
 
 **Important Safety Information for Batteries:** Store batteries in a secure location, ensuring that there are no exposed wires or metal objects that could accidentally short-circuit the battery poles. This can potentially cause a fire. 
 
-Note that the **schematic drawing for a battery** in circuits is as follows:
-
-<figure>
+Note that the **schematic drawing for a battery** in circuits is as follows: <figure>
 <p align="center">
 <img width="133" alt="schematic diragram for batteries" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/d794452a-689b-4840-b5b4-2df96e6bf2e4">
 <figcaption> <p align="center"></figcaption> </p>
