@@ -134,7 +134,7 @@ There are two fundamental types of electricity: **Direct Current (DC)** and **Al
 
 In DC, the electric charge flows in **one direction**. This is in contrast to AC, where the charge **changes direction periodically**. DC typically maintains **a steady voltage level** over time, making it suitable for applications that require a stable and consistent voltage. The most common sources of DC power are **batteries**. Batteries convert chemical energy into electrical energy, providing DC voltage.
 
-**Alternating Current (AC)**, on the other hand, is a form of electric current where the flow of electric charge periodically reverses direction. In AC, the direction of the current flow changes back and forth, usually in a sinusoidal waveform, though it can also be triangular or square in certain applications. 
+**Alternating Current (AC)**, on the other hand, is a form of electric current where the flow of electric charge periodically reverses direction. In AC, the direction of the current flow **changes back and forth**, usually in a **sinusoidal** waveform, though it can also be triangular or square in certain applications. 
 
 ![AC electricity](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/0bb7c94d-9ff7-4eb2-ad90-18328839d470)
 
