@@ -132,7 +132,7 @@ Now let's see what the two fundamental types of electricity are.
  
 There are two fundamental types of electricity: **Direct Current (DC)** and **Alternating Current (AC)**. DC is the unidirectional flow of electric charge (from negative to positive in batteries like the circuits above), often seen in **batteries** and solar cells. On the other hand, AC is characterized by the **periodic reversal of the direction of electron flow**, as commonly used in household power supplies.
 
-In DC, the electric charge flows in **one direction**. This is in contrast to AC, where the charge changes direction periodically. DC typically maintains a steady voltage level over time, making it suitable for applications that require a stable and consistent voltage. The most common sources of DC power are batteries. Batteries convert chemical energy into electrical energy, providing DC voltage.
+In DC, the electric charge flows in **one direction**. This is in contrast to AC, where the charge **changes direction periodically**. DC typically maintains a steady voltage level over time, making it suitable for applications that require a stable and consistent voltage. The most common sources of DC power are batteries. Batteries convert chemical energy into electrical energy, providing DC voltage.
 
 **Interesting Historical Context:** DC was the first type of electrical current to be widely used. Thomas Edison was a major proponent of DC in the early days of electricity distribution, leading to the famous **"War of Currents"** between Edison's DC systems and Nikola Tesla's AC systems. AC eventually became more popular for general power distribution due to its ease of transforming voltages.
 
