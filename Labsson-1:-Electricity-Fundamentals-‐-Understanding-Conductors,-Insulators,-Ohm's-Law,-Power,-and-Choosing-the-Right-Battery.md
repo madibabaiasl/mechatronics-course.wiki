@@ -159,7 +159,7 @@ The **amplitude** is another characteristic of an AC waveform which is its peak 
 
 <figure>
 <p align="center">
-<img width="250" alt="outlet in us" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/06ce227f-a1c9-4d1e-958b-69a70bbe236e">
+<img width="200" alt="outlet in us" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/06ce227f-a1c9-4d1e-958b-69a70bbe236e">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
