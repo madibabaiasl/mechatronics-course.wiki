@@ -1,8 +1,6 @@
 ## Electricity, Conductors and Insulators 
 
-Electricity, at its core, is all about the **movement of electrons**. These subatomic particles are not just orbiting the nuclei of atoms; they are the key players in the **flow of electric charge**, especially within conductive materials. This **flow of electrons** is what we commonly refer to as **electricity**.
-
-![flow of electricity](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/94086170-42f7-4313-8d20-700a3951ce0a)
+Electricity, at its core, is all about the **movement of electrons**. These subatomic particles are not just orbiting the nuclei of atoms; they are the key players in the **flow of electric charge**, especially within conductive materials. This **flow of electrons** is what we commonly refer to as **electricity**. ![flow of electricity](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/94086170-42f7-4313-8d20-700a3951ce0a)
 
 These electrons can jump from one atom to another, a process known as electron transfer. This movement is crucial in the **conduction** of electricity in materials. In **conductors**, such as **metals**, electrons move freely and transfer energy, which manifests as **electrical current**. In **insulators**, electrons are tightly bound to their atoms and do not move freely. This lack of free electron movement means that insulators do not conduct electric current well. They are used in electrical systems to prevent unwanted flow of current, providing protection and enhancing safety. Materials like **rubber**, **glass**, and certain **plastics** are common examples of insulators.
 
