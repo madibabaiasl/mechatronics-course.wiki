@@ -43,6 +43,8 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 
 **Resistance** in an electrical circuit can be likened to **friction** in a mechanical system. Just as friction opposes the motion of objects moving across a surface, electrical resistance opposes the flow of electrons through a material. It's a measure of how much a material resists the flow of electric current.
 
+![voltage-current-resistor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/02ec60bc-6765-47cd-afd3-a938d6b704af)
+
 ### Class activity: Voltage, Current, and Batteries 
 - How much is the voltage that pushes the electrons in an AA and AAA battery?
 
