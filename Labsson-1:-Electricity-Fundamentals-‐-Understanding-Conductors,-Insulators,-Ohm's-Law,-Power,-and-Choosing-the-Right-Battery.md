@@ -115,7 +115,16 @@ In a Direct Current (DC) system, power (P) is calculated as the product of volta
 
 **Example:** Power **dissipated** in a DC circuit, especially in **resistive** components like resistors, often manifests as **heat**. The power dissipated in a resistor can be calculated using $`P = RI^2 \text{ or } P = \frac{V^2}{R}`$, where R is the resistance.
 
-**Class Activity:** Your laptop has a power adapter that specifies an output of say 19 volts and 3.42 amperes. Using this information, calculate the power draw of the laptop in watts. Additionally, discuss how the laptop's power consumption might vary under different usage conditions, such as when it's performing intensive tasks compared to when it's in idle mode.
+**Class Activity:** In the circuit below, calculate the power dissipated by each resistor.
+
+<figure>
+<p align="center">
+<img width="254" alt="power dissipation by each resistor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/6dacd6bd-211a-4e72-8d22-c67850e4b951">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+**Class Activity:** Your laptop has a power adapter that specifies an output of say 19 volts and 3.42 amperes. Using this information, calculate the power draw of the laptop in Watts. Additionally, discuss how the laptop's power consumption might vary under different usage conditions, such as when it's performing intensive tasks compared to when it's in idle mode.
 
 Now let's see what the two fundamental types of electricity are. 
 
