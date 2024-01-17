@@ -103,7 +103,7 @@ Note that the **schematic drawing for a battery** in circuits is as follows:
 
 ### Power in Electrical Systems
 
-In the context of electrical systems, power is defined as the rate at which electrical energy is converted into another form of energy, such as heat, light, or mechanical energy. It is a measure of how much work can be done by the electricity over a certain period of time. The standard unit of electrical power is the watt (W), which is equivalent to one joule per second.
+In the context of electrical systems, power is defined as the **rate at which electrical energy is converted into another form of energy**, such as heat, light, or mechanical energy. It is a measure of how much work can be done by the electricity over a certain period of time. The standard unit of electrical power is the watt (W), which is equivalent to one joule per second.
 
 In a Direct Current (DC) system, power (P) is calculated as the product of voltage (V) and current (I): $`P = VI`$. This equation illustrates that power is directly proportional to both the voltage, which drives the electric charge, and the current, which is the flow of the electric charge.
 
