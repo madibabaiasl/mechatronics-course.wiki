@@ -22,7 +22,7 @@ What about **water**? Is water a conductor or an insulator?
 
 **Safety First:**
 - Wear the safety goggles.
-- **Never** touch the water while the multimeter probe is in water. Note that the multimeter measures resistance by passing a small known current through the component or material being tested and then measuring the voltage across it (Ohm's law). 
+- **Never** touch the water while the multimeter probe is in water. Note that the multimeter measures resistance by passing **a small known current** (from the internal battery) through the component or material being tested and then **measuring the voltage drop** across it (Ohm's law). 
 
 **Now measure Conductivity:**
 - Set the digital multimeter to measure resistance.
