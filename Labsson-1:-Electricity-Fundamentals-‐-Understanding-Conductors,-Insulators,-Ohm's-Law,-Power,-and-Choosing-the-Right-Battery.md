@@ -1,6 +1,8 @@
 ## Electricity, Conductors and Insulators 
 
-Electricity, at its core, is all about the **movement of electrons**. These subatomic particles are not just orbiting the nuclei of atoms; they are the key players in the **flow of electric charge**, especially within conductive materials. This **flow of electrons** is what we commonly refer to as **electricity**. ![flow of electricity](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/94086170-42f7-4313-8d20-700a3951ce0a)
+Electricity, at its core, is all about the **movement of electrons**. These subatomic particles are not just orbiting the nuclei of atoms; they are the key players in the **flow of electric charge**, especially within conductive materials. This **flow of electrons** is what we commonly refer to as **electricity**. 
+
+![flow of electricity](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/94086170-42f7-4313-8d20-700a3951ce0a)
 
 These electrons can jump from one atom to another, a process known as electron transfer. This movement is crucial in the **conduction** of electricity in materials. In **conductors**, such as **metals**, electrons move freely and transfer energy, which manifests as **electrical current**. In **insulators**, electrons are tightly bound to their atoms and do not move freely. This lack of free electron movement means that insulators do not conduct electric current well. They are used in electrical systems to prevent unwanted flow of current, providing protection and enhancing safety. Materials like **rubber**, **glass**, and certain **plastics** are common examples of insulators.
 
@@ -54,9 +56,7 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 
 - The human body can typically feel an electric current above 1 mA, and pain is felt at currents above 5 mA. However, the current needed for serious harm is much higher and usually requires voltages far above what standard batteries can provide. Based on this, discuss why it’s safe to touch the ends of the battery with your fingers.
 
-- 9 v batteries in your kits typically comprise six individual 1.5V cells connected in series. These cells are often similar to the AAAA size, smaller than AAA, and are enclosed within the 9V battery's casing. By connecting these cells **in series**, their individual voltages add up, resulting in a total output of 9 volts.
-
-<figure>
+- 9 v batteries in your kits typically comprise six individual 1.5V cells connected in series. These cells are often similar to the AAAA size, smaller than AAA, and are enclosed within the 9V battery's casing. By connecting these cells **in series**, their individual voltages add up, resulting in a total output of 9 volts. <figure>
 <p align="center">
 <img width="290" alt="9v battery casing 6 one half v" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1b4633d0-ad1d-49a1-b4fb-4fef2586f78b">
 <figcaption> <p align="center">a 9V battery comprises six AAAA size batteries.</figcaption> </p>
