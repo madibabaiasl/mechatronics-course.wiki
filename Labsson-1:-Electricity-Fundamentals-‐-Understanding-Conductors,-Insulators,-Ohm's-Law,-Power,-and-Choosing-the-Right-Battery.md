@@ -109,7 +109,7 @@ In a Direct Current (DC) system, power (P) is calculated as the product of volta
 
 **Example:** If a DC circuit has a voltage of 12 volts and a current of 2 amperes, the power would be $`P = 12V \times 2A = 24W`$. This means the circuit is **consuming** or **delivering** 24 watts of power. 
 
-**Example:** The power in a DC circuit indicates the rate at which energy is used or supplied. For example, a battery discharging at a rate of 24 watts is supplying energy to the circuit at that rate. Consider a 24W device that is powered by a 12V battery with a capacity of 24 ampere-hours (Ah). Based on these specifications, calculate how long the device could theoretically run on a full charge. Show your work in your calculation.
+**Example:** The power in a DC circuit indicates the rate at which **energy is used or supplied**. For example, a battery **discharging** at a rate of 24 watts is **supplying** energy to the circuit at that rate. Consider a 24W device that is powered by a 12V battery with a capacity of 24 ampere-hours (Ah). Based on these specifications, calculate how long the device could theoretically run on a full charge. Show your work in your calculation.
 
 **Example:** Power dissipated in a DC circuit, especially in resistive components like resistors, often manifests as heat. The power dissipated in a resistor can be calculated using $`P = RI^2 \text{ or } P = \frac{V^2}{R}`$, where R is the resistance.
 
