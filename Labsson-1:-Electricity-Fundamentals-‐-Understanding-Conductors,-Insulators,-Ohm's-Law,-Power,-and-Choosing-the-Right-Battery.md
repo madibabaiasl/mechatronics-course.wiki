@@ -67,7 +67,7 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 
 While the **voltage** of the battery is **increased** by this series configuration, the **capacity** (the amount of charge the battery can store) remains **the same** as that of an individual cell. Hence, 9V batteries typically have a **lower capacity** than AA or AAA batteries. By this explanation, what application do you think $`9V`$ batteries are suitable for?  
 
-- A car battery is a 12 V battery but why **short-circuiting** the poles of the car battery can be **dangerous**? What do you conclude?
+- A car battery is a 12 V battery (which is not a high voltage) but why **short-circuiting** the poles of the car battery can be **dangerous**? What do you conclude?
 
 - Another battery type commonly used is **Lithium-ion** batteries. Lithium-ion batteries typically have a **higher voltage per cell** compared to alkaline batteries. A single lithium-ion cell has a nominal voltage of about 3.7 volts. They can store more energy for their size or weight than most other types of batteries. Based on this information, where do you think they are most suitable to be used? Why are AA and AAA batteries not suitable for these applications? 
 
