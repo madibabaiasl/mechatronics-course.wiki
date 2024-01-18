@@ -90,7 +90,7 @@ While the **voltage** of the battery is **increased** by this series configurati
 
 - Based on what you have learned thus far, summarize **how to choose the best battery** for a specific application. What are the **two important factors** that you should consider when choosing a battery for your application?  
 
-**Important Safety Information for Batteries:** Store batteries in a secure location, ensuring that there are no exposed wires or metal objects that could accidentally short-circuit the battery poles. This can potentially cause a fire. <img width="133" alt="schematic diragram for batteries" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/d794452a-689b-4840-b5b4-2df96e6bf2e4">
+**Important Safety Information for Batteries:** Store batteries in a secure location, ensuring that there are no exposed wires or metal objects that could accidentally short-circuit the battery poles. This can potentially cause a fire.
 
 Note that the **schematic drawing for a battery** in circuits is as follows: 
 
