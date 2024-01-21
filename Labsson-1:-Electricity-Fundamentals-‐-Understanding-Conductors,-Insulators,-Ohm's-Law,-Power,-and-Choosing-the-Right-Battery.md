@@ -213,4 +213,4 @@ Compiled PDF file:
 
 Working with Latex is very easy (try it as a challenge). For those who want to try, what you need to do is first go to https://www.overleaf.com/ and sign up. Upload this zip file to a new project and start writing! Latex can be daunting at first but you will love it later. 
 
-Good Luck
+Good Luck!
