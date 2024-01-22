@@ -263,15 +263,25 @@ A potentiometer consists of a **resistive element**, typically a **carbon** or *
 </p>
 </figure>
 
-The schematic diagram is:
+The **schematic diagram** of a potentiometer is:
 
+<figure>
+<p align="center">
 <img width="234" alt="pot schematic diagram" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/d7a3e40b-109b-4b94-aef5-effe9ec32585">
+<figcaption> <p align="center"</figcaption> </p>
+</p>
+</figure>
 
-As the wiper moves along the resistive material, it varies the resistance between the wiper and each end of the resistor. This allows control over the current flow or voltage output.
+As the **wiper moves along the resistive material**, it **varies the resistance** between the **wiper** and **each end of the resistor**. This allows **control** over the **current flow** or **voltage output**.
 
 For example if the wiper is in this position:
 
-![IMG_2737](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/55c603b9-a352-4d1e-88b8-865b1698442b)
+<figure>
+<p align="center">
+<img width="202" alt="pot in a certain position" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/4f3e13d6-e3cc-4ddf-82f8-f47f02bfe73b">
+<figcaption> <p align="center"</figcaption> </p>
+</p>
+</figure>
 
 Then the resistance between the middle pin and the left pin is lower than the resistance between the middle pin and the right pin because you guessed it right there is less resistive material. The resistance between two outer pins is the max resistance and it is equal to the value of the pot. 
 
