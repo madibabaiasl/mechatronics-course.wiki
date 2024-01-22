@@ -225,6 +225,27 @@ Resistors come with various ratings that determine their suitability for differe
 </p>
 </figure>
 
+The voltage drop across the resistor will be 2 V. Neither of the voltage or current is high, but let's calculate the power:
+
+$`P = VI = 2V\times 0.2A = 0.4 W`$ 
+
+This power is larger than the 0.25 W rating which will lead to burning out the 1/4 W resistor. 
+
+Note: The **wattage rating** of a resistor determines its **size**; **higher wattage** resistors are **larger** to provide more surface area for efficient heat dissipation.
+
+<figure>
+<p align="center">
+<img width="600" alt="resistors with different wattages" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/29fc1302-f23a-4397-8e98-b985bee7fea0">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+
+
+
+
+
 
 
 3. **Temperature Coefficient:** This rating indicates how much the **resistance value changes** with **temperature**, usually expressed in **parts per million per degree Celsius** (ppm/°C). A **lower coefficient** is preferable for applications requiring stable resistance across temperature variations. Parts per million here refers to **very small change in resistance** relative to the resistor's **total resistance**. As an example, if you have a 1,000-ohm resistor with a temperature coefficient of 25 ppm/°C, and the temperature increases by 1°C, the resistance would change by 0.025 ohms (25 parts per million of 1,000 ohms).
@@ -241,16 +262,11 @@ https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
 
 
+ 
 
-Example: 
 
-<img width="310" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/aa7e4328-e51b-48d2-8896-0642312a18f8">
 
-This will be 2 V drop across that resistor. Not alot of voltage or currrent. But calculate the power:
 
-P = 0.4 Watts --> bigger than 0.25 Watts --> this will burn out a 1/4 Watt resistor 
-
-The bigger the wattage, the bigger the resistor because it needs more surface area to dissipate the heat:
 
 <img width="313" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/0f6a9552-4a9f-418c-be40-9fcb5aafa579">
 
