@@ -235,7 +235,7 @@ Note: The **wattage rating** of a resistor determines its **size**; **higher wat
 
 <figure>
 <p align="center">
-<img width="600" alt="resistors with different wattages" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/29fc1302-f23a-4397-8e98-b985bee7fea0">
+<img width="400" alt="resistors with different wattages" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/29fc1302-f23a-4397-8e98-b985bee7fea0">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
