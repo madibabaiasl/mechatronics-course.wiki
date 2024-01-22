@@ -295,20 +295,19 @@ In **linear Potentiometers**, the resistance changes **linearly** with the movem
 
 **Class activity: Control the brightness of an LED using a pot**
 
-- Use an LED, a 1kΩ potentiometer, a power supply (set it to 4 V), and connecting wires to make an LED dimmer. Connect the potentiometer and the fixed resistor in series with an LED. Apply 4 V voltage to the circuit. Adjust the potentiometer and observe the change in LED brightness.
+- Use an LED, a 1kΩ potentiometer, a power supply (set it to 4 V), and connecting wires to make an LED dimmer. Connect the potentiometer and the fixed resistor in series with an LED. Apply 4 V voltage to the circuit. Adjust the potentiometer and observe the change in LED brightness. Here is the schematics of the circuit:
 
 <figure>
 <p align="center">
-<img width="406" alt="controlling LED brightess with Pot" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/cb40f39e-1f27-45da-b3d3-b02cecdb9528">
+<img width="406" alt="controlling LED brightess with Pot 2" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/e4824173-a66e-4a36-972e-6785446dfdf7">
 <figcaption> <p align="center"</figcaption> </p>
 </p>
 </figure>
 
 
 
-![IMG_2736](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/cf684555-0874-4815-88d0-85d60b259d0a)
+Note that in practice, we also use another fixed resistor to protect the LED from over current but for the sake of this activity, we used just a potentiometer. 
 
-![IMG_2735](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/cebd1c3d-6431-42bb-909d-f4bd48c83cc5)
 
 
 ## Guidelines for lab report
