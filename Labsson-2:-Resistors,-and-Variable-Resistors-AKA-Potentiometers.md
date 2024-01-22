@@ -252,11 +252,16 @@ https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
 ## Variable Resistors (Potentiometers or Pots)
 
-Variable resistors are components whose resistance can be adjusted within a certain range. You built one yourself in the warm-up activity. The most common type is the potentiometer, often referred to simply as a "pot." Potentiometers find applications in controlling electrical devices where adjustments of current or voltage are needed.
+Variable resistors are components whose resistance can be adjusted within a **certain range**. You built one yourself in the warm-up activity. The most common type is the **potentiometer**, often referred to simply as a "pot." Potentiometers find applications in controlling electrical devices where **adjustments** of **current** or **voltage** are needed.
 
-A potentiometer consists of a resistive element, typically a carbon or metal film, and a movable wiper. The wiper slides over the resistive element, changing the effective resistance.
+A potentiometer consists of a **resistive element**, typically a **carbon** or **metal film**, and a **movable wiper**. The wiper slides over the resistive element, changing the effective resistance.
 
-![image](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/3f8f9f24-2472-4e32-acb6-831182167f33)
+<figure>
+<p align="center">
+<img width="400" alt="potentiometer cross section" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/dbcf5f7b-6fdb-457c-b0d4-228a03ee25f5">
+<figcaption> <p align="center">Photo credit: www.electronicshub.org</figcaption> </p>
+</p>
+</figure>
 
 The schematic diagram is:
 
