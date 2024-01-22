@@ -123,7 +123,7 @@ Note that a **schematic drawing** for a **fixed resistor** is as follows:
 
 <figure>
 <p align="center">
-<img width="255" alt="schematic diagram resistance" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/e84eb0e0-3ec0-4bff-9029-f41542820be9">
+<img width="255" alt="schematic diagram resistance" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/d6c30978-9dcb-4e1a-a48f-331424facf68">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
@@ -140,7 +140,7 @@ In a series circuit, resistors are connected end-to-end, so the **same current**
 
 <figure>
 <p align="center">
-<img width="409" alt="resistors in series" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/f6812901-018e-4285-971a-61d19d7a392f">
+<img width="409" alt="resistors in series" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/fdd17cee-9e84-4bae-ae88-c1bfd2279d9c">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
@@ -159,29 +159,24 @@ The **voltage drop** across each resistor in series is different and **depends o
 
 ### Parallel Resistors
 
-In a parallel circuit, resistors are connected across the same two points, and each resistor has the same voltage across it ($`V_{source} = V_1 = V_2 = .... = V_n`$).
+In a parallel circuit, resistors are connected across the same two points, and each resistor has the **same voltage** across it ($`V_{source} = V_1 = V_2 = .... = V_n`$).
 
 <figure>
 <p align="center">
-<img width="371" alt="resistors in parallel" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/057651f6-540a-44b2-b8b7-63d209f062c1">
+<img width="371" alt="resistors in parallel" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/ce8afb3d-0ff3-466e-aa12-a0f70b799882">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
 
-The total resistance in a parallel circuit is found by taking the reciprocal of the sum of the reciprocals of each individual resistance. For resistors $`R_1, R_2, R_3, ..., R_n`$ in parallel, it is given by:
+The total resistance in a parallel circuit is found by taking the **reciprocal** of the sum of the reciprocals of each individual resistance. For resistors $`R_1, R_2, R_3, ..., R_n`$ in parallel, it is given by:
 
 $`\frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + ... + \frac{1}{R_n}`$
 
-The total current entering the parallel combination (total current drawn) is equal to the sum of the currents through each resistor (drawn by each resistor) ($`I_{total} = I_1 + I_2 + .... + I_n`$). Ohm's Law applies to each resistor individually.
+The **total current** entering the parallel combination (total current drawn) is equal to the **sum of the currents** through each resistor (drawn by each resistor) ($`I_{total} = I_1 + I_2 + .... + I_n`$). Ohm's Law applies to each resistor individually.
 
 **Class Activity:** Parallel resistors
+
 - Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in parallel in Tinkercad and read the resulting resistance using a multimeter. Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.
-
-_For me: 1/R = 1/1000 + 1/2000 then R = 666.6 ohm _
-
-_photo for me:_
-
-<img width="572" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/125b1751-0d43-44d9-ab34-8adc2d9c0f8d">
 
 - Connect the resistors to a power supply of 5 V and calculate and verify the current passing through the combination of two resistors. Now calculate and verify the current passing through each resistor. What do you observe? 
 
