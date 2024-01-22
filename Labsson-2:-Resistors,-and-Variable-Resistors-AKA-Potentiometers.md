@@ -206,7 +206,8 @@ To measure the current, you need to **connect the multimeter in series with the 
 -  Always **turn off the multimeter** after use to **conserve battery life** and prevent accidental damage to the multimeter or the circuit you're testing. 
 
 **End of the note about measuring the current using the multimeter**
----
+
+--
 
 - Suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do?
 
