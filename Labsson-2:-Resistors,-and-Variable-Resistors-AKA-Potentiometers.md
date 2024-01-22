@@ -104,7 +104,9 @@ These offer **higher precision** with an additional digit for resistance value. 
 
 - The **first Three Bands** indicate the first **three digits** of the resistance value.
 - The **fourth Band** (Multiplier) functions like the third band in 3 and 4-band resistors.
-- The **fifth Band** (Tolerance) is the same as the fourth band in 4-band resistors, providing the **tolerance** value. The tolerance band here **can be any of the eligible colors** and **not just gold or silver**. For example, if the fifth band is brown, then the actual resistance is within ±1% of the value 
+- The **fifth Band** (Tolerance) is the same as the fourth band in 4-band resistors, providing the **tolerance** value. The tolerance band here **can be any of the eligible colors** and **not just gold or silver**. For example, if the fifth band is brown, then the actual resistance is within ±1% of the value. You can extract the tolerance value for different colors from the color code chart below:
+
+https://www.codrey.com/tools/resistor-color-code-calculator/ 
 
 In 5-Band Resistors, you maybe confused about which end to read the value because the **5th band can be any color**. There is no straightforward way to solve this but you can look at the manufacturer's information or even better **measure it using your multimeter**. 
 
@@ -117,7 +119,7 @@ In 5-Band Resistors, you maybe confused about which end to read the value becaus
 </p>
 </figure>
 
-A schematic drawing for a fixed resistor is as follows:
+Note that a **schematic drawing** for a **fixed resistor** is as follows:
 
 <figure>
 <p align="center">
@@ -126,15 +128,15 @@ A schematic drawing for a fixed resistor is as follows:
 </p>
 </figure>
 
-**Class activity:** Calculate the resistance value of some of the resistors in your kit using the color code chart and verify that using a multimeter. 
+**Class activity:** Calculate the **resistance value** of some of the resistors in your kit using the **color code chart** and **verify** that using your **multimeter**. 
 
 ## Series and Parallel Resistors
 
-Resistors can be connected in a circuit in two ways: in series or in parallel. Each configuration has its own characteristics and rules for calculating the total resistance.
+Resistors can be connected in a circuit in two ways: in **series** or in **parallel**. Each configuration has its own characteristics and rules for calculating the total resistance.
 
 ### Series Resistors
 
-In a series circuit, resistors are connected end-to-end, so the same current flows through each resistor. 
+In a series circuit, resistors are connected end-to-end, so the **same current** flows through each resistor. 
 
 <figure>
 <p align="center">
@@ -143,20 +145,17 @@ In a series circuit, resistors are connected end-to-end, so the same current flo
 </p>
 </figure>
 
-The total resistance in a series circuit is the sum of all individual resistances. If you have resistors $`R_1, R_2, R_3, ..., R_n`$ connected in series, the total resistance ($`R_{total}`$) is given by:
+The **total resistance** in a series circuit is the **sum of all individual resistances**. If you have resistors $`R_1, R_2, R_3, ..., R_n`$ connected in series, the total resistance ($`R_{total}`$) is given by:
 
 $`R_{total} = R_1 + R_2 + R_3 + ... + R_n`$
 
-The voltage drop across each resistor in series is different and depends on its resistance. According to Ohm's Law, V = RI, where V is voltage, I is current, and R is resistance. The same current flows through each resistor in a series circuit.
+The **voltage drop** across each resistor in series is different and **depends on its resistance**. According to Ohm's Law, V = RI, where V is voltage, I is current, and R is resistance. The **same current** flows through each resistor in a series circuit.
 
 **Class Activity:** Series resistors
-- Simulate two resistors of the values of $`1k\Omega`$ and $`$`2k\Omega`$`$ in series in Tinkercad and read the resulting resistance using a multimeter. Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well. 
 
-_For me: it is 3 kohm_
+- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in series in Tinkercad and read the resulting resistance using a multimeter. Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well. 
  
-- Connect the resistors to a power supply of 5 V and calculate and verify the voltage drop by each resistor. What do you observe? 
-
-_For me: i = 5/3kohm = 1.66 mA then V1 = 1kohm*1.66 mA = 1.66 v and V2 = 2*1.66 = 3.33 v and then V1+V2 = 5_
+- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe? 
 
 ### Parallel Resistors
 
