@@ -185,17 +185,14 @@ To measure the current, you need to **connect the multimeter in series with the 
 
 **Important Notes:** 
 
-- Be aware of the current rating of the circuit and ensure your multimeter can handle it. Exceeding the current rating of the multimeter can lead to blowing a fuse or damaging the multimeter. If unsure about the current, start with the highest current setting and then move to lower settings as needed.
-- Never try to measure current directly across a power source like a battery or a power supply; this will create a direct short and could damage the multimeter or cause injury.
--  Always turn off the multimeter after use to conserve battery life and prevent accidental damage to the multimeter or the circuit you're testing. 
+- Be aware of the **current rating of the circuit** and **ensure** your multimeter can handle it. **Exceeding the current rating of the multimeter can lead to blowing a fuse or damaging the multimeter**. If unsure about the current, start with the **highest current setting** and **then move to lower settings** as needed.
+- **Never try to measure current directly across a power source like a battery or a power supply**; this **will create a direct short** and could damage the multimeter or cause injury.
+-  Always **turn off the multimeter** after use to **conserve battery life** and prevent accidental damage to the multimeter or the circuit you're testing. 
 
 **End of the note about measuring the current using the multimeter**
 
-- suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do?
+- Suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do?
  
-answer for me:
-<img width="736" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/0ff83e66-deb3-46d9-983e-a696cd70e88a">
-
 Class Activity:
 
 Consider the following circuit:
