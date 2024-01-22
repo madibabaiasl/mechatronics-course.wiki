@@ -100,17 +100,22 @@ These are **more common** and include a **tolerance band**. To read their value,
 
 ### 5-Band Resistors (precision resistors)
 
-These offer higher precision with an additional digit for resistance value. This is how you can read their values:
+These offer **higher precision** with an additional digit for resistance value. This is how you can read their values:
 
-- The first Three Bands indicate the first three digits of the resistance value.
-- The fourth Band (Multiplier) functions like the third band in 3 and 4-band resistors.
-- The fifth Band (Tolerance) is the same as the fourth band in 4-band resistors, providing the tolerance value. The tolerance band here can be any of the eligible colors and not just gold or silver. For example, if the fifth band is brown, then the actual resistance is within ±1% of the value 
+- The **first Three Bands** indicate the first **three digits** of the resistance value.
+- The **fourth Band** (Multiplier) functions like the third band in 3 and 4-band resistors.
+- The **fifth Band** (Tolerance) is the same as the fourth band in 4-band resistors, providing the **tolerance** value. The tolerance band here **can be any of the eligible colors** and **not just gold or silver**. For example, if the fifth band is brown, then the actual resistance is within ±1% of the value 
 
-In 5-Band Resistors, you maybe confused about which end to read the value because the 5th band can be any color. There is no straightforward to solve this but looking at the manufacturer's information or even better measuring it using your multimeter. 
+In 5-Band Resistors, you maybe confused about which end to read the value because the **5th band can be any color**. There is no straightforward way to solve this but you can look at the manufacturer's information or even better **measure it using your multimeter**. 
 
-**Example:** Find the resistance value of a resistor with bands of red, violet, brown, and gold.  
+**Example:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance. 
 
-_FOR ME: 270Ω with a tolerance of ±5%.this means that the resistor value is between 256.5 and 283.5 ohm_
+<figure>
+<p align="center">
+<img width="364" alt="precision resistor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/245ca08c-537c-46f6-ae9a-e7d2a7559a31">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 A schematic drawing for a fixed resistor is as follows:
 
