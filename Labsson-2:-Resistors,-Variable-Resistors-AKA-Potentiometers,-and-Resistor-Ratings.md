@@ -36,7 +36,7 @@ On either side of the terminal strips are usually one or two columns of holes, r
 
 - Play around with different values of the resistor. What happens when the value of the resistor is too low say $`1\Omega`$? 
 
-**Make sure to take screenshots and take notes as they will be helpful for writing the lab report. **
+**Make sure to take screenshots and take notes as they will be helpful for writing the lab report.**
 
 ## Warm-Up Activity #2: Make your own variable resistor using pencil lead
 
