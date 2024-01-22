@@ -151,11 +151,58 @@ $`R_{total} = R_1 + R_2 + R_3 + ... + R_n`$
 
 The **voltage drop** across each resistor in series is different and **depends on its resistance**. According to Ohm's Law, V = RI, where V is voltage, I is current, and R is resistance. The **same current** flows through each resistor in a series circuit.
 
-**Class Activity:** Series resistors
+**Class Activity: Series resistors**
 
 - Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in series in Tinkercad and read the resulting resistance using a multimeter. Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well. 
  
-- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe? 
+- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe?
+
+**Class Activity: Voltage Divider**
+
+Consider the following circuit:
+
+<figure>
+<p align="center">
+<img width="551" alt="voltage divider" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1ef15376-3315-4b3f-bdc2-adca3cdd8855">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+
+<img width="276" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/3421d58c-538a-425b-b044-495d4ff75237">
+
+The power source supplies 15 v but we want the max voltage going to the computer to be 3.3 v. This means we should drop 3.3 v across the second resistor
+
+<img width="282" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/5a55d5b5-43be-4fa5-bf8d-c9ed39f5c6fa">
+
+We get a 10k resistor (a nice high resistor) there and based on current we can find the value of the second resistor:
+
+<img width="283" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/7d4cf105-d602-4437-93bc-ac1b5e3727b9">
+
+This circuit is called a voltage divider where we divided the incoming voltage into usable pieces. We can also replace the two resistors with a pot:
+
+<img width="327" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/0162e781-d9f6-41fe-a972-784a00eb54bc">
+
+And control voltage by changing the wiper. If the wiper goes to right (negative side of the battery), the voltage in the middle pin is zero and the other side 15 v. So we can control the voltage by changing the position of the wiper. 
+
+For this circuit:
+
+<img width="292" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/38a10fac-e0db-46e1-a55f-6d013f6a9282">
+
+If the wiper is on the above side --> the pot value is max = 10k so the voltage measured in the middle will be 5 v:
+
+<img width="520" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/dfb9325b-4534-44ca-9103-ba0a5c8e4c76">
+
+If we turn the pot half way, it is now a 5k resistor
+
+<img width="336" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/851d698a-b317-4b8d-af3e-968b10ddab4c">
+
+If we turn the wiper all the way to the left --> it will now be 0 ohms --> the voltage will be 10 v
+
+<img width="286" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/4032f219-1908-4209-8637-818469c42612">
+
+Here we made a variable reference voltage that we can adjust.  
 
 ### Parallel Resistors
 
@@ -193,43 +240,7 @@ To measure the current, you need to **connect the multimeter in series with the 
 
 - Suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do?
  
-Class Activity:
 
-Consider the following circuit:
-
-<img width="276" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/3421d58c-538a-425b-b044-495d4ff75237">
-
-The power source supplies 15 v but we want the max voltage going to the computer to be 3.3 v. This means we should drop 3.3 v across the second resistor
-
-<img width="282" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/5a55d5b5-43be-4fa5-bf8d-c9ed39f5c6fa">
-
-We get a 10k resistor (a nice high resistor) there and based on current we can find the value of the second resistor:
-
-<img width="283" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/7d4cf105-d602-4437-93bc-ac1b5e3727b9">
-
-This circuit is called a voltage divider where we divided the incoming voltage into usable pieces. We can also replace the two resistors with a pot:
-
-<img width="327" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/0162e781-d9f6-41fe-a972-784a00eb54bc">
-
-And control voltage by changing the wiper. If the wiper goes to right (negative side of the battery), the voltage in the middle pin is zero and the other side 15 v. So we can control the voltage by changing the position of the wiper. 
-
-For this circuit:
-
-<img width="292" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/38a10fac-e0db-46e1-a55f-6d013f6a9282">
-
-If the wiper is on the above side --> the pot value is max = 10k so the voltage measured in the middle will be 5 v:
-
-<img width="520" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/dfb9325b-4534-44ca-9103-ba0a5c8e4c76">
-
-If we turn the pot half way, it is now a 5k resistor
-
-<img width="336" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/851d698a-b317-4b8d-af3e-968b10ddab4c">
-
-If we turn the wiper all the way to the left --> it will now be 0 ohms --> the voltage will be 10 v
-
-<img width="286" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/4032f219-1908-4209-8637-818469c42612">
-
-Here we made a variable reference voltage that we can adjust. 
 
 ---
 
