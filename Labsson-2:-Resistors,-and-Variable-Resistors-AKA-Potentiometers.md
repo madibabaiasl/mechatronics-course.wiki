@@ -305,28 +305,4 @@ In **linear Potentiometers**, the resistance changes **linearly** with the movem
 ## Guidelines for lab report
 - give the max number of pages
 
- We can also replace the two resistors with a pot:
-
-<img width="327" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/0162e781-d9f6-41fe-a972-784a00eb54bc">
-
-And control voltage by changing the wiper. If the wiper goes to right (negative side of the battery), the voltage in the middle pin is zero and the other side 15 v. So we can control the voltage by changing the position of the wiper. 
-
-For this circuit:
-
-<img width="292" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/38a10fac-e0db-46e1-a55f-6d013f6a9282">
-
-If the wiper is on the above side --> the pot value is max = 10k so the voltage measured in the middle will be 5 v:
-
-<img width="520" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/dfb9325b-4534-44ca-9103-ba0a5c8e4c76">
-
-If we turn the pot half way, it is now a 5k resistor
-
-<img width="336" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/851d698a-b317-4b8d-af3e-968b10ddab4c">
-
-If we turn the wiper all the way to the left --> it will now be 0 ohms --> the voltage will be 10 v
-
-<img width="286" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/4032f219-1908-4209-8637-818469c42612">
-
-Here we made a variable reference voltage that we can adjust. 
-
-pot
+ 
