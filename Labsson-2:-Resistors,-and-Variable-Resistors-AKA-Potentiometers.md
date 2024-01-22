@@ -283,25 +283,17 @@ For example if the wiper is in this position:
 </p>
 </figure>
 
-Then the resistance between the middle pin and the left pin is lower than the resistance between the middle pin and the right pin because you guessed it right there is less resistive material. The resistance between two outer pins is the max resistance and it is equal to the value of the pot. 
+Then the **resistance between the middle pin and the left pin** is **lower** than the **resistance between the middle pin and the right pin** because you guessed it right there is **less resistive material**. The **resistance between two outer pins** is the **max resistance** and it is **equal to the value of the pot**. 
 
-In linear Potentiometers, the resistance changes linearly with the movement of the wiper, and Logarithmic Potentiometers change resistance logarithmically, often used in audio for volume control as the human ear perceives sound logarithmically. For example, if you have a 10kΩ linear potentiometer and the wiper is at the midway point, the resistance from one terminal to the wiper and from the wiper to the other terminal is 5kΩ each. Ohm's Law (V = IR) is still valid here. 
+In **linear Potentiometers**, the resistance changes **linearly** with the movement of the wiper, and **logarithmic Potentiometers** change resistance **logarithmically**, often used in **audio for volume control** as the human ear perceives sound logarithmically. For example, if you have a 10kΩ linear potentiometer and the wiper is at the midway point, the resistance from one terminal to the wiper and from the wiper to the other terminal is 5kΩ each. **Ohm's Law** (V = IR) is still **valid** here. 
 
-**Class activity:** Exploring Potentiometer Behavior
+**Class activity: Exploring Potentiometer Behavior**
 
 - Get a known potentiometer and first measure the resistance between the outer terminals. How much is it and why?
-
-_For me: it should be the max resistance of the pot since you now have the whole resistive element in between probes. _
-
 - Put the wiper in the middle terminal and measure the resistance between the middle terminal and each terminal. How much is it and why?
-
-_for me: it should be 0 as the wiper is connected to the conductive material directly. _
-
 - Now turn the wiper half way and measure the resistance between the middle terminal and each of the outer terminals. How much is it and why? 
 
-_for me: it should be half the max resistance as the wiper has now a connection with half of the resistive element. _
-
-**Class activity:** Control the brightness of an LED using a pot
+**Class activity: Control the brightness of an LED using a pot**
 
 - Use an LED, a 1kΩ potentiometer, a power supply (set it to 4 V), and connecting wires to make an LED dimmer. Connect the potentiometer and the fixed resistor in series with an LED. Apply 4 V voltage to the circuit. Adjust the potentiometer and observe the change in LED brightness.
 
