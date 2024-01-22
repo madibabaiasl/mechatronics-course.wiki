@@ -240,14 +240,6 @@ Note: The **wattage rating** of a resistor determines its **size**; **higher wat
 </p>
 </figure>
 
-
-
-
-
-
-
-
-
 3. **Temperature Coefficient:** This rating indicates how much the **resistance value changes** with **temperature**, usually expressed in **parts per million per degree Celsius** (ppm/°C). A **lower coefficient** is preferable for applications requiring stable resistance across temperature variations. Parts per million here refers to **very small change in resistance** relative to the resistor's **total resistance**. As an example, if you have a 1,000-ohm resistor with a temperature coefficient of 25 ppm/°C, and the temperature increases by 1°C, the resistance would change by 0.025 ohms (25 parts per million of 1,000 ohms).
 
 4. **Voltage Rating:** It specifies the **maximum voltage** that can be applied across the resistor **without causing breakdown or damage**. This is often related to the physical size of the resistor, as larger resistors can handle higher voltages.
@@ -257,18 +249,6 @@ Note: The **wattage rating** of a resistor determines its **size**; **higher wat
 Choose a resistor from the list below and read and understand its ratings:
 
 https://www.digikey.com/en/products/filter/through-hole-resistors/53
-
-
-
-
-
- 
-
-
-
-
-
-<img width="313" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/0f6a9552-4a9f-418c-be40-9fcb5aafa579">
 
 ----
 
