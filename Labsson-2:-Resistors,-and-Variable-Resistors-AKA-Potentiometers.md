@@ -194,6 +194,7 @@ The **total current** entering the parallel combination (total current drawn) is
 - Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in parallel in Tinkercad and read the resulting resistance using a multimeter. Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.
 - Connect the resistors to a power supply of 5 V and **calculate and verify (using multimeter)** the **current** passing through the **combination** of two resistors. Now calculate and verify using multimeter the current passing through **each** resistor. What do you observe? 
 
+---
 **Note about measuring the current using the multimeter**
 
 To measure the current, you need to **connect the multimeter in series with the circuit component**. This means you have to **open the circuit** and insert the multimeter such that the **current flows through the multimeter**.
@@ -205,6 +206,7 @@ To measure the current, you need to **connect the multimeter in series with the 
 -  Always **turn off the multimeter** after use to **conserve battery life** and prevent accidental damage to the multimeter or the circuit you're testing. 
 
 **End of the note about measuring the current using the multimeter**
+---
 
 - Suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do?
 
