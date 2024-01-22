@@ -83,11 +83,20 @@ These are the **simplest** type, typically found in **older or less precise** ap
 
 ### 4-Band Resistors
 
-These are more common and include a tolerance band. To read their value, you can follow the following steps:
+These are **more common** and include a **tolerance band**. To read their value, you can follow the following steps:
 
-- The first Two Bands represent the first two digits of the resistance value.
-- The third Band (Multiplier) functions the same as in 3-band resistors.
-- The fourth Band (Tolerance) indicates the tolerance of the resistor, which is the range within which the actual resistance value may vary. Gold (±5%) and Silver (±10%) are common tolerance colors.
+- The **first Two Bands** represent the **first two digits** of the resistance value.
+- The **third Band** (Multiplier) functions the same as in 3-band resistors.
+- The **fourth Band** (Tolerance) indicates the **tolerance** of the resistor, which is the range within which the actual resistance value may vary. **Gold (±5%)** and **Silver (±10%)** are common tolerance colors.
+
+**Example:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance. 
+
+<figure>
+<p align="center">
+<img width="236" alt="4 band resistor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/582b5d94-62f5-4c3f-83c3-d5366c7029a5">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 ### 5-Band Resistors (precision resistors)
 
