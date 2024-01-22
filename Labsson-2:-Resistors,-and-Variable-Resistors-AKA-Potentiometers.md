@@ -304,13 +304,11 @@ In **linear Potentiometers**, the resistance changes **linearly** with the movem
 </p>
 </figure>
 
-
-
 Note that in practice, we also use another fixed resistor to protect the LED from over current but for the sake of this activity, we used just a potentiometer. 
 
-
-
 ## Guidelines for lab report
-- give the max number of pages
+- The guidelines and report format is pretty much like the previous lab report. 
+
+Good luck!
 
  
