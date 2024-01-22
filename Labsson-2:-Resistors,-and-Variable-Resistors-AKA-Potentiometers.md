@@ -174,19 +174,14 @@ $`\frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + ... + \f
 
 The **total current** entering the parallel combination (total current drawn) is equal to the **sum of the currents** through each resistor (drawn by each resistor) ($`I_{total} = I_1 + I_2 + .... + I_n`$). Ohm's Law applies to each resistor individually.
 
-**Class Activity:** Parallel resistors
+**Class Activity: Parallel resistors**
 
 - Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in parallel in Tinkercad and read the resulting resistance using a multimeter. Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.
-- Connect the resistors to a power supply of 5 V and **calculate and verify** the **current** passing through the **combination** of two resistors. Now calculate and verify the current passing through **each** resistor. What do you observe? 
+- Connect the resistors to a power supply of 5 V and **calculate and verify (using multimeter)** the **current** passing through the **combination** of two resistors. Now calculate and verify using multimeter the current passing through **each** resistor. What do you observe? 
 
 **Note about measuring the current using the multimeter**
 
-To measure the current, you need to connect the multimeter in series with the circuit component. This means you have to open the circuit and insert the multimeter such that the current flows through the multimeter.
-
-photo for me:
-
-<img width="718" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/29d42907-bf35-41a5-8304-23f2ea3a0fe5">
-
+To measure the current, you need to **connect the multimeter in series with the circuit component**. This means you have to **open the circuit** and insert the multimeter such that the **current flows through the multimeter**.
 
 **Important Notes:** 
 
