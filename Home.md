@@ -6,4 +6,4 @@ Welcome to the mechatronics systems design course wiki! Click on the lesson from
 
 ## <a href="">Module 1: Electricity and Electronics Basics</a>
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-1:-Electricity-Fundamentals-%E2%80%90-Understanding-Conductors,-Insulators,-Ohm's-Law,-Power,-and-Choosing-the-Right-Battery"> Labsson 1: Electricity Fundamentals ‐ Understanding Conductors, Insulators, Ohm's Law, Power, and Choosing the Right Battery</a>
-### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-2:-Resistors,-and-Variable-Resistors-AKA-Potentiometers">Labsson 2: Resistors, and Variable Resistors AKA Potentiometers/a>
+### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-2:-Resistors,-and-Variable-Resistors-AKA-Potentiometers">Labsson 2: Resistors, and Variable Resistors AKA Potentiometers</a>
