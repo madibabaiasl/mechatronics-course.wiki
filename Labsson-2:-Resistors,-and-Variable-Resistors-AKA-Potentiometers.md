@@ -207,16 +207,42 @@ To measure the current, you need to **connect the multimeter in series with the 
 **End of the note about measuring the current using the multimeter**
 
 - Suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do?
- 
+
+## Important Ratings for Resistors
+
+Resistors come with various ratings that determine their suitability for different applications. Here are the primary ratings to consider:
+
+1. **Resistance Value and Tolerance:** As we saw this at the start of this Labsson, the resistance value is measured in ohms ($`\Omega`$), and it indicates the **amount of resistance** a resistor provides to the **flow of current**, and the **tolerance** is expressed as a **percentage** (e.g., ±1%, ±5%) which indicates how much the actual resistance can **vary** from the stated value. A **smaller tolerance** means more **precision**.
+
+2. **Power Rating:** Measured in watts (W), it specifies the **maximum power** the resistor can **dissipate without damage**. Common values are 1/8W, 1/4W, 1/2W, 1W, etc. Using a resistor with an **insufficient power rating** can lead to **overheating** and **failure**. Resistors directly convert the **power** they drop into **heat** so they need to be big enough to dissipate the heat without burning up. 1/4W resistors are the most common resistors and the resistors in our kit are of this type. 
+
+**Example:** Suppose we have a 10 ohm resistor and we run 200 mA through it. 
+
+<figure>
+<p align="center">
+<img width="423" alt="power rating for resistors" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/3d60e151-5497-4152-a6ab-d805f11b6c26">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 
----
 
-Note: Ratings for Resistors
+3. **Temperature Coefficient:** This rating indicates how much the **resistance value changes** with **temperature**, usually expressed in **parts per million per degree Celsius** (ppm/°C). A **lower coefficient** is preferable for applications requiring stable resistance across temperature variations. Parts per million here refers to **very small change in resistance** relative to the resistor's **total resistance**. As an example, if you have a 1,000-ohm resistor with a temperature coefficient of 25 ppm/°C, and the temperature increases by 1°C, the resistance would change by 0.025 ohms (25 parts per million of 1,000 ohms).
 
-Resistors are rated in Watts. The resistors in our kit 1/4 Watt resistors. They directly convert the power they drop into heat so they need to be big enough to dissipate the heat without burning up. 
+4. **Voltage Rating:** It specifies the **maximum voltage** that can be applied across the resistor **without causing breakdown or damage**. This is often related to the physical size of the resistor, as larger resistors can handle higher voltages.
 
-Example: if we have a 10 ohm resistor and we run 200 mA through it
+**Class Activity: Finding resistor ratings**
+
+Choose a resistor from the list below and read and understand its ratings:
+
+https://www.digikey.com/en/products/filter/through-hole-resistors/53
+
+
+
+
+
+
+Example: 
 
 <img width="310" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/aa7e4328-e51b-48d2-8896-0642312a18f8">
 
