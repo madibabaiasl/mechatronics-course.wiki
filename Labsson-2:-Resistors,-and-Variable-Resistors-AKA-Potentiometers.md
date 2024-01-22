@@ -177,30 +177,7 @@ The **total current** entering the parallel combination (total current drawn) is
 **Class Activity:** Parallel resistors
 
 - Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in parallel in Tinkercad and read the resulting resistance using a multimeter. Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.
-
-- Connect the resistors to a power supply of 5 V and calculate and verify the current passing through the combination of two resistors. Now calculate and verify the current passing through each resistor. What do you observe? 
-
-_For me (also photo): i = 5v/666.6ohm = 7.5 mA_
-
-<img width="654" alt="image" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/3e8594c1-9855-4ccd-aae5-236654aa1221">
-
-_for me: i1 = 5v/1kohm = 5 mA, i2 = 5v/2kohm = 2.5 mA then i_total = i1+i2 = 7.5 mA_
-
-_Photos are for me:_
-
-7.5 for both:
-
-![IMG_2730](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/f9f3234a-f041-4494-a1c6-3408b858bf17)
-
-5 ma for 1kohm
-
-![IMG_2731](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/dc390581-a5fe-4a68-9da8-44772a3e9384)
-
-2.5 ma for 2kohm
-
-![IMG_2732](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/72110a7b-2909-4529-8308-c3ff6c87305d)
-
-_For me: micro A on the multimeter is up to 400mA_
+- Connect the resistors to a power supply of 5 V and **calculate and verify** the **current** passing through the **combination** of two resistors. Now calculate and verify the current passing through **each** resistor. What do you observe? 
 
 **Note about measuring the current using the multimeter**
 
