@@ -250,8 +250,6 @@ Choose a resistor from the list below and read and understand its ratings:
 
 https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
-----
-
 ## Variable Resistors (Potentiometers or Pots)
 
 Variable resistors are components whose resistance can be adjusted within a certain range. You built one yourself in the warm-up activity. The most common type is the potentiometer, often referred to simply as a "pot." Potentiometers find applications in controlling electrical devices where adjustments of current or voltage are needed.
