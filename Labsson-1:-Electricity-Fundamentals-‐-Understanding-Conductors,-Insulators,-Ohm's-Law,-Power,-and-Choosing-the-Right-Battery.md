@@ -193,6 +193,8 @@ Based on these:
 4. Calculate the **current draw** from the battery and verify if the chosen battery can safely provide this current.
 5. Include a safety margin in your calculations to ensure the drone's operational reliability.
 
+**NOTE:** In **rechargeable batteries** like **Lithium Polymer (LiPo)** or **Nickel-Metal Hydride (NiMH)**, there is a concept called the  **discharge rate of the battery**, often represented as a **"C" rating**. It determines **how quickly the battery can release its energy**. It's a key metric for applications like drones, where power needs can vary significantly. The C-rating is a measure of the rate at which a battery can be discharged relative to its maximum capacity. For example, a **1C discharge rate** means the battery can be discharged at a **current** that will deplete its entire capacity in **one hour**. Similarly, a **2C rate** would deplete the battery in **half an hour**, and a **0.5C** rate would deplete it in **two hours**. You can calculate the maximum discharge current by multiplying the C-rating by the battery capacity. For example, a 1000mAh battery with a 1C rating can provide 1000mA, or 1A, for one hour. If the same battery has a 2C rating, it can provide 2000mA, or 2A, but only for half an hour.
+
 ## Instructions for the Labsson 1 Report
 
 - Keep it concise and to the point. 
