@@ -258,7 +258,7 @@ A potentiometer consists of a **resistive element**, typically a **carbon** or *
 
 <figure>
 <p align="center">
-<img width="480" alt="potentiometer cross section" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/dbcf5f7b-6fdb-457c-b0d4-228a03ee25f5">
+<img width="480" alt="potentiometer cross section" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/84c32943-8306-4459-9e5d-f83d0dd0fe6f">
 <figcaption> <p align="center"</figcaption> </p>
 </p>
 </figure>
