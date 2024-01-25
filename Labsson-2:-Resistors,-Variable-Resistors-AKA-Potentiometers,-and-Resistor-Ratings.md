@@ -220,7 +220,7 @@ Resistors come with various ratings that determine their suitability for differe
 
 <figure>
 <p align="center">
-<img width="423" alt="power rating for resistors" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/3d60e151-5497-4152-a6ab-d805f11b6c26">
+<img width="423" alt="power rating for resistors" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/830abbfa-097c-4dd7-841f-de65235f297d">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
