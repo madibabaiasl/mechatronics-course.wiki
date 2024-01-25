@@ -163,7 +163,7 @@ Consider the following circuit:
 
 <figure>
 <p align="center">
-<img width="367" alt="voltage divider" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1ef15376-3315-4b3f-bdc2-adca3cdd8855">
+<img width="367" alt="voltage divider" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/fb2ca34e-85a1-48ba-b95c-b67bd3194e99">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
