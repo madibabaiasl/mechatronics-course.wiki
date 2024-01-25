@@ -70,7 +70,7 @@ These are the **simplest** type, typically found in **older or less precise** ap
 
 - The **first Two Bands** indicate the **first two digits of the resistance** value.
 - The **third Band** (Multiplier) indicates the **power of 10** which is the number that the two digits should be multiplied.
-- They have **±20% tolerance **
+- They have **±20% tolerance**
 
 **Example:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance. 
 
