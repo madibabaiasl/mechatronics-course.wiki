@@ -140,7 +140,7 @@ In a series circuit, resistors are connected end-to-end, so the **same current**
 
 <figure>
 <p align="center">
-<img width="409" alt="resistors in series" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/fdd17cee-9e84-4bae-ae88-c1bfd2279d9c">
+<img width="383" alt="resistors in series" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/196a6789-52e7-4cca-88c0-2c989f3f39a6">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
