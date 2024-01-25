@@ -178,7 +178,7 @@ In a parallel circuit, resistors are connected across the same two points, and e
 
 <figure>
 <p align="center">
-<img width="371" alt="resistors in parallel" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/ce8afb3d-0ff3-466e-aa12-a0f70b799882">
+<img width="371" alt="resistors in parallel" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/ab18b101-9b98-4c64-a115-28a9f067bfdc">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
