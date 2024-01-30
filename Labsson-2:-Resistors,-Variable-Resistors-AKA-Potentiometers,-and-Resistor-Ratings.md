@@ -304,7 +304,7 @@ The wiring digram for a Pot can be depicted as the figure below:
 
 **Class activity: Control the brightness of an LED using a pot**
 
-- Use an LED, a 1kΩ potentiometer, a power supply (set it to 4 V), and connecting wires to make an LED dimmer. Connect the potentiometer and the fixed resistor in series with an LED. Apply 4 V voltage to the circuit. Adjust the potentiometer and observe the change in LED brightness. Here is the schematics of the circuit:
+- Use an LED, a 1kΩ potentiometer, a power supply (set it to 4 V), and connecting wires to make an LED dimmer. Connect the potentiometer in series with an LED. Apply 4 V voltage to the circuit. Adjust the potentiometer and observe the change in LED brightness. Here is the schematics of the circuit:
 
 <figure>
 <p align="center">
