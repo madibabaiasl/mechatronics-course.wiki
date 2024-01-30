@@ -313,7 +313,7 @@ The wiring digram for a Pot can be depicted as the figure below:
 </p>
 </figure>
 
-Note that in practice, we also use another fixed resistor to protect the LED from over current but for the sake of this activity, we used just a potentiometer. 
+Note that in practice, we also use **another fixed resistor** to protect the LED from over current but for the sake of this activity, we used just a potentiometer. 
 
 - Replace the pot with your handmade variable resistor, and see if it also works. 
 
