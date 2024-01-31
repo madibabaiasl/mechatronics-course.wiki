@@ -250,6 +250,24 @@ Choose a resistor from the list below and read and understand its ratings:
 
 https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
+## Note on power supplies and how to choose them
+
+The power supply that we have can operate on either **110V or 220V input voltages**, catering to different regional power standards (please pay attention that before using it choose the proper standard).
+
+<figure>
+<p align="center">
+<img width="423" alt="power supply" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/15b3aefa-feba-4b18-9e70-aad259b1c71b">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+
+
+Adjustable Output Voltage Range: DC 0-48V, making it suitable for devices requiring 5V, 9V, 12V, 24V, 30V, 36V, and 48V. This wide range is beneficial for diverse mechatronic components.
+
+
+
 ## Variable Resistors (Potentiometers or Pots)
 
 Variable resistors are components whose resistance can be adjusted within a **certain range**. You built one yourself in the warm-up activity. The most common type is the **potentiometer**, often referred to simply as a "pot." Potentiometers find applications in controlling electrical devices where **adjustments** of **current** or **voltage** are needed.
