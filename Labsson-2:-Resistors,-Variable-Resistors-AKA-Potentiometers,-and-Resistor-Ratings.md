@@ -254,6 +254,13 @@ https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
 The power supply works by first **stepping down** the input AC voltage to a lower level suitable for the system using a **transformer**. After this, the rectifier **converts alternating current (AC) to direct current (DC)**. It typically employs **diodes** to allow current to pass in **one direction** only, turning AC into pulsating DC. After rectification, the pulsating DC is still **not smooth**. A **filter capacitor** is used to **smooth** out these pulses, producing a more **stable DC output**. After this, a **voltage regulator** ensures a **stable** and consistent output. The regulator **adjusts** the voltage to **the desired level** and maintains it. This **compensates for fluctuations** in **input voltage** or **changes in load**. 
 
+<figure>
+<p align="center">
+<img width="400" alt="power supply schematic" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/8fead72c-f6e8-4f78-a776-8077f2525c73">
+<figcaption> <p align="center">Photo credit: www.electronicshub.org</figcaption> </p>
+</p>
+</figure>
+
 The power supply that we have can operate on either **110V or 220V input voltages**, catering to different regional power standards (**please pay attention that before using it choose the proper standard** - choosing 220 here in the US can damage your power supply but not choosing 110 in Europe where the standard is 220 V). It has an adjustable **output voltage range** of 0-48 V DC that is suitable for loads requiring voltage in this range. The **current specification** is at maximum 10 A. It's important to note that the **current output** is **dependent** on the **load (device)** and is **not adjustable**. This maximum current specification is suitable for devices needing up to 10A.
 
 <figure>
