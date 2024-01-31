@@ -274,9 +274,7 @@ If you open this power supply, you can find the components below:
 
 The **large yellow component**, with a metal core surrounded by coils of wire is the **transformer** that steps down the input voltage to a lower level. **Rectifier** is not very visible but typically includes a **series of diodes**; it should be on the circuit board, likely near the transformer, to **convert AC to DC**. The large cylindrical black components are **filter capacitors** that smooth out the DC current after rectification. The **green board** is the **control circuitry** that manages the output and protection features.
 
-So, with the above explanation about our current power supply, we can see the important factors on choosing the right power supply for our application. Here are some key tips to consider when selecting a power supply:
-
-**Determine your voltage and current requirements**:
+So, with the above explanation about our current power supply, we can see the important factors on choosing the right power supply for our application. The key factors to consider when selecting a power supply are **voltage** and **current**:
 - Ensure the power supply can provide the **correct voltage levels required by your components** (motors, sensors, microcontrollers, etc.).
 - Choose a power supply that can **handle** the **maximum current draw of your system**. Consider the **peak current requirements**, not just the average, to avoid **overloading** the power supply.
 
