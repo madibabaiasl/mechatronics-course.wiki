@@ -252,21 +252,31 @@ https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
 ## Note on power supplies and how to choose them
 
-The power supply that we have can operate on either **110V or 220V input voltages**, catering to different regional power standards (please pay attention that before using it choose the proper standard).
+The power supply works by first **stepping down** the input voltage to a lower level suitable for the system using a **transformer**. After this, the rectifier **converts alternating current (AC) to direct current (DC)**. It typically employs **diodes** to allow current to pass in **one direction** only, turning AC into pulsating DC. After rectification, the pulsating DC is still **not smooth**. A **filter capacitor** is used to **smooth** out these pulses, producing a more **stable DC output**. After this, a **voltage regulator** ensures a **stable** and consistent output. The regulator **adjusts** the voltage to **the desired level** and maintains it. This **compensates for fluctuations** in **input voltage** or **changes in load**. 
+
+The power supply that we have can operate on either **110V or 220V input voltages**, catering to different regional power standards (please pay attention that before using it choose the proper standard). It has an adjustable **output voltage range** of 0-48 V DC that is suitable for loads requiring 5V, 9V, 12V, 24V, 30V, 36V, and 48V. The **current specification** is at maximum 10 A. It's important to note that the **current output** is **dependent** on the **load (device)** and is **not adjustable**. This maximum current specification is suitable for devices needing up to 10A.
 
 <figure>
 <p align="center">
-<img width="423" alt="power supply" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/15b3aefa-feba-4b18-9e70-aad259b1c71b">
+<img width="282" alt="power supply" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/15b3aefa-feba-4b18-9e70-aad259b1c71b">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
 
+If you open this power supply, you can find the components below:
 
+<figure>
+<p align="center">
+<img width="282" alt="inside a power supply" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/b3705af5-990c-4ee7-9c91-1645b9557af8">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
+So, with the above explanation about our current power supply, we can see the important factors on choosing the right power supply for our application. Here are some key tips to consider when selecting a power supply:
 
-Adjustable Output Voltage Range: DC 0-48V, making it suitable for devices requiring 5V, 9V, 12V, 24V, 30V, 36V, and 48V. This wide range is beneficial for diverse mechatronic components.
-
-
+**Determine your voltage and current requirements**:
+- Ensure the power supply can provide the **correct voltage levels required by your components** (motors, sensors, microcontrollers, etc.).
+- Choose a power supply that can **handle** the **maximum current draw of your system**. Consider the **peak current requirements**, not just the average, to avoid **overloading** the power supply.
 
 ## Variable Resistors (Potentiometers or Pots)
 
