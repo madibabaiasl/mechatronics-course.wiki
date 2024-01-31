@@ -267,7 +267,7 @@ If you open this power supply, you can find the components below:
 
 <figure>
 <p align="center">
-<img width="338" alt="inside a power supply" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/b3705af5-990c-4ee7-9c91-1645b9557af8">
+<img width="405" alt="inside a power supply" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/b3705af5-990c-4ee7-9c91-1645b9557af8">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
