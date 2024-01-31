@@ -256,8 +256,7 @@ The power supply works by first **stepping down** the input AC voltage to a lowe
 
 <figure>
 <p align="center">
-<img width="400" alt="power supply schematic" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/8fead72c-f6e8-4f78-a776-8077f2525c73">
-<figcaption> <p align="center">Photo credit: www.electronicshub.org</figcaption> </p>
+<img width="788" alt="power supply schematic" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/2cbe937c-a9ab-4be7-a33d-4e0331341ee2">
 </p>
 </figure>
 
