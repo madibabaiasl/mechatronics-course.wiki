@@ -6,7 +6,7 @@ Capacitors are fundamental components in electronics. Capacitors are ubiquitous 
 
 <figure>
 <p align="center">
-<img width="472" alt="capacitors" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/c7eb6af6-92cf-4495-82d9-42b651d3e5b">
+<img width="472" alt="capacitors" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/80fe9ca4-d791-4e1b-9b6b-f08b68c8deb9">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
