@@ -7,3 +7,4 @@ Welcome to the mechatronics systems design course wiki! Click on the lesson from
 ## <a href="">Module 1: Electricity and Electronics Basics</a>
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-1:-Electricity-Fundamentals-%E2%80%90-Understanding-Conductors,-Insulators,-Ohm's-Law,-Power,-and-Choosing-the-Right-Battery"> Labsson 1: Electricity Fundamentals ‐ Understanding Conductors, Insulators, Ohm's Law, Power, and Choosing the Right Battery</a>
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-2:-Resistors,-Variable-Resistors-AKA-Potentiometers,-and-Resistor-Ratings">Labsson 2: Resistors, Variable Resistors AKA Potentiometers, and Resistor Ratings</a>
+### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-3:-Capacitors,-Diodes,-and-LEDs">Labsson 3: Capacitors, Diodes, and LEDs</a>
