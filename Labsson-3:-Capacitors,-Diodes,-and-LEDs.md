@@ -68,6 +68,9 @@ When a capacitor is connected to a **battery**, the battery applies a **potentia
 - Once **connected to a battery**, **electrons** start **accumulating** on the plate connected to the **negative** terminal of the battery. Simultaneously, **electrons** are **removed** from the plate connected to the **positive** terminal, creating a **positive charge**.
 - This **accumulation of charge on the plates** creates an **electric field** in the **dielectric**, leading to **energy storage** within the **electric field**.
 - The **charging continues** until the **voltage across the capacitor** **equals the battery voltage**.
+- The equation for the voltage across the capacitor during the charging phase is
+
+$`V_c(t) = V_0 (1-e^{-\frac{t}{RC}})`$
 
 Here is an animation of what happens (note that here the dielectric material is the air):
 
