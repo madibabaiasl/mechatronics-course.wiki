@@ -222,7 +222,7 @@ When the diode is **forward-biased**, which occurs when the **anode** is connect
 
 <figure>
 <p align="center">
-<img width="596" alt="how diode works forward biased" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7e37abf4-87f7-49fd-b3e4-7fd54863a300">
+<img width="596" alt="how diode works forward biased" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1c47d78f-6f8c-4b41-b3eb-52e00fbfec65">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
