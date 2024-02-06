@@ -233,7 +233,7 @@ In **reverse bias**, it **blocks current**. When the **cathode** of a diode is c
 
 <figure>
 <p align="center">
-<img width="596" alt="diode reverse biased" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/05b8aa98-f19d-487f-9ab6-dbe3798c16c8">
+<img width="596" alt="diode reverse biased" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/0333ad9b-c6f2-49f3-bbb1-9005b24ccf25">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
