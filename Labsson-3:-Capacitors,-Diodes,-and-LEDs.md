@@ -70,7 +70,9 @@ When a capacitor is connected to a **battery**, the battery applies a **potentia
 - The **charging continues** until the **voltage across the capacitor** **equals the battery voltage**.
 - The equation for the voltage across the capacitor during the charging phase is
 
-$`V_c(t) = V_0 (1-e^{-\frac{t}{RC}})`$
+$`V_c(t) = V_s (1-e^{-\frac{t}{RC}})`$
+
+Where $`V_s`$ is the supply voltage. 
 
 Here is an animation of what happens (note that here the dielectric material is the air):
 
