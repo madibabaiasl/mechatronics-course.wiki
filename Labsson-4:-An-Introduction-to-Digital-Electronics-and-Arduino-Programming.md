@@ -154,13 +154,13 @@ Key features of microcontrollers include:
 
 3. **Peripherals:** Microcontrollers come with built-in peripherals such as timers, counters, communication interfaces (e.g., UART, SPI, I2C), analog-to-digital converters (ADC), and digital-to-analog converters (DAC). These peripherals enable microcontrollers to interact with the external world using low-voltage electrical signals.
 
-4. **Input/Output (I/O):** Microcontrollers have pins or ports dedicated to interacting with external devices, sensors, and actuators. These I/O pins allow the microcontroller to **read inputs** and **control outputs**.
+4. **Input/Output (I/O):** Microcontrollers have pins or ports dedicated to interacting with external devices, sensors, and actuators. These I/O pins allow the microcontroller to **read inputs** and **control outputs**. 
 
 5. **Clock Source:** Microcontrollers require a **clock signal** to synchronize their operations. The clock source determines the speed at which the microcontroller executes instructions. Think of it as the **heart beat** of the microcontroller.
 
 6. **Power Management:** Microcontrollers often include power management features to optimize energy consumption, making them suitable for battery-powered and energy-efficient applications.
 
-7. **Programming:** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled (i.e. changed into the machine language) and then loaded onto the microcontroller's **memory**.
+7. **Programming:** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled and then loaded onto the microcontroller's **memory**.
 
 Microcontrollers find applications in various fields, including robotics, home automation, medical devices, automotive control systems, smart appliances, and more. Their versatility, compact size, and cost-effectiveness make them essential components in the development of embedded systems and electronic products. **Popular microcontroller families** include those from companies like **Atmel** (now a part of Microchip), **Microchip**, **STMicroelectronics**, and **Texas Instruments**, among others.
 
@@ -179,7 +179,7 @@ Key features of Arduino include:
 
 1. **Arduino Boards:** These are the physical hardware components that form the core of the Arduino platform. Arduino boards come in various models, each with its own set of features and capabilities. The most commonly used board is the **Arduino Uno**, but there are others like **Arduino Mega**, **Arduino Nano**, and more.
 
-2. **Arduino IDE (Integrated Development Environment):** The Arduino IDE is a software tool that allows users to write, compile, and upload code to the Arduino board. It provides a simple and user-friendly interface for programming Arduino microcontrollers using a simplified version of the C++ programming language.
+2. **Arduino IDE (Integrated Development Environment):** The Arduino IDE is a software tool that allows users to write, **compile** (i.e. changed into the machine language), and upload code to the Arduino board. It provides a simple and user-friendly interface for programming Arduino microcontrollers using a simplified version of the C++ programming language.
 
 3. **Arduino Language:** Arduino programming uses a **variant of C++** with additional libraries and functions specifically tailored for ease of use. Users can write code to control the behavior of the microcontroller and interact with various sensors, actuators, and other electronic components.
 
