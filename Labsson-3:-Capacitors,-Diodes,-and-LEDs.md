@@ -315,6 +315,8 @@ You have an LED and you want to design an **appropriate resistor** to protect it
 
 - Implement the circuit on your breadboards, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test? 
 
+- Measure the current and verify that it is less than the LED's forward current. 
+
 ### Passive vs. Active Components
 
 **Passive components**, like **resistors and capacitors**, have **fixed values**. For example, a 10k resistor will consistently present 10k resistance, irrespective of the applied voltage. 
