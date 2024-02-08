@@ -131,11 +131,22 @@ Here we communicated 00001010 which is the number 10.
 
 A microcontroller is a compact **integrated circuit** that incorporates a **processor core**, **memory**, and **programmable input/output peripherals**. It is designed to execute specific tasks and control various devices in embedded systems (systems that contain embedded computers). Microcontrollers are widely used in a variety of applications, ranging from consumer electronics and automotive systems to industrial automation and IoT (Internet of Things) devices.
 
-![](https://upload.wikimedia.org/wikipedia/commons/d/da/EPROM-Microcontroller_Motorola_MC68705_%282%29.jpg)
+<figure>
+<p align="center">
+<img width="420" alt="a microcontroller" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/5238724d-6edb-4668-b3b7-a2725d9c47b6">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 Key features of microcontrollers include:
 
-![IMG_3687](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1de47f1c-4232-4afa-8388-e74f577738b0)
+<figure>
+<p align="center">
+<img width="420" alt="core features of microcontrollers" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/500badf8-4e0c-4a9b-9985-0c70e5e5aa98
+">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 1. **Processor Core:** Microcontrollers have a central processing unit (CPU) that carries out the instructions stored in their memory.
 
