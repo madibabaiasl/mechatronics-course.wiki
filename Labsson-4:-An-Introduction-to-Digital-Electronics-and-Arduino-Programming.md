@@ -44,7 +44,12 @@ https://github.com/madibabaiasl/mechatronics-course/assets/118206851/4f12a6f6-87
 
 The **decimal value of each bit** in this case is:
 
-<img width="732" alt="decimal value of each bit" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/516d6cac-28f8-48ab-810f-85e9f7d80971">
+<figure>
+<p align="center">
+<img width="488" alt="decimal value of each bit" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/f7975154-08d7-42fc-9469-32c86996f45a">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 **Class Activity:** What decimal (base of 10) number does the binary (base of 2) number above can transmit? What if you wanted to communicate the number 255, what would be the binary value for it? 
 
