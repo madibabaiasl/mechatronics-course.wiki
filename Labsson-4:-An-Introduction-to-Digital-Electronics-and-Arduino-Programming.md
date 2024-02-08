@@ -1,0 +1,238 @@
+## Introduction
+
+In this Labsson, we will delve into **digital control systems** and their pivotal role in modern mechatronics applications. This lesson is designed to guide you through the transition from theoretical foundations to practical applications, emphasizing the shift from analog to digital communication methods and the significance of **Arduino** in **prototyping** and development. Through exploring the nuances of digital versus analog signals and the functionalities of microcontrollers, particularly Arduino boards, you will gain insights into the precision, flexibility, and innovation that digital electronics bring to the field of mechatronics. This introduction sets the stage for a deeper understanding of how digital technologies are revolutionizing the design, control, and implementation of mechatronic systems, preparing you for hands-on experiences that will solidify you knowledge and skills in this dynamic and interdisciplinary field.
+
+## Digital vs. Analog Communication 
+
+### Analog Communication in an Example of Robotic Arms in a Factory
+
+Imagine a state-of-the-art production facility tasked with assembling intricate components of a smartphone—a process that demands high precision and flexibility. The facility employs advanced **robotic arms**, which are integral to the assembly line, performing tasks such as placing microchips on circuit boards, soldering tiny connections, and assembling delicate touchscreens.
+
+Let's first consider a scenario where we control the joints of these robotic arms through **analog signals**. The **movement of each arm**—rotating, extending, or contracting—was directed by **varying voltage levels or wave frequencies**. For instance, to rotate the joints, the control system uses a direct relationship between the **voltage level** and the **angle** to which the robotic arm should rotate. For example, 0 volts could represent a starting position (0 degrees), and 5 volts could represent the maximum rotation angle of the joint, say 180 degrees.
+
+The control unit generates **analog voltage signals** within this 0 to 5-volt range to **direct the joint's rotation**. The **actual voltage level** sent to the robotic joint determines its **rotation angle**. For instance, a voltage of 2.5 volts would rotate the joint to a position corresponding to 90 degrees, halfway through its range of motion.
+
+In this system, even **minor fluctuations in the voltage signal** could lead to **incorrect positioning**. For example, if **noise** in the system causes the **voltage to vary slightly**—say from 2.5 volts to 2.6 volts—the arm might rotate to a position slightly past 90 degrees, potentially **misplacing components** or **missing the target workstation**. This precision issue becomes critical when placing tiny, sensitive components where a small deviation can result in assembly errors.
+
+### Transitioning to Digital Communication in an Example of Robotic Arms in a Factory
+
+To address these challenges, the facility upgraded the control systems of the robotic arms to **digital communication protocols**. Let's explore a similar scenario where a **robotic arm's joint rotation** is controlled through **digital communication**. Consider the same robotic arm designed to rotate to position itself over different workstations. However, in this scenario, the control system uses **digital signals** to **direct the arm's movements**.
+
+The joint's **rotational angle** is controlled by **digital signals**, which are sequences of **binary codes** (0s and 1s). **Each binary code** corresponds to a **specific rotation angle of the arm**. For example, the binary code "0000" might represent 0 degrees (the starting position), and "1111" (in a **simple 4-bit system**) could represent 180 degrees (the maximum rotation).
+
+The **digital system divides the joint's rotational range into discrete steps**, with each step represented by a unique binary code. This allows for very **precise control** over the joint's position. For instance, if the system uses a **4-bit code**, it can represent **16 distinct positions ($`2^4 = 16`$)**, with each code corresponding to a specific angle (e.g., "0101" might represent 45 degrees, "1010" might represent 90 degrees, and so on).
+
+**Digital signals** are inherently more **resistant to noise**. Even if a signal is distorted, as long as it can be identified as closer to a 0 or a 1, the correct command can be recovered. This ensures that the robotic arm **reaches the intended position with high accuracy**, regardless of environmental noise.
+
+Suppose that the robotic arm is now tasked with placing high-precision components onto a circuit board, requiring exact positioning for proper assembly. To direct the arm to a 90-degree position, the control system sends a specific binary command, such as "1010". This command is interpreted by the arm's control unit, activating the motors to rotate the arm precisely to the 90-degree position. The digital control system can adjust the arm's position with high precision, enabling it to place components accurately on the circuit board. Even in a noisy electrical environment, the arm's position is not affected because the **digital signals retain their integrity**, ensuring the arm rotates **exactly** to the intended angle.
+
+From this example, we can say that **analog communication** transmits **information** using **continuous signals** that vary in **amplitude** or **frequency** to represent different data. This method has been foundational in early telecommunications and control systems due to its direct mimicry of natural phenomena. However, its application in precision-demanding fields like mechatronics reveals inherent challenges that we saw in the example above. 
+
+**Digital communication**, in contrast, represents information using **discrete binary codes** (0s and 1s). This method offers several advantages over analog communication, particularly in applications requiring **precision**, such as mechatronics. 
+
+### Digital Signal Transmission - Parallel Communication
+
+Note that you need **one wire** to transmit **every bit** of information. For example, for the 4-bit example described above, where digital signals are used to control a robotic joint's rotation with binary codes, each bit of the binary code represents a distinct state (0 or 1). To communicate this 4-bit binary code from the control unit to the robotic arm, you would need **at least 4 wires**, with each wire carrying one bit of the binary code. Each of the 4 wires would be responsible for transmitting one of the bits in the binary code. For example, if the binary code to rotate the arm to a 90-degree position is "1010", one wire would transmit the first '1', the second wire would transmit the '0', the third wire would transmit the '1', and the fourth wire would transmit the final '0'. In addition to the 4 wires for the binary data, systems often include a common **ground** wire to complete the electrical circuit. This ground wire is not strictly part of the data transmission but is critical for the proper operation of electrical circuits.
+
+With **one wire**, you can transmit **1 bit of information**, such as **"on" and "off" states**, which correspond to digital values of 1 and 0, respectively. This basic form of digital communication allows for the simplest control actions, such as **turning a device on or off**. **2 wires** would enable the transmission of **2 bits simultaneously**, increasing the number of representable states to 4 ($`2^2 = 4`$). This allows for more complex instructions, such as "off, low, medium, high" for a device setting. **3 wires** increase the capacity to 3 bits, enabling **8 distinct states** or commands ($`2^3 = 8`$). This further complexity can control devices with multiple modes, offering a broader range of operation. **4 wires**, as previously discussed, communicate a **4-bit binary code**, supporting **16 distinct commands or states** ($`2^4 = 16`$). This setup can handle even more sophisticated control requirements, suitable for devices or systems needing a variety of inputs or operational modes. **8 wires** would be required to communicate an **8-bit binary code**, significantly enhancing the digital communication system's capacity. With 8 bits, you can represent **256 distinct states or commands** ($`2^8 = 256`$). This leap in capability allows for much more detailed instructions or data to be transmitted, supporting complex operations and control tasks. For instance, in the context of mechatronics, an **8-bit system** could precisely **control** the **speed and direction of a motor**, select from multiple modes of operation, or convey detailed sensor data.
+ 
+The **more wires (or bits)** you add, the **exponentially greater the number of states or commands** that can be represented and transmitted, enhancing the system's ability to convey complex instructions and perform multifaceted control tasks. However, increasing the number of wires also increases the complexity and cost of the communication system, necessitating a careful balance between system capabilities and practical constraints.
+
+In **parallel digital communication**, a **"bus"** refers to a communication system that transfers data between various components of a computer or network. For example, in the example below, we have 8 parallel wires (which is an 8-wire bus) that communicate a byte between two systems:  
+
+https://github.com/madibabaiasl/mechatronics-course/assets/118206851/4f12a6f6-870a-4cff-a81e-a57942fa5f6d
+
+The **decimal value of each bit** in this case is:
+
+<img width="732" alt="decimal value of each bit" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/516d6cac-28f8-48ab-810f-85e9f7d80971">
+
+**Class Activity:** What decimal (base of 10) number does the binary (base of 2) number above can transmit? What if you wanted to communicate the number 255, what would be the binary value for it? 
+
+### Digital Signal Transmission - Serial Communication
+
+**Serial communication**, in contrast to the parallel communication described above, involves sending **data one bit at a time over a single wire or channel**. This method is more **efficient** for long distances or when minimizing physical wiring is a priority, as it significantly reduces the complexity and cost of the cable connections between devices.
+
+In **serial communication**, the timing of each bit is crucial for accurately transmitting and receiving data. Unlike parallel communication, where multiple bits are sent simultaneously across several wires, serial communication **sends bits one after another** over a single wire or channel. This **sequential transmission** means that the **sender and receiver must precisely synchronize** their clocks or agree on a timing protocol to interpret the data correctly.
+
+Serial communication relies on **pre-agreed timing settings** (**baud rate**) between the sender and receiver to ensure that both interpret the start and end of each bit correctly. The data stream is organized into **packets**, with each packet beginning with **a start bit**, followed by **the data bits**, and one or more **stop bits** to signal the end of the packet. Start bit signals the **beginning of a new data packet**. It's usually a transition from a high voltage (idle state) to a low voltage. Data bits are the actual binary data being transmitted. The number of data bits can vary, but **8 bits** (1 byte) is common. Stop bits mark the **end of the data packet**. There can be **one or more stop bits**, indicating the line is returning to the idle state (usually high voltage) and ready for the next packet.
+
+The **baud rate** is a critical parameter in **serial communication**, defining the **number of signal changes (symbols) per second**. In simple cases where each symbol represents one bit, the baud rate directly corresponds to bits per second (bps). Both the sender and receiver must agree on the baud rate to ensure accurate data transmission and reception.
+
+**Accurate timing** ensures that the receiver can distinguish between individual bits in the data stream, even though they are sent sequentially over the same wire. If the timing on the sender and receiver sides does not match precisely, bits can be misinterpreted, leading to errors in the transmitted data. Therefore, in asynchronous communication, both parties must start "listening" to a bit at the correct moment and for the correct duration to accurately reconstruct the original message from the sequence of bits.
+
+Say we want to send the binary data "1010" over serial communication, we should follow a specific sequence of steps to encode and transmit the data according to the agreed-upon protocol parameters, such as baud rate, data bits, and stop bits. Here's how the process would typically unfold:
+
+1. **Establishing Communication Parameters:** Both the **sending and receiving devices** need to agree on several communication parameters before starting the transmission. These include:
+- **Baud rate:** The speed of the transmission, in bits per second (bps).
+- **Data bits:** The number of bits in each data packet (commonly 7 or 8, but we'll use 8 for simplicity, and since "1010" requires at least 4 bits).
+- **Stop bits:** The number of bits used to indicate the end of a data packet (typically one or two; we'll use one for simplicity).
+
+2. **Start Bit**: Transmission begins with the sender placing a start bit on the communication line. The start bit signals the receiver that a new data packet is coming. The start bit is always one bit long and is typically a 0 (a transition from high to low voltage in the signal).
+
+3. **Sending the Data** "1010": After the start bit, the data bits are sent **in sequence**. For the binary data "1010", each bit is transmitted one after another. Since we are working within an 8-bit data format and our data is only 4 bits long, we need to decide on the remaining bits. In many protocols, unused leading bits are set to 0. So, the transmitted data might be padded to fit the protocol's data bit length, resulting in "00001010" for an 8-bit system. So, The transmission sequence for "1010" (padded to "00001010" for 8-bit compatibility) and one stop bit would look like this on the communication line:
+
+| Start | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | Stop |
+
+4. **Stop Bit:** Finally, the transmission concludes with a stop bit to indicate the end of the data packet. The stop bit is at a **high voltage** level (1), marking a return to the idle state. If the protocol specifies more than one stop bit, the line remains high for the duration of those bits.
+
+Note that the duration each bit (start bit, data bits, and stop bit) is held on the line depends on the **baud rate**. For instance, at a baud rate of 9600 bps, each bit is transmitted for approximately 1/9600 seconds (about 104 microseconds). So, every 104 microseconds, one bit will be sent. So, the receiver reads the data every 104 microseconds. So, if 104 microseconds is passed and the **signal is low**, then it will **transmit 0**, if it is **high**, it will **transmit 1**. 
+
+For our example, let's illustrate the timings for transmitting the binary data "1010" over serial communication with a specific baud rate of 9600 bps (bits per second). This baud rate means that each bit is transmitted for 1/9600 of a second which is about 104.17μs. Assuming we are sending the binary data "1010" with a simple 8-bit data format (padding with leading zeros to "00001010"), and one stop bit, the sequence would be:
+
+- Start bit (0)
+- Data bits (00001010)
+- Stop bit (1)
+
+Here's how the timing breaks down for each part of the transmission:
+
+- Start Bit: 0 for 104.17 µs
+- First Data Bit (0): 104.17 µs (cumulative 208.34 µs)
+- Second Data Bit (0): 104.17 µs (cumulative 312.51 µs)
+- Third Data Bit (0): 104.17 µs (cumulative 416.68 µs)
+- Fourth Data Bit (0): 104.17 µs (cumulative 520.85 µs)
+- Fifth Data Bit (1): 104.17 µs (cumulative 625.02 µs)
+- Sixth Data Bit (0): 104.17 µs (cumulative 729.19 µs)
+- Seventh Data Bit (1): 104.17 µs (cumulative 833.36 µs)
+- Eighth Data Bit (0): 104.17 µs (cumulative 937.53 µs)
+- Stop Bit (1): 104.17 µs (cumulative 1041.7 µs)
+
+[Start] 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | [Stop] 1
+  |         |   |   |   |   |   |   |   |   |
+104.17µs  208.34µs ...                        ... 1041.7µs
+
+https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7b9ef0b4-0598-4b7d-b376-974f6827ab9a
+
+Here we communicated 00001010 which is the number 10. 
+
+**Class Activity: Serial Communication Protocol Design and Analysis**
+
+**Scenario:** Imagine you are working on a mechatronics project that involves **designing a serial communication protocol between two devices**: a **sensor module** and a **control unit**. The sensor module sends sensor readings to the control unit for processing and decision-making. The communication needs to be robust, and efficient to ensure reliable operation under varying environmental conditions.
+
+**Task:** Design a serial communication protocol that meets the following requirements and answer the related questions.
+
+1. **Data Packet Structure:**
+- Each data packet should contain a start bit, data bits, and stop bits.
+- The sensor data to be transmitted is in a range from 0 to 1023 (e.g., temperature, pressure, etc.). 
+- Considering the data range, **determine** an appropriate **number of data bits**.
+
+2. **Baud Rate:**
+- The sensor module sends data every 100 milliseconds. Given this transmission frequency, **propose a suitable baud rate** that balances efficiency and reliability. Justify your selection based on the data packet structure you've designed.
+
+3. **Transmission Sequence:**
+- Outline the sequence of bits (including start bit, data bits, and stop bits) for transmitting a sensor reading of 523. Assume the data bits are transmitted least significant bit (LSB) first.
+- Calculate the **total transmission time** for one packet at your chosen baud rate.
+
+## Brief introduction to microcontrollers
+
+A microcontroller is a compact **integrated circuit** that incorporates a **processor core**, **memory**, and **programmable input/output peripherals**. It is designed to execute specific tasks and control various devices in embedded systems (systems that contain embedded computers). Microcontrollers are widely used in a variety of applications, ranging from consumer electronics and automotive systems to industrial automation and IoT (Internet of Things) devices.
+
+![](https://upload.wikimedia.org/wikipedia/commons/d/da/EPROM-Microcontroller_Motorola_MC68705_%282%29.jpg)
+
+Key features of microcontrollers include:
+
+![IMG_3687](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1de47f1c-4232-4afa-8388-e74f577738b0)
+
+1. **Processor Core:** Microcontrollers have a central processing unit (CPU) that carries out the instructions stored in their memory.
+
+2. **Memory:** Microcontrollers typically have both program memory (where the software or firmware is stored, non-removable) and data memory (used for storing variables and runtime data, which is volatile).
+
+3. **Peripherals:** Microcontrollers come with built-in peripherals such as timers, counters, communication interfaces (e.g., UART, SPI, I2C), analog-to-digital converters (ADC), and digital-to-analog converters (DAC). These peripherals enable microcontrollers to interact with the external world using low-voltage electrical signals.
+
+4. **Input/Output (I/O):** Microcontrollers have pins or ports dedicated to interacting with external devices, sensors, and actuators. These I/O pins allow the microcontroller to **read inputs** and **control outputs**.
+
+5. **Clock Source:** Microcontrollers require a **clock signal** to synchronize their operations. The clock source determines the speed at which the microcontroller executes instructions. Think of it as the **heart beat** of the microcontroller.
+
+6. **Power Management:** Microcontrollers often include power management features to optimize energy consumption, making them suitable for battery-powered and energy-efficient applications.
+
+7. **Programming:** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled and then loaded onto the microcontroller's **memory**.
+
+Microcontrollers find applications in various fields, including robotics, home automation, medical devices, automotive control systems, smart appliances, and more. Their versatility, compact size, and cost-effectiveness make them essential components in the development of embedded systems and electronic products. **Popular microcontroller families** include those from companies like **Atmel** (now a part of Microchip), **Microchip**, **STMicroelectronics**, and **Texas Instruments**, among others.
+
+## Arduino as an OPEN-SOURCE PLATFORM
+
+a photo of arduino uno - mega - nano together 
+
+Arduino is an open-source electronics platform that consists of **both hardware and software components** [1]. It is designed to simplify the process of creating interactive projects or prototypes by providing an **easy-to-use development environment**. Arduino boards use **microcontrollers** at their core, and they are widely popular among hobbyists, students, and professionals for a range of applications. The name "Arduino" has an interesting origin that goes back to the history of the project. Arduino's co-founder, Massimo Banzi, named the platform after a bar in Ivrea, Italy, called "Bar di Re Arduino" (King Arduino Bar in English). The story goes that Massimo and the other co-founders used to meet at this bar while working on the initial development of the Arduino project at the Interaction Design Institute Ivrea.
+
+Key features of Arduino include:
+
+1. **Arduino Boards:** These are the physical hardware components that form the core of the Arduino platform. Arduino boards come in various models, each with its own set of features and capabilities. The most commonly used board is the **Arduino Uno**, but there are others like **Arduino Mega**, **Arduino Nano**, and more.
+
+2. **Arduino IDE (Integrated Development Environment):** The Arduino IDE is a software tool that allows users to write, compile, and upload code to the Arduino board. It provides a simple and user-friendly interface for programming Arduino microcontrollers using a simplified version of the C++ programming language.
+
+3. **Arduino Language:** Arduino programming uses a **variant of C++** with additional libraries and functions specifically tailored for ease of use. Users can write code to control the behavior of the microcontroller and interact with various sensors, actuators, and other electronic components.
+
+4. **Open-Source:** One of the key principles of Arduino is its open-source nature. Both the hardware designs and software code are open to the community, encouraging collaboration, modification, and improvement. This has led to a large and active community of users and developers.
+
+5. **Extensible:** Arduino can be easily extended by adding "shields," which are **additional circuit boards** that can be plugged into the main Arduino board to provide **extra functionalities**, such as **WiFi**, **Bluetooth**, **motor control**, and more.
+
+6. **Community Support:** Arduino has a vibrant and supportive community that shares knowledge, projects, and resources. This community aspect makes it easier for beginners to get started and seek help when needed.
+
+Arduino is widely used in various applications, including robotics, home automation, art installations, educational projects, and prototyping. Its accessibility and simplicity make it an excellent choice for those who are new to electronics and programming.
+
+## Arduino as a BOARD
+
+Let's focus on the hardware differences between a typical Arduino board and a generic microcontroller.
+
+1. **Integrated Components:**
+   - **Arduino Board:** Arduino boards typically come with an integrated **microcontroller**, voltage regulators, crystal oscillators, USB interfaces, and often have built-in LEDs and buttons. These components are designed to simplify the prototyping process [2].
+   - **Generic Microcontroller:** A generic microcontroller often comes as a standalone chip without the additional integrated components. Users need to design and implement external circuitry, such as power regulation and communication interfaces, to use the microcontroller effectively.
+
+![Board breakdown [2]](https://bdavison.napier.ac.uk/iot/Notes/microprocessors/img/ArduinoUnoR3.png)
+
+2. **Form Factor:**
+   - **Arduino Board:** Arduino boards usually follow standardized form factors, making them compatible with a variety of shields (additional boards that can be stacked on top for added functionalities). Common form factors include the Uno, Mega, Nano, etc.
+   - **Generic Microcontroller:** A generic microcontroller is typically a standalone chip with no standardized form factor. Users have the flexibility to integrate the microcontroller into custom-designed circuits.
+
+3. **Ease of Use:**
+   - **Arduino Board:** Arduino boards are designed to be user-friendly, especially for beginners. The integrated components, standardized form factors, and simplified programming environment make them easy to use for prototyping and learning.
+   - **Generic Microcontroller:** Using a generic microcontroller may require more advanced hardware design skills. Users need to design and implement circuits based on the microcontroller's datasheet, and programming is often done at a lower level.
+
+4. **Prototyping vs. Production:**
+   - **Arduino Board:** Arduino boards are well-suited for **prototyping** due to their simplicity and ease of use. However, they may not be the most efficient or cost-effective choice for large-scale production.
+   - **Generic Microcontroller:** In production, designers often choose generic microcontrollers to optimize costs and tailor the hardware to specific requirements.
+
+5. **Cost:**
+   - **Arduino Board:** Arduino boards may include additional components and features, which can contribute to a higher cost compared to a standalone microcontroller.
+   - **Generic Microcontroller:** A standalone microcontroller chip tends to have a lower initial cost, but the overall cost may increase when additional components and features are considered.
+
+In summary, the main hardware differences lie in the integrated components, form factor, ease of use, and suitability for prototyping or production. Arduino boards provide a convenient and user-friendly platform for quick prototyping, while generic microcontrollers offer more flexibility but may require additional design effort. The choice depends on the specific needs of the project and the expertise of the user.
+
+## Arduino IDE download
+
+To download the Arduino IDE (Integrated Development Environment), you can follow these steps:
+
+1. **Visit the Arduino Website:**
+   Go to the official Arduino website at https://www.arduino.cc/.
+
+2. **Navigate to the Software Page:**
+   On the Arduino website, find the "Software" tab or section. This is usually located in the main menu.
+
+3. **Choose Your Operating System:**
+   Arduino IDE is compatible with Windows, macOS, and Linux. Click on the appropriate download link based on your operating system.
+
+4. **Download the Arduino IDE:**
+   Once you've selected your operating system, you'll be directed to a page where you can download the Arduino IDE. Click on the download link provided.
+
+5. **Select the Correct Version:**
+   Choose the version of the Arduino IDE that you want to download. The website might offer both the stable version and a beta version. For most users, the stable version is recommended.
+
+6. **Download and Install:**
+   After clicking the download link, you will be redirected to a page with download options. Click on the download link for your operating system, and the download process will begin.
+
+7. **Install the Arduino IDE:**
+   Once the download is complete, follow the installation instructions for your specific operating system. The installation process is generally straightforward.
+
+   - **Windows:** Run the installer (.exe) file and follow the on-screen instructions.
+   - **macOS:** Open the downloaded .dmg file, drag the Arduino IDE icon to the Applications folder, and follow any additional instructions.
+   - **Linux:** Extract the downloaded archive, navigate to the extracted folder, and run the `install.sh` script. Follow any prompts during the installation.
+
+8. **Launch the Arduino IDE:**
+   After the installation is complete, you can launch the Arduino IDE. If you're using Windows, you can find it in the Start menu. On macOS, it will be in your Applications folder. For Linux, you can launch it from the terminal or use the application menu, depending on your desktop environment.
+
+You have now successfully downloaded and installed the Arduino IDE on your computer. We will use it to write, compile, and upload code to Arduino boards for our projects.
+
+## References
+
+- [1] – Arduino website. "https://www.arduino.cc/education." *Arduino Education*, 2024.
+- [2] – Internet of things website. "https://bdavison.napier.ac.uk/iot/Notes/microprocessors/arduino/.", 2024.
