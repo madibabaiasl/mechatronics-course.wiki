@@ -160,7 +160,7 @@ Key features of microcontrollers include:
 
 6. **Power Management:** Microcontrollers often include power management features to optimize energy consumption, making them suitable for battery-powered and energy-efficient applications.
 
-7. **Programming:** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled and then loaded onto the microcontroller's **memory**.
+7. **Programming:** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled (i.e. changed into the machine language) and then loaded onto the microcontroller's **memory**.
 
 Microcontrollers find applications in various fields, including robotics, home automation, medical devices, automotive control systems, smart appliances, and more. Their versatility, compact size, and cost-effectiveness make them essential components in the development of embedded systems and electronic products. **Popular microcontroller families** include those from companies like **Atmel** (now a part of Microchip), **Microchip**, **STMicroelectronics**, and **Texas Instruments**, among others.
 
@@ -196,7 +196,7 @@ Arduino is widely used in various applications, including robotics, home automat
 Let's focus on the hardware differences between a typical Arduino board and a generic microcontroller.
 
 1. **Integrated Components:**
-   - **Arduino Board:** Arduino boards typically come with an integrated **microcontroller**, voltage regulators, crystal oscillators, USB interfaces, and often have built-in LEDs and buttons. These components are designed to simplify the prototyping process [2].
+   - **Arduino Board:** Arduino boards typically come with an integrated **microcontroller**, voltage regulators (you can source 6-20 V into the power connector and the voltage regulator will regulate it down to 3.3 - 5 V on the board), crystal oscillators, USB interfaces, and often have built-in LEDs and buttons. These components are designed to simplify the prototyping process [2].
    - **Generic Microcontroller:** A generic microcontroller often comes as a standalone chip without the additional integrated components. Users need to design and implement external circuitry, such as power regulation and communication interfaces, to use the microcontroller effectively.
 
 ![Board breakdown [2]](https://bdavison.napier.ac.uk/iot/Notes/microprocessors/img/ArduinoUnoR3.png)
