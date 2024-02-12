@@ -281,7 +281,7 @@ To download the Arduino IDE (Integrated Development Environment), you can follow
 
 You have now successfully downloaded and installed the Arduino IDE on your computer. We will use it to write, compile, and upload code to Arduino boards for our projects.
 
-## References
+## Some Resources Used
 
 - [1] Arduino website. "https://www.arduino.cc/education." *Arduino Education*, 2024.
 - [2] Internet of things website. "https://bdavison.napier.ac.uk/iot/Notes/microprocessors/arduino/.", 2024.
