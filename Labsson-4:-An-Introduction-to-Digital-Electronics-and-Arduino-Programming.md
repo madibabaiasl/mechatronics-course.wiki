@@ -134,7 +134,7 @@ Here's how the timing breaks down for each part of the transmission:
 
 https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7b9ef0b4-0598-4b7d-b376-974f6827ab9a
 
-Here we communicated 00001010 which is the number 10. 
+Here we communicated 00001010 which is the decimal number 10. 
 
 **Class Activity: Serial Communication Protocol Design and Analysis**
 
