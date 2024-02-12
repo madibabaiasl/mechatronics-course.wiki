@@ -203,16 +203,16 @@ Microcontrollers find applications in various fields, including robotics, home a
 
 Arduino is an open-source electronics platform that consists of **both hardware and software components** [1]. It is designed to simplify the process of creating interactive projects or prototypes by providing an **easy-to-use development environment**. Arduino boards use **microcontrollers** at their core, and they are widely popular among hobbyists, students, and professionals for a range of applications. The name "Arduino" has an interesting origin that goes back to the history of the project. Arduino's co-founder, Massimo Banzi, named the platform after a bar in Ivrea, Italy, called "Bar di Re Arduino" (King Arduino Bar in English). The story goes that Massimo and the other co-founders used to meet at this bar while working on the initial development of the Arduino project at the Interaction Design Institute Ivrea.
 
+Key features of Arduino include:
+
+1. **Arduino Boards:** These are the physical hardware components that form the core of the Arduino platform. Arduino boards come in various models, each with its own set of features and capabilities. The most commonly used board is the **Arduino Uno**, but there are others like **Arduino Mega**, **Arduino Nano**, and more.
+
 <figure>
 <p align="center">
 <img width="532" alt="uno-mega-nano" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/b23b4e8d-4c21-44c8-b31f-68da80ef9c6c">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
-
-Key features of Arduino include:
-
-1. **Arduino Boards:** These are the physical hardware components that form the core of the Arduino platform. Arduino boards come in various models, each with its own set of features and capabilities. The most commonly used board is the **Arduino Uno**, but there are others like **Arduino Mega**, **Arduino Nano**, and more.
 
 2. **Arduino IDE (Integrated Development Environment):** The Arduino IDE is a software tool that allows users to write, **compile** (i.e. changed into the machine language), and upload code to the Arduino board. It provides a simple and user-friendly interface for programming Arduino microcontrollers using a simplified version of the C++ programming language.
 
