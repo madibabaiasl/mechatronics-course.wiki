@@ -99,7 +99,6 @@ The **baud rate** is a critical parameter in **serial communication**, defining 
 
 1. **Establishing Communication Parameters:** Both the **sending and receiving devices** need to agree on several communication parameters before starting the transmission. These include:
 - **Baud rate:** The speed of the transmission, in bits per second (bps).
-- **Data bits:** The number of bits in each data packet (commonly 7 or 8, but we'll use 8 for simplicity, and since "1010" requires at least 4 bits).
 
 2. **Start Bit**: Transmission begins with the sender placing a start bit on the communication line. The start bit signals the receiver that a new data packet is coming. The start bit is always one bit long and is typically a 0 (a transition from high to low voltage in the signal).
 
