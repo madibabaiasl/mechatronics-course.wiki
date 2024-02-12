@@ -265,8 +265,7 @@ To download the Arduino IDE (Integrated Development Environment), you can follow
 
 1. Go to the official Arduino website at https://www.arduino.cc/.
 
-2. **Navigate to the Software Page:**
-   On the Arduino website, find the "Software" tab or section. This is usually located in the main menu.
+2. On the Arduino website, find the "Software" tab or section. This is usually located in the main menu.
 
 3. **Choose Your Operating System:**
    Arduino IDE is compatible with Windows, macOS, and Linux. Click on the appropriate download link based on your operating system.
