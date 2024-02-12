@@ -40,7 +40,12 @@ From this example, we can say that **analog communication** transmits **informat
 
 **Digital communication**, in contrast, represents information using **discrete binary codes** (0s and 1s). This method offers several advantages over analog communication, particularly in applications requiring **precision**, such as mechatronics. 
 
-**digital vs analog signal photo here**
+<figure>
+<p align="center">
+<img width="239" alt="digital vs analog signals" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/2052ff34-f639-4616-aa9e-4f3e806bd461">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 ### Digital Signal Transmission - Parallel Communication
 
