@@ -136,6 +136,8 @@ https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7b9ef0b4-05
 
 Here we communicated 00001010 which is the decimal number 10. 
 
+***
+
 **Class Activity: Serial Communication Protocol Design and Analysis**
 
 **Scenario:** Imagine you are working on a mechatronics project that involves **designing a serial communication protocol between two devices**: a **sensor module** and a **control unit**. The sensor module sends sensor readings to the control unit for processing and decision-making. The communication needs to be robust, and efficient to ensure reliable operation under varying environmental conditions.
@@ -153,6 +155,8 @@ Here we communicated 00001010 which is the decimal number 10.
 3. **Transmission Sequence:**
 - Outline the sequence of bits (including start bit, data bits, and stop bits) for transmitting a sensor reading of 523. Assume the data bits are transmitted least significant bit (LSB) first.
 - Calculate the **total transmission time** for one packet at your chosen baud rate.
+
+***
 
 ## Brief introduction to microcontrollers
 
