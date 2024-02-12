@@ -93,7 +93,7 @@ Serial communication relies on **pre-agreed timing settings** (**baud rate**) be
 
 The **baud rate** is a critical parameter in **serial communication**, defining the **number of signal changes (symbols) per second**. In simple cases where each symbol represents one bit, the baud rate directly corresponds to bits per second (bps). Both the **sender and receiver must agree on the baud rate** to ensure accurate data transmission and reception.
 
-**Accurate timing** ensures that the receiver can distinguish between individual bits in the data stream, even though they are sent sequentially over the same wire. If the timing on the sender and receiver sides does not match precisely, bits can be misinterpreted, leading to errors in the transmitted data. Therefore, in asynchronous communication, both parties must start "listening" to a bit at the correct moment and for the correct duration to accurately reconstruct the original message from the sequence of bits.
+**Accurate timing** ensures that the receiver can distinguish between individual bits in the data stream, even though they are sent sequentially over the same wire. If the timing on the sender and receiver sides does not match precisely, bits can be misinterpreted, leading to errors in the transmitted data. Therefore, both parties must start "listening" to a bit at the correct moment and for the correct duration to accurately reconstruct the original message from the sequence of bits.
 
 Say we want to send the binary data "1010" over serial communication, we should follow a specific sequence of steps to encode and transmit the data according to the agreed-upon protocol parameters, such as baud rate, data bits, and stop bits. Here's how the process would typically unfold:
 
