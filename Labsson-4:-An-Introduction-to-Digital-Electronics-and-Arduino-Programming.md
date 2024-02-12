@@ -84,6 +84,13 @@ In **serial communication**, the timing of each bit is crucial for accurately tr
 
 Serial communication relies on **pre-agreed timing settings** (**baud rate**) between the sender and receiver to ensure that both interpret the start and end of each bit correctly. The data stream is organized into **packets**, with each packet beginning with **a start bit**, followed by **the data bits**, and one or more **stop bits** to signal the end of the packet. Start bit signals the **beginning of a new data packet**. It's usually a transition from a high voltage (idle state) to a low voltage. Data bits are the actual binary data being transmitted. The number of data bits can vary, but **8 bits** (1 byte) is common. Stop bits mark the **end of the data packet**. There can be **one or more stop bits**, indicating the line is returning to the idle state (usually high voltage) and ready for the next packet.
 
+<figure>
+<p align="center">
+<img width="488" alt="data packet" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/c01bb9c0-b0e4-4436-a6d4-7f9e28d72673">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
 The **baud rate** is a critical parameter in **serial communication**, defining the **number of signal changes (symbols) per second**. In simple cases where each symbol represents one bit, the baud rate directly corresponds to bits per second (bps). Both the sender and receiver must agree on the baud rate to ensure accurate data transmission and reception.
 
 **Accurate timing** ensures that the receiver can distinguish between individual bits in the data stream, even though they are sent sequentially over the same wire. If the timing on the sender and receiver sides does not match precisely, bits can be misinterpreted, leading to errors in the transmitted data. Therefore, in asynchronous communication, both parties must start "listening" to a bit at the correct moment and for the correct duration to accurately reconstruct the original message from the sequence of bits.
