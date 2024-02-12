@@ -348,7 +348,8 @@ Upon **forward-biasing**, the diode initially shows **infinite resistance**, whi
 
 Hence, a **diode's resistance varies dynamically** with the **applied voltage**, categorizing it as an **active component** that actively modulates its resistance based on external conditions.
 
-## Guidelines for lab report
-- The guidelines and report format is pretty much like the previous lab reports. 
+## Guidelines for the lab report
+
+The guidelines and report format is pretty much like the previous lab reports. 
 
 Good luck!
