@@ -28,7 +28,7 @@ The **digital system divides the joint's rotational range into discrete steps**,
 
 **Class Activity:** In the above scenario where we want to represent the joint angles between 0 and 180 with a 4-bit digital system, write the **digital code** and the **corresponding angles**. 
 
-\textcolor{blue}{\text{Class Activity: In the above scenario where we want to represent the joint angles between 0 and 180 with a 4 bit digital system, write the digital code and the corresponding angles.}}
+$`\textcolor{blue}{\text{Class Activity: In the above scenario where we want to represent the joint angles between 0 and 180 with a 4 bit digital system, write the digital code and the corresponding angles.}}`$
 
 **Digital signals** are inherently more **resistant to noise**. Even if a signal is distorted, as long as it can be identified as closer to a 0 or a 1, the correct command can be recovered. This ensures that the robotic arm **reaches the intended position with high accuracy**, regardless of environmental noise.
 
