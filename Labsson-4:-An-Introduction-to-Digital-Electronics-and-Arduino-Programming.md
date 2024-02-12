@@ -214,7 +214,7 @@ Key features of Arduino include:
 </p>
 </figure>
 
-2. **Arduino IDE (Integrated Development Environment):** The Arduino IDE is a software tool that allows users to write, **compile** (i.e. changed into the machine language), and upload code to the Arduino board. It provides a simple and user-friendly interface for programming Arduino microcontrollers using a simplified version of the C++ programming language.
+2. **Arduino IDE (Integrated Development Environment):** The Arduino IDE is a software tool that allows users to write, **compile** (i.e. change into the machine language), and upload code to the Arduino board. It provides a simple and user-friendly interface for programming Arduino microcontrollers using a simplified version of the C++ programming language.
 
 3. **Arduino Language:** Arduino programming uses a **variant of C++** with additional libraries and functions specifically tailored for ease of use. Users can write code to control the behavior of the microcontroller and interact with various sensors, actuators, and other electronic components.
 
