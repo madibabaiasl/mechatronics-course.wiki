@@ -26,7 +26,11 @@ The joint's **rotational angle** is controlled by **digital signals**, which are
 
 The **digital system divides the joint's rotational range into discrete steps**, with each step represented by a unique binary code. This allows for very **precise control** over the joint's position. For instance, if the system uses a **4-bit code**, it can represent **16 distinct positions ($`2^4 = 16`$)**, with each code corresponding to a specific angle (e.g., "0101" might represent 60 degrees, "1010" might represent 120 degrees, and so on). 
 
+***
+
 **Class Activity:** In the above scenario where we want to represent the joint angles between 0 and 180 with a 4-bit digital system, write the **digital code** and the **corresponding angles**. 
+
+***
 
 **Digital signals** are inherently more **resistant to noise**. Even if a signal is distorted, as long as it can be identified as closer to a 0 or a 1, the correct command can be recovered. This ensures that the robotic arm **reaches the intended position with high accuracy**, regardless of environmental noise.
 
