@@ -351,8 +351,9 @@ Note that in practice, we also use **another fixed resistor** to protect the LED
 
 - Replace the pot with your handmade variable resistor, and see if it also works. 
 
-## Guidelines for lab report
-- The guidelines and report format is pretty much like the previous lab report. 
+## Guidelines for the lab report
+
+The guidelines and report format is pretty much like the previous lab report. 
 
 Good luck!
 
