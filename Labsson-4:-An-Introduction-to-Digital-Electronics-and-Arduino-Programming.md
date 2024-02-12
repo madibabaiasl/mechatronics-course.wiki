@@ -267,27 +267,21 @@ To download the Arduino IDE (Integrated Development Environment), you can follow
 
 2. On the Arduino website, find the "Software" tab or section. This is usually located in the main menu.
 
-3. **Choose Your Operating System:**
-   Arduino IDE is compatible with Windows, macOS, and Linux. Click on the appropriate download link based on your operating system.
+3. Arduino IDE is compatible with Windows, macOS, and Linux. Click on the appropriate download link based on your operating system.
 
-4. **Download the Arduino IDE:**
-   Once you've selected your operating system, you'll be directed to a page where you can download the Arduino IDE. Click on the download link provided.
+4. Once you've selected your operating system, you'll be directed to a page where you can download the Arduino IDE. Click on the download link provided.
 
-5. **Select the Correct Version:**
-   Choose the version of the Arduino IDE that you want to download. The website might offer both the stable version and a beta version. For most users, the stable version is recommended.
+5. Choose the version of the Arduino IDE that you want to download. The website might offer both the stable version and a beta version. For most users, the stable version is recommended.
 
-6. **Download and Install:**
-   After clicking the download link, you will be redirected to a page with download options. Click on the download link for your operating system, and the download process will begin.
+6. After clicking the download link, you will be redirected to a page with download options. Click on the download link for your operating system, and the download process will begin.
 
-7. **Install the Arduino IDE:**
-   Once the download is complete, follow the installation instructions for your specific operating system. The installation process is generally straightforward.
+7. Once the download is complete, follow the installation instructions for your specific operating system. The installation process is generally straightforward.
 
    - **Windows:** Run the installer (.exe) file and follow the on-screen instructions.
    - **macOS:** Open the downloaded .dmg file, drag the Arduino IDE icon to the Applications folder, and follow any additional instructions.
    - **Linux:** Extract the downloaded archive, navigate to the extracted folder, and run the `install.sh` script. Follow any prompts during the installation.
 
-8. **Launch the Arduino IDE:**
-   After the installation is complete, you can launch the Arduino IDE. If you're using Windows, you can find it in the Start menu. On macOS, it will be in your Applications folder. For Linux, you can launch it from the terminal or use the application menu, depending on your desktop environment.
+8. After the installation is complete, you can launch the Arduino IDE. If you're using Windows, you can find it in the Start menu. On macOS, it will be in your Applications folder. For Linux, you can launch it from the terminal or use the application menu, depending on your desktop environment.
 
 You have now successfully downloaded and installed the Arduino IDE on your computer. We will use it to write, compile, and upload code to Arduino boards for our projects.
 
