@@ -234,7 +234,12 @@ Let's focus on the hardware differences between a typical Arduino board and a ge
    - **Arduino Board:** Arduino boards typically come with an integrated **microcontroller**, voltage regulators (you can source 6-20 V into the power connector and the voltage regulator will regulate it down to 3.3 - 5 V on the board), crystal oscillators, USB interfaces, and often have built-in LEDs and buttons. These components are designed to simplify the prototyping process [2].
    - **Generic Microcontroller:** A generic microcontroller often comes as a standalone chip without the additional integrated components. Users need to design and implement external circuitry, such as power regulation and communication interfaces, to use the microcontroller effectively.
 
-![Board breakdown [2]](https://bdavison.napier.ac.uk/iot/Notes/microprocessors/img/ArduinoUnoR3.png)
+<figure>
+<p align="center">
+<img width="925" alt="arduino board" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/05039eb4-e6d8-4cb8-bc85-2732a05f0f2d">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 2. **Form Factor:**
    - **Arduino Board:** Arduino boards usually follow standardized form factors, making them compatible with a variety of shields (additional boards that can be stacked on top for added functionalities). Common form factors include the Uno, Mega, Nano, etc.
