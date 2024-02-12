@@ -173,8 +173,7 @@ Key features of microcontrollers include:
 
 <figure>
 <p align="center">
-<img width="630" alt="core features of microcontrollers" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/500badf8-4e0c-4a9b-9985-0c70e5e5aa98
-">
+<img width="630" alt="core features of microcontrollers" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/9a0e3c18-bf54-4fa8-bfcb-66232c526383">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
