@@ -263,8 +263,7 @@ In summary, the main hardware differences lie in the integrated components, form
 
 To download the Arduino IDE (Integrated Development Environment), you can follow these steps:
 
-1. **Visit the Arduino Website:**
-   Go to the official Arduino website at https://www.arduino.cc/.
+1. Go to the official Arduino website at https://www.arduino.cc/.
 
 2. **Navigate to the Software Page:**
    On the Arduino website, find the "Software" tab or section. This is usually located in the main menu.
