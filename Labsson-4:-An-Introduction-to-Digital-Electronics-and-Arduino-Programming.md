@@ -4,6 +4,10 @@ In this Labsson, we will delve into **digital control systems** and their pivota
 
 ## Digital vs. Analog Communication 
 
+
+https://github.com/madibabaiasl/mechatronics-course/assets/118206851/5ac7975d-9ebe-4c92-a7e8-eb51873da480
+
+
 ### Analog Communication in an Example of Robotic Arms in a Factory
 
 Imagine a state-of-the-art production facility tasked with assembling intricate components of a smartphone—a process that demands high precision and flexibility. The facility employs advanced **robotic arms**, which are integral to the assembly line, performing tasks such as placing microchips on circuit boards, soldering tiny connections, and assembling delicate touchscreens.
