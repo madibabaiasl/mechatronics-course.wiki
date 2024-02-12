@@ -181,7 +181,7 @@ Key features of microcontrollers include:
 
 1. **Processor Core:** Microcontrollers have a central processing unit (CPU) that carries out the instructions stored in their memory.
 
-2. **Memory:** Microcontrollers typically have both program memory (where the software or firmware is stored, non-removable) and data memory (used for storing variables and runtime data, which is volatile).
+2. **Memory:** Microcontrollers typically have both program memory or flash memory (where the software or firmware is stored, non-removable) and data memory or RAM (used for storing variables and runtime data, which is volatile).
 
 3. **Peripherals:** Microcontrollers come with built-in peripherals such as timers, counters, communication interfaces (e.g., UART, SPI, I2C), analog-to-digital converters (ADC), and digital-to-analog converters (DAC). These peripherals enable microcontrollers to interact with the external world using low-voltage electrical signals.
 
