@@ -285,3 +285,8 @@ You have now successfully downloaded and installed the Arduino IDE on your compu
 
 - [1] Arduino website. "https://www.arduino.cc/education." *Arduino Education*, 2024.
 - [2] Internet of things website. "https://bdavison.napier.ac.uk/iot/Notes/microprocessors/arduino/.", 2024.
+
+## Guidelines for the lab report
+- The guidelines and report format is pretty much like the previous lab reports. 
+
+Good luck!
