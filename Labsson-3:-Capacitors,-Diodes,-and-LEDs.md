@@ -242,7 +242,7 @@ The **current-voltage (I-V) characteristic curve** of a diode is a **graphical**
 
 <figure>
 <p align="center">
-<img width="552" alt="diode i-v characteristic" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/c23bed73-3757-444d-ab73-a636d03e6818">
+<img width="552" alt="diode i-v characteristic" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/bf616e10-aeec-4862-a223-6e66abdfb602">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
