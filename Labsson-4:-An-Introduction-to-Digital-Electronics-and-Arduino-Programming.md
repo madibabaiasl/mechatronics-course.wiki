@@ -28,7 +28,7 @@ The **digital system divides the joint's rotational range into discrete steps**,
 
 ***
 
-**Class Activity:** In the above scenario where we want to represent the joint angles between 0 and 180 with a 4-bit digital system, write the **digital code** and the **corresponding angles**. 
+**Class Activity:** In the above scenario where we want to represent the joint angles between 0 and 180 with a 4-bit digital system, write the **digital codes** and the **corresponding angles**. 
 
 ***
 
