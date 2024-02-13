@@ -211,6 +211,7 @@ If the **program is properly compiled**, we can now **upload it to the board** b
 
 ## Guidelines for the lab report
 
-The guidelines and report format is pretty much like the previous lab reports but you should also submit a **video** showing that the implementation of the project works. 
+- The guidelines and report format is pretty much like the previous lab reports but you should also **submit a video** showing that the implementation of the project works. 
+- **Creative twists** to projects have **extra credits**. 
 
 Good luck!
