@@ -199,7 +199,7 @@ If the **program is properly compiled**, we can now **upload it to the board** b
 
 - Change the **blinking periods** to get different blinking patterns by tuning the delay period. 
 - Replace the pin 13 with another pin number of your choice. 
-- Change the program and instead of controlling one LED, **control two or more LEDs**. Feel free to get creative and for example design **traffic lights** or **light chaser** or a **Morse Code** for a word or whatever comes to your mind.  
+- Change the program and instead of controlling one LED, **control two or more LEDs**. Feel free to get creative and for example design **traffic lights** or **light chaser** or a **Morse Code** for a word like SOS or whatever comes to your mind.  
 
 **Notes:**
 
