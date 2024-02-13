@@ -117,7 +117,7 @@ Here's the "Blink" program code (**try to build up to this program by first turn
 
 ```cpp
 // Define the LED pin
-const int LED_PIN = 13;
+int LED_PIN = 13;
 
 // Setup function - runs once when the Arduino is powered on or reset
 void setup() {
@@ -144,9 +144,9 @@ Now, let's break down the program step by step:
 
 **Define the LED Pin:**
    ```cpp
-   const int LED_PIN = 13;
+   int LED_PIN = 13;
    ```
-This line declares a constant variable named `LED_PIN` and assigns it the value 13. This is the pin to which the LED is connected on the Arduino Uno.
+This line declares an integer variable named `LED_PIN` and assigns it the value 13. This is the pin to which the LED is connected on the Arduino Uno.
 
 **Setup Function:**
    ```cpp
