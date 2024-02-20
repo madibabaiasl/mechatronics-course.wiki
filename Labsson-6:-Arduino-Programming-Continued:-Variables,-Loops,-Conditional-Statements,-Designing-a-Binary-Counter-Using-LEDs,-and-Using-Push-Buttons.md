@@ -374,7 +374,7 @@ Here, we want to enable **a single button press** to toggle the LED’s state be
 Now, the logic should be that **when the previous state is different from the current state, then a toggle action (if it was 0, it should be 1 now and vice versa) should occur**. This means if the button was not pressed in the last cycle (indicating a `HIGH` state due to the pull-up configuration) and is pressed now (indicating a `LOW` state), the LED's state should change. This approach uses the edge detection technique, where the transition from `HIGH` to `LOW` triggers the action, ensuring that the LED toggles between on and off with each press of the button.
 
 - Modify your code to introduce a **boolean variable** that **tracks** the LED's current state (on or off). Within the loop function, implement logic to detect the transition from a non-pressed to a pressed state of the pushbutton. Upon detecting this transition, invert the LED's state:
-  - Define a boolean variable to store the LED's state (it is either 0 or 1) and a variable to remember the last state of the pushbutton.
+  - Define a **boolean variable to store the LED's state** (it is either 0 or 1) and **a boolean variable to remember the last state of the pushbutton**.
   - In the loop, first, read the pushbutton's current state. Compare it with its state during the last iteration. If a change from `HIGH` to `LOW` is detected (button press), toggle the LED's state.
   - Incorporate a short delay after detecting a button press to avoid bouncing effects, which can cause the circuit to misinterpret a single press as multiple inputs.
 
