@@ -337,7 +337,7 @@ For the **4-lead push buttons** that we have in our kit, the leads pointing towa
 Based on this goal, this is a guide on what you need to do for the circuit and the code:
 
 - Connect the push button through a pull up resistor to Arduino's 5 v 
-- Now read off of the connection between this lead and the pull up resistor using one of Arduino's digital pins. 
+- We want to read off of the connection between this lead and the pull up resistor using one of Arduino's digital pins (decide what pin you want to use for this purpose). 
 - The push button's other lead should be connected to GND of Arduino.
 - Open up your IDE and the Serial Monitor (open it using a button on the upper right corner of the IDE). 
   - at the beginning of the code, define a variable for the read pin and assign it to a digital pin 
