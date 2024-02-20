@@ -102,7 +102,7 @@ Let's break down each part of the `for` loop for this example:
 
 - **Condition:** `i < 5;` Before each iteration of the loop, the condition is checked. If this condition evaluates to `true`, the loop continues; if it evaluates to `false`, the loop terminates. Here, the loop will continue as long as `i` is less than 5.
 
-- **Iteration (Update):** `i++` **After each execution of the loop's body**, the update expression is executed. Here, `i++` increments `i` by 1. This incrementation moves the loop towards its termination condition (i.e., i reaching 5).
+- **Iteration (Update):** `i++` After each execution of the loop's body, the update expression is executed. Here, `i++` increments `i` by 1. This incrementation moves the loop towards its termination condition (i.e., i reaching 5).
 
 - **Code to be repeated:** The comment `// Code to be repeated` is a placeholder for any statements or commands you want to execute repeatedly. In each iteration, this block of code will run until the loop condition (`i < 5`) becomes `false`.
 
