@@ -388,7 +388,7 @@ Now, the logic should be that **when the previous state is different from the cu
 
 ## Guidelines for the lab report
 
-- The guidelines and report format is pretty much like the previous lab reports but you should also **submit a video** showing that the implementation of the project works. Creative twists have extra credit as always. 
+- The guidelines and report format is pretty much like the previous lab reports but you should also **submit a video** showing that the implementation of the projects works. Creative twists have extra credits as always. 
 - **Submit your code** as well. You can send a link to a GitHub repository or directly submit your Arduino code. 
 
 Good luck!
