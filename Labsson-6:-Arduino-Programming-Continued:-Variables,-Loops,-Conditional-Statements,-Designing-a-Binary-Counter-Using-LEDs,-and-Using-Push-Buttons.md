@@ -346,7 +346,7 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
   - in the `loop` function, read the value from the read pin using `digitalRead` function (do not forget to declare it before the `setup` function)
   - now print the value on the Serial monitor using `Serial.println` function.
   - put a small delay at the end for easy reading
-  - now verify and upload the code to your and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? 
+  - now verify and upload the code to your Arduino and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? 
 
 With the pushbutton now operational and the Arduino accurately interpreting its state, we can use this functionality to do something. 
 
