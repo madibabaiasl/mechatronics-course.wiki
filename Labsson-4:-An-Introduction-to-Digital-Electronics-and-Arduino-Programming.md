@@ -195,7 +195,14 @@ Key features of microcontrollers include:
 
 6. **Power Management:** Microcontrollers often include power management features to optimize energy consumption, making them suitable for battery-powered and energy-efficient applications.
 
-7. **Programming:** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled and then loaded onto the microcontroller's **memory**.
+7. **Programming:** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled and then loaded onto the microcontroller's **memory**:
+
+<figure>
+<p align="center">
+<img width="1121" alt="compiling a programming and uploading it to the arduino" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1aa56ff0-9c9b-4a95-8a7e-d34df9f46b57">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 Microcontrollers find applications in various fields, including robotics, home automation, medical devices, automotive control systems, smart appliances, and more. Their versatility, compact size, and cost-effectiveness make them essential components in the development of embedded systems and electronic products. **Popular microcontroller families** include those from companies like **Atmel** (now a part of Microchip), **Microchip**, **STMicroelectronics**, and **Texas Instruments**, among others.
 
