@@ -355,7 +355,7 @@ With the pushbutton now operational and the **Arduino accurately interpreting it
 **Objective 2:** Utilize the operational pushbutton (the input) to control an LED (the output) to implement a simple digital circuit.
 
 - Now, on one side of the breadboard, connect one LED using a **current limiting resistor** to one digital pin of the Arduino. Don't forget to ground the shorter pin. 
-- In your program, initiate a variable specifically for the LED and assign it to a designated digital pin on the Arduino board. Don't forget to set the pin mode to output. 
+- In your program, initiate a variable specifically for the LED and assign it to a designated digital pin on the Arduino board. Don't forget to **set the pin mode to output**. 
 - Now in your `loop` function, use the `if` condition to **check the state of the pushbutton**; if the button is pressed (indicating an input of `LOW` due to the **pull-up configuration**), then turn the LED on by setting the corresponding digital pin to `HIGH`. Conversely, if the button is not pressed, turn the LED off by setting the pin to `LOW`.
 - Once you have completed the setup and programming, upload the code to your Arduino board. Press the pushbutton and observe whether the LED turns on and release the button to check if the LED turns off. If it is a bit sluggish, change the delay time. 
 ***
