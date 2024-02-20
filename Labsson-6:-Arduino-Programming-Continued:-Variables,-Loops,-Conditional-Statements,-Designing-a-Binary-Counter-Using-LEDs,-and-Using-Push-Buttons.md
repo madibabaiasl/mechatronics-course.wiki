@@ -348,6 +348,40 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
   - put a small delay at the end for easy reading
   - now verify and upload the code to your Arduino and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? 
 
+**Simplifying the Circuit with Arduino's Internal Pull-Up Resistor**
+
+Instead of connecting an **external pull-up resistor** to the pushbutton and the Arduino's 5V supply (which is the common practice in electronics), you can utilize the **Arduino's internal pull-up resistor**. This simplifies your circuit by reducing the number of external components needed. Here's how to modify your setup:
+
+1. Connect one lead of the pushbutton to an Arduino digital pin. Choose a digital pin (for example, pin 2) to connect to one side of the pushbutton.
+2. Connect the other lead of the pushbutton to the Arduino's ground (GND).
+3. Activate the internal pull-up resistor in your code. This is done by configuring the pin mode to `INPUT_PULLUP` in the setup function of your Arduino sketch.
+
+Here is an example Arduino code using **internal Pull-Up**:
+
+```C++
+// Define the pin connected to the pushbutton
+int buttonPin = 2; // Example using digital pin 2
+// Declare the variable to store button state
+int buttonState;
+void setup() {
+  // Initialize Serial communication
+  Serial.begin(9600);
+
+  // Set the button pin as input with internal pull-up enabled
+  pinMode(buttonPin, INPUT_PULLUP);
+}
+
+void loop() {
+  // Read the state of the button
+  buttonState = digitalRead(buttonPin);
+
+  // Print the button state to the Serial Monitor
+  Serial.println(buttonState);
+
+  // Delay for a moment to make the Serial output readable
+  delay(500); // Delay in milliseconds
+}
+```
 With the pushbutton now operational and the **Arduino accurately interpreting its state**, we can use this functionality to do something. 
 
 ***
