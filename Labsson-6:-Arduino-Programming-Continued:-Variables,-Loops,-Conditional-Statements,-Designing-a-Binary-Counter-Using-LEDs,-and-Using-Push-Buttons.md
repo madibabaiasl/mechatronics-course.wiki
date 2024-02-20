@@ -334,7 +334,7 @@ For the **4-lead push buttons** that we have in our kit, the leads pointing towa
 ***
 **Objective 1:** Connecting a pushbutton through a pull-up resistor to an Arduino, and reading the **button's state** via one of the Arduino's digital input pins through the Serial Monitor.
 
-Based on these goals, this is a guide on what you need to do for the circuit and the code:
+Based on this goal, this is a guide on what you need to do for the circuit and the code:
 
 - Connect the push button through a pull up resistor to Arduino's 5 v 
 - Now read off of the connection between this lead and the pull up resistor using one of Arduino's digital pins. 
