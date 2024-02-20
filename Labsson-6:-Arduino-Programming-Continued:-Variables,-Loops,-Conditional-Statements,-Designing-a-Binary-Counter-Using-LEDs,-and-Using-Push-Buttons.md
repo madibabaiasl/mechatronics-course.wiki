@@ -350,16 +350,16 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
 
 **Simplifying the Circuit with Arduino's Internal Pull-Up Resistor**
 
-Instead of connecting an **external pull-up resistor** to the pushbutton and the Arduino's 5V supply (which is the common practice in electronics), you can utilize the **Arduino's internal pull-up resistor**. This simplifies your circuit by reducing the number of external components needed. Here's how to modify your setup:
+Instead of connecting an **external pull-up resistor** to the push button and the Arduino's 5V supply (which is the common practice in electronics), you can utilize the **Arduino's internal pull-up resistor**. This simplifies your circuit by reducing the number of external components needed. Here's how to modify your setup:
 
-1. Connect one lead of the pushbutton to an Arduino digital pin. Choose a digital pin (for example, pin 2) to connect to one side of the pushbutton.
-2. Connect the other lead of the pushbutton to the Arduino's ground (GND).
+1. Connect one lead of the push button to an Arduino digital pin. Choose a digital pin (for example, pin 2) to connect to one side of the push button.
+2. Connect the other lead of the push button to the Arduino's ground (GND).
 3. Activate the internal pull-up resistor in your code. This is done by configuring the pin mode to `INPUT_PULLUP` in the setup function of your Arduino sketch.
 
 Here is an example Arduino code using **internal Pull-Up**:
 
 ```C++
-// Define the pin connected to the pushbutton
+// Define the pin connected to the push button
 int buttonPin = 2; // Example using digital pin 2
 // Declare the variable to store button state
 int buttonState;
@@ -382,21 +382,21 @@ void loop() {
   delay(500); // Delay in milliseconds
 }
 ```
-With the pushbutton now operational and the **Arduino accurately interpreting its state**, we can use this functionality to do something. 
+With the push button now operational and the **Arduino accurately interpreting its state**, we can use this functionality to do something. 
 
 ***
 
-**Objective 2:** Utilize the operational pushbutton (the input) to control an LED (the output) to implement a simple digital circuit.
+**Objective 2:** Utilize the operational push button (the input) to control an LED (the output) to implement a simple digital circuit.
 
 - Now, on one side of the breadboard, connect one LED using a **current limiting resistor** to one digital pin of the Arduino. Don't forget to ground the shorter pin. 
 - In your program, initiate a variable specifically for the LED and assign it to a designated digital pin on the Arduino board. Don't forget to **set the pin mode to output**. 
-- Now in your `loop` function, use the `if` condition to **check the state of the pushbutton**; if the button is pressed (indicating an input of `LOW` due to the **pull-up configuration**), then turn the LED on by setting the corresponding digital pin to `HIGH`. Conversely, if the button is not pressed, turn the LED off by setting the pin to `LOW`.
-- Once you have completed the setup and programming, upload the code to your Arduino board. Press the pushbutton and observe whether the LED turns on and release the button to check if the LED turns off. If it is a bit sluggish, change the delay time. 
+- Now in your `loop` function, use the `if` condition to **check the state of the push button**; if the button is pressed (indicating an input of `LOW` due to the **pull-up configuration**), then turn the LED on by setting the corresponding digital pin to `HIGH`. Conversely, if the button is not pressed, turn the LED off by setting the pin to `LOW`.
+- Once you have completed the setup and programming, upload the code to your Arduino board. Press the push button and observe whether the LED turns on and release the button to check if the LED turns off. If it is a bit sluggish, change the delay time. 
 ***
 
-**Objective 3:** Implementing a **Toggle Switch** Using a Pushbutton to Control an LED. 
+**Objective 3:** Implementing a **Toggle Switch** Using a Push button to Control an LED. 
 
-Here, we want to enable **a single button press** to toggle the LED’s state between on and off, rather than requiring the button to be held down for continuous illumination. Note that when the pushbutton was not pressed, the digital pin read a `HIGH` signal due to the pull-up resistor configuration and when the pushbutton is pressed, the digital pin read a `LOW` signal as you also saw on serial monitor:
+Here, we want to enable **a single button press** to toggle the LED’s state between on and off, rather than requiring the button to be held down for continuous illumination. Note that when the push button was not pressed, the digital pin read a `HIGH` signal due to the pull-up resistor configuration and when the push button is pressed, the digital pin read a `LOW` signal as you also saw on serial monitor:
 
 <figure>
 <p align="center">
@@ -407,12 +407,12 @@ Here, we want to enable **a single button press** to toggle the LED’s state be
 
 Now, the logic should be that **when the previous state is different from the current state, then a toggle action (if it was 0, it should be 1 now and vice versa) should occur**. This means if the button was not pressed in the last cycle (indicating a `HIGH` state due to the pull-up configuration) and is pressed now (indicating a `LOW` state), the LED's state should change. This approach uses the edge detection technique, where the transition from `HIGH` to `LOW` triggers the action, ensuring that the LED toggles between on and off with each press of the button.
 
-- Modify your code to introduce a **boolean variable** that **tracks** the LED's current state (on or off). Within the loop function, implement logic to detect the transition from a non-pressed to a pressed state of the pushbutton. Upon detecting this transition, invert the LED's state:
-  - Define a **boolean variable to store the LED's state** (it is either 0 or 1) and **a boolean variable to remember the last state of the pushbutton**.
-  - In the loop, first, **read the pushbutton's current state**, and then **compare it with its state during the last iteration**. If a change from `HIGH` to `LOW` is detected (button press), toggle the LED's state.
+- Modify your code to introduce a **boolean variable** that **tracks** the LED's current state (on or off). Within the loop function, implement logic to detect the transition from a non-pressed to a pressed state of the push button. Upon detecting this transition, invert the LED's state:
+  - Define a **boolean variable to store the LED's state** (it is either 0 or 1) and **a boolean variable to remember the last state of the push button**.
+  - In the loop, first, **read the push button's current state**, and then **compare it with its state during the last iteration**. If a change from `HIGH` to `LOW` is detected (button press), toggle the LED's state.
   - Incorporate a short delay after detecting a button press to avoid bouncing effects, which can cause the circuit to misinterpret a single press as multiple inputs.
 
-- Upload the revised code to your Arduino. Test the toggle functionality by pressing the pushbutton. Each press should change the LED's state from off to on or on to off, regardless of how long the button is pressed.
+- Upload the revised code to your Arduino. Test the toggle functionality by pressing the push button. Each press should change the LED's state from off to on or on to off, regardless of how long the button is pressed.
 
 ***
 
