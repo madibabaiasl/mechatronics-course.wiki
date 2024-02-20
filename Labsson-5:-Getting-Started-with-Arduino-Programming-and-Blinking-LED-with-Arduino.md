@@ -32,27 +32,8 @@ void setup() {
 **void loop()**: The **loop() function** is the heart of an Arduino sketch. Once the setup() function has executed, the Arduino enters an **infinite loop**, **continuously executing the code inside the loop() function**. This is where you place the **main logic** and **actions** of your program. The structure of the loop() function looks like this:
 
 ```C++
-// Define the pin connected to the pushbutton
-int buttonPin = 2; // Example using digital pin 2
-// Declare the variable to store button state
-int buttonState;
-void setup() {
-  // Initialize Serial communication
-  Serial.begin(9600);
-
-  // Set the button pin as input with internal pull-up enabled
-  pinMode(buttonPin, INPUT_PULLUP);
-}
-
 void loop() {
-  // Read the state of the button
-  buttonState = digitalRead(buttonPin);
-
-  // Print the button state to the Serial Monitor
-  Serial.println(buttonState);
-
-  // Delay for a moment to make the Serial output readable
-  delay(500); // Delay in milliseconds
+  // Code for the main logic and actions
 }
 ```
 ### Choosing the Communication Port and the Correct Board of Arduino
