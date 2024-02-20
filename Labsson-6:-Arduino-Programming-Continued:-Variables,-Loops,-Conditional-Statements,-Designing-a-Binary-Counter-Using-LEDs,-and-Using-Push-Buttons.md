@@ -342,7 +342,7 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
 - Open up your IDE and the Serial Monitor (open it using a button on the upper right corner of the IDE). 
   - at the beginning of the code, define a variable for the read pin and assign it to a digital pin 
   - open up your serial monitor using: `Serial.begin(9600);` which as you may recall 9600 is the baud rate. 
-  - define the read pin to be "input" as we are reading from it. 
+  - **define the read pin to be "input" as we are reading from it**. 
   - in the `loop` function, read the value from the read pin using `digitalRead` function (do not forget to declare it before the `setup` function)
   - now print the value on the Serial monitor using `Serial.println` function.
   - put a small delay at the end for easy reading
