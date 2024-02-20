@@ -98,7 +98,7 @@ Example:
 
 Let's break down each part of the `for` loop for this example:
 
-- **Initialization:** `int i = 0;` This part initializes a loop control variable i to 0. It's executed only once at the beginning of the loop.
+- **Initialization:** `int i = 0;` This part initializes a loop control variable `i` to 0. It's executed only once at the beginning of the loop.
 
 - **Condition:** `i < 5;` Before each iteration of the loop, the condition is checked. If this condition evaluates to `true`, the loop continues; if it evaluates to `false`, the loop terminates. Here, the loop will continue as long as `i` is less than 5.
 
