@@ -375,7 +375,7 @@ Now, the logic should be that **when the previous state is different from the cu
 
 - Modify your code to introduce a **boolean variable** that **tracks** the LED's current state (on or off). Within the loop function, implement logic to detect the transition from a non-pressed to a pressed state of the pushbutton. Upon detecting this transition, invert the LED's state:
   - Define a **boolean variable to store the LED's state** (it is either 0 or 1) and **a boolean variable to remember the last state of the pushbutton**.
-  - In the loop, first, read the pushbutton's current state. Compare it with its state during the last iteration. If a change from `HIGH` to `LOW` is detected (button press), toggle the LED's state.
+  - In the loop, first, **read the pushbutton's current state**, and then **compare it with its state during the last iteration**. If a change from `HIGH` to `LOW` is detected (button press), toggle the LED's state.
   - Incorporate a short delay after detecting a button press to avoid bouncing effects, which can cause the circuit to misinterpret a single press as multiple inputs.
 
 - Upload the revised code to your Arduino. Test the toggle functionality by pressing the pushbutton. Each press should change the LED's state from off to on or on to off, regardless of how long the button is pressed.
