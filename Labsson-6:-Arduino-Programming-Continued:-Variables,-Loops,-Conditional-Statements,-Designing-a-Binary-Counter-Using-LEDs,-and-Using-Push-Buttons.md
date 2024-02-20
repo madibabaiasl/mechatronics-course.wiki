@@ -352,7 +352,7 @@ With the pushbutton now operational and the **Arduino accurately interpreting it
 
 ***
 
-**Objective 2:** Utilize the operational pushbutton (the input) to control an LED (the output), implementing a simple interactive digital circuit.
+**Objective 2:** Utilize the operational pushbutton (the input) to control an LED (the output) to implement a simple digital circuit.
 
 - Now, on one side of the breadboard, connect one LED using a current limiting resistor to one digital pin of the Arduino. Don't forget to ground the shorter pin. 
 - In your program, initiate a variable specifically for the LED and assign it to a designated digital pin on the Arduino board. Don't forget to set the pin mode to output. 
