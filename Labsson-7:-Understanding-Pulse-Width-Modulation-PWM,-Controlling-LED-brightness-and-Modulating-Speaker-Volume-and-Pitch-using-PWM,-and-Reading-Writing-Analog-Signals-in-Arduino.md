@@ -55,7 +55,7 @@ In other words, **we used a digital pin but created an analog-like signal**. `an
 
 <figure>
 <p align="center">
-<img width="588" alt="zero percent duty LED brightness" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/ec44338b-8a87-46b3-aa83-c0d1c2858a67">
+<img width="588" alt="zero percent duty LED brightness" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/8d4dabca-e7a8-4dee-86c0-a250ee887363">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
@@ -64,7 +64,7 @@ And when we write `analogWrite(pin, 255)`, this is like `digitalWrite(pin, HIGH)
 
 <figure>
 <p align="center">
-<img width="588" alt="100 percent duty LED brightness" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/555ea0fc-db50-4665-ae60-f8aab2356e99">
+<img width="588" alt="100 percent duty LED brightness" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/e6ea6512-e94f-4d3d-8dcc-800fc2e582dd">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
@@ -73,7 +73,7 @@ What if we write `analogWrite(pin, 127)` (127 is half of 255)? We may expect the
 
 <figure>
 <p align="center">
-<img width="588" alt="50 percent pwm led brightness control" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/b020a9a4-29f0-44e9-a342-150c38f0a4cf">
+<img width="588" alt="50 percent pwm led brightness control" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7a62d449-a9db-440b-9827-f44ba9880e33">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
@@ -102,6 +102,9 @@ As we saw earlier, **Pulse Width Modulation (PWM)** is a technique used in elect
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
+
+![pwm signal](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/3ca4cafb-6dce-4f51-b5aa-3245b5a69491)
+
 
 A PWM signal is a series of **ON and OFF states** with varying durations. The average voltage over one cycle determines the effective voltage. Higher duty cycles result in higher average voltage.
 
