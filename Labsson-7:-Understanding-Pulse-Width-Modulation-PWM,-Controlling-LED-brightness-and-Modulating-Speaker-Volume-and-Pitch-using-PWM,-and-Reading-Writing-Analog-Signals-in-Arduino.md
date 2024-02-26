@@ -268,3 +268,9 @@ Again go to Labsson 2 and review how a "pot" works (include a short review in yo
 
 ***
 
+## Guidelines for the lab report
+
+- The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
+- **Submit your code** as well. You can send a link to a GitHub repository or directly submit your Arduino code. 
+
+Good luck!
