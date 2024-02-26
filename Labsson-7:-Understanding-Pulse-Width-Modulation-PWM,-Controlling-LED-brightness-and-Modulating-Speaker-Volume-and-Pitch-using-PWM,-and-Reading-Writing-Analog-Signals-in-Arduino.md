@@ -94,7 +94,7 @@ As we saw earlier, **Pulse Width Modulation (PWM)** is a technique used in elect
 
 **Definition:** PWM is a method for **encoding analog information** in a **digital signal** by varying the **duty cycle of a square wave**.
 
-**Duty Cycle:** It's the **percentage of time** the signal is high (ON) compared to the total time of one cycle, as shown in the figure below [1]:
+**Duty Cycle:** It's the **percentage of time** the signal is high (ON) compared to the total time of one cycle, as shown in the figure below:
 
 <figure>
 <p align="center">
