@@ -98,13 +98,10 @@ As we saw earlier, **Pulse Width Modulation (PWM)** is a technique used in elect
 
 <figure>
 <p align="center">
-<img width="392" alt="duty cycling" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/0f8cd1e2-8691-4312-bde2-824af01c375e">
+<img width="392" alt="duty cycling" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/3ca4cafb-6dce-4f51-b5aa-3245b5a69491">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
-
-![pwm signal](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/3ca4cafb-6dce-4f51-b5aa-3245b5a69491)
-
 
 A PWM signal is a series of **ON and OFF states** with varying durations. The average voltage over one cycle determines the effective voltage. Higher duty cycles result in higher average voltage.
 
@@ -134,7 +131,7 @@ Here, you will learn how to control the volume and pitch of a sound produced by 
 
 <figure>
 <p align="center">
-<img width="392" alt="connecting a speaker to an arduino" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/995f0142-5948-4eff-aa53-810e59f099db">
+<img width="392" alt="connecting a speaker to an arduino" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/132c78cb-18fb-44da-84cc-1983f34d506e">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
@@ -264,9 +261,8 @@ Again go to Labsson 2 and review how a "pot" works (include a short review in yo
 
 <figure>
 <p align="center">
-<img width="392" alt="mapping analogread to analogwrite" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/8ed37021-c707-4b91-8b87-c29d50de42d1">
+<img width="392" alt="mapping analogread to analogwrite" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/eca38309-62ae-4ab3-89d2-d2d900d9dbfb">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
-
 ***
