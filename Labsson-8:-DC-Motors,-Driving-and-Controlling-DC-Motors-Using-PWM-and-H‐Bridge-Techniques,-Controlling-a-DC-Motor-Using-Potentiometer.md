@@ -2,7 +2,7 @@
 
 In the [previous labsson](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-7:-Understanding-Pulse-Width-Modulation-PWM,-Controlling-LED-brightness-and-Modulating-Speaker-Volume-and-Pitch-using-PWM,-and-Reading-Writing-Analog-Signals-in-Arduino), you were introduced to the concept of **Pulse Width Modulation (PWM)**, and you used it to control LED brightness, modulate speaker volume and pitch, and you also mastered **reading analog signals** in Arduino. We learned the principles of PWM and you saw that PWM is a technique that allows for the **simulation of analog behaviors** using **digital outputs**. 
 
-Building upon this foundational knowledge, in this labsson, we aim to further study the applications of PWM in more advanced scenarios, such as **controlling the speed and direction of DC motors**. 
+Building upon this foundational knowledge, in this labsson, we aim to further study the applications of PWM in more advanced scenarios, such as **controlling the speed of DC motors**. In this labsson, we will study DC motors, how they operate, and how we can drive and control them using PWM and H-Bridge techniques. We will also explore the use of a potentiometer for intuitive control of a DC motor's operational parameters. 
 
 ## Warm-Up Activity: Controlling DC Motor Speed and Direction
 
