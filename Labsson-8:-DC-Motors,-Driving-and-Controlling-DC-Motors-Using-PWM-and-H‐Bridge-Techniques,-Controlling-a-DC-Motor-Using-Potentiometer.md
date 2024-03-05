@@ -103,7 +103,7 @@ To solve the above issue, brushed DC motors use a **commutator**. A commutator i
 
 https://github.com/madibabaiasl/mechatronics-course/assets/118206851/19352a26-61ba-4dfe-9ae5-dac56bf3720a
 
-As you see in the animation above, a commutator is made up of segments of conductive material, typically copper, attached to the motor's rotor (the rotating part of the motor). Each segment is connected to different parts of the rotor winding. As the rotor spins, these segments make and break contact with **stationary brushes** (made of carbon or other conductive materials) that are **connected to the power supply**.
+As you see in the animation above, a commutator is made up of segments of conductive material, typically copper, attached to the motor's rotor (the rotating part of the motor). Each segment is connected to different parts of the rotor winding. As the rotor spins, these segments make and break contact with **stationary brushes** (made of carbon or other materials) that are **connected to the power supply**.
 
 When the rotor (and thus the commutator) begins to turn, the **brushes** remain in contact with the commutator segments. As each segment rotates past the brushes, the electrical connection between the power source and the rotor windings is broken and then re-established with the next segment. This action **reverses the direction of the current** in the windings every half turn (or every half cycle of the rotor's rotation).
 
