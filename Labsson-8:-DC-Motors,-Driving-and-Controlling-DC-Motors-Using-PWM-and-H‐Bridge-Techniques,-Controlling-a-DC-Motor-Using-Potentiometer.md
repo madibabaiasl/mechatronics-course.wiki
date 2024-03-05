@@ -201,7 +201,7 @@ The pins on the IC itself is like this:
 
 <figure>
 <p align="center">
-<img width="392" alt="L298N_pinout" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/598b7ff3-cc40-4c01-a4c3-37010a2d5378">
+<img width="588" alt="L298N_pinout" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/598b7ff3-cc40-4c01-a4c3-37010a2d5378">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
