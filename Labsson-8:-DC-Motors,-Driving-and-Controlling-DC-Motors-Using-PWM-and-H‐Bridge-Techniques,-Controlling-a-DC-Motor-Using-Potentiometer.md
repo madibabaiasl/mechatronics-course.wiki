@@ -101,7 +101,7 @@ But there is an odd thing in the above animation. When the conductor is at a **9
 
 To solve the above issue, brushed DC motors use a **commutator**. A commutator is a **mechanical switch** that plays a crucial role in the operation of brushed DC motors by **reversing the direction of current through the motor's windings at precisely the right moments to ensure continuous rotation**. 
 
-https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/7f3c5b99-397e-407e-9d44-ff22d89f9f84
+https://github.com/madibabaiasl/mechatronics-course/assets/118206851/19352a26-61ba-4dfe-9ae5-dac56bf3720a
 
 As you see in the animation above, a commutator is made up of segments of conductive material, typically copper, attached to the motor's rotor (the rotating part of the motor). Each segment is connected to different parts of the rotor winding. As the rotor spins, these segments make and break contact with **stationary brushes** (made of carbon or other conductive materials) that are **connected to the power supply**.
 
