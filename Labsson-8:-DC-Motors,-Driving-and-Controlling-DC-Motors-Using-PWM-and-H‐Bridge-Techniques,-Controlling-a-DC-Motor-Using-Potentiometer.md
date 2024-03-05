@@ -201,7 +201,7 @@ The pins on the IC itself is like this:
 
 <figure>
 <p align="center">
-<img width="588" alt="L298N_pinout" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/598b7ff3-cc40-4c01-a4c3-37010a2d5378">
+<img width="392" alt="L298N_pinout" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/598b7ff3-cc40-4c01-a4c3-37010a2d5378">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
@@ -210,7 +210,7 @@ The L298N module that incorporates the above IC looks like this:
 
 <figure>
 <p align="center">
-<img width="588" alt="L298N-Module-Pinout" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7bb12a2c-d310-46be-a394-411f71be8f63">
+<img width="392" alt="L298N-Module-Pinout" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7bb12a2c-d310-46be-a394-411f71be8f63">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
