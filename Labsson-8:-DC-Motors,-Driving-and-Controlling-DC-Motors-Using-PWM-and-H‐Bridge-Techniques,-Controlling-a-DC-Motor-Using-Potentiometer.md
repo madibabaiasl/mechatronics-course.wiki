@@ -165,14 +165,14 @@ At the start of this labsson, and in the warmup activity, we controlled the DC m
 
 <figure>
 <p align="center">
-<img width="392" alt="H-bridge_1" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/c6e3a1e2-8b48-4c7c-bf30-4f41624435af">
+<img width="392" alt="H-bridge_1" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/60a669b0-06d0-438f-82b8-f56dbeca3090">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
  
 <figure>
 <p align="center">
-<img width="392" alt="H-bridge_2" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/4a18aa94-e380-4f1e-983d-ef0f59d5b65f">
+<img width="392" alt="H-bridge_2" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/a09c1abe-c630-4576-8970-765e756a89c2">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
