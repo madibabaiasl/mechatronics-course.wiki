@@ -117,11 +117,11 @@ https://github.com/madibabaiasl/mechatronics-course/assets/118206851/787ab4db-b4
 
 To solve the issue of less smooth motion as the armature reaches the 90-degree position, adding more coils to the armature can be an effective strategy. This approach aims to ensure that as one coil is passing through the critical transition point, other coils are positioned in such a way that they are not at this point and thus can continue to produce torque without interruption (each coil has their own set of commutators):
 
-https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/78a2887a-b5e6-4e0b-bdd7-aaa4f1f5cee5
+https://github.com/madibabaiasl/mechatronics-course/assets/118206851/6bc90c8f-e87f-4d07-ada4-cb13ee848eb4
 
 The more coils you add, the smoother the rotation will be:
 
-![more_coils_smooth_motion_dc_motor](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/9a474dd2-68ce-41df-877b-4b656372edcd)
+![more_coils_smooth_motion_dc_motor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/e26df721-dcff-4b16-97c2-4b3f1398757e)
 
 ***
 
