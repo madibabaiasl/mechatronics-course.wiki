@@ -215,7 +215,7 @@ The L298N module that incorporates the above IC looks like this:
 </p>
 </figure>
 
-
+Based on what you have learned about L293D, drive your motor using this module. 
 
 
 
