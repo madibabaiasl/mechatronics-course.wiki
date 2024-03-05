@@ -193,7 +193,7 @@ https://www.engineersgarage.com/l293d-pin-description-and-working/
 
 ## Class Activity: Controlling the Speed and Direction of the DC Motor with Another H-bridge Motor Driver IC L298N
 
-**Objective:** In this class activity, we will explore how to control the speed and direction of a DC motor using the **L298N H-bridge motor driver IC**. The L298N is a powerful, **dual H-bridge driver** designed to handle **larger current loads than the L293D** (it can handle currents up to 2A per channel), making it suitable for driving **a wide range of DC motors**. It operates at higher voltages, typically up to 46V.
+**Objective:** In this class activity, we will explore how to control the speed and direction of a DC motor using the **L298N H-bridge motor driver IC**. The L298N is a powerful, **dual H-bridge driver** (it can control the speed and direction of two DC motors) designed to handle **larger current loads than the L293D** (it can handle currents up to 2A per channel), making it suitable for driving **a wide range of DC motors**. It operates at higher voltages, typically up to 46V. 
 
 - Why does the L298N IC come with a heat sink? 
 
@@ -205,6 +205,17 @@ The pins on the IC itself is like this:
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
+
+The L298N module that incorporates the above IC looks like this:
+
+<figure>
+<p align="center">
+<img width="588" alt="L298N-Module-Pinout" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7bb12a2c-d310-46be-a394-411f71be8f63">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
 
 
 
