@@ -129,11 +129,10 @@ The more coils you add, the smoother the rotation will be:
 
 <figure>
 <p align="center">
-<img width="392" alt="a brushed dc motor" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/b47182c9-7057-4f7e-a21b-34a778963355">
+<img width="392" alt="a brushed dc motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/8ab56062-296c-4a0d-90dc-e49737fa82ee">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
-
 
 Brushed DC motors are among the simplest and most widely used types of electric motors, known for their reliability, simplicity, and ease of control. A brushed DC motor operates on the principle of **electromagnetic induction**. It consists of a **stator** containing fixed permanent magnets (the stationary part) and a **rotor/coil** (the rotating part) connected through a **commutator** and **brushes** to a **voltage source**. 
 
