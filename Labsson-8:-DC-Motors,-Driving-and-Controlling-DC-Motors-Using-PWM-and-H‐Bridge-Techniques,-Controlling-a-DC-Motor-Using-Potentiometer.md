@@ -1,0 +1,199 @@
+## Introduction
+
+In the [previous labsson](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-7:-Understanding-Pulse-Width-Modulation-PWM,-Controlling-LED-brightness-and-Modulating-Speaker-Volume-and-Pitch-using-PWM,-and-Reading-Writing-Analog-Signals-in-Arduino), you were introduced to the concept of **Pulse Width Modulation (PWM)**, and you used it to control LED brightness, modulate speaker volume and pitch, and you also mastered **reading analog signals** in Arduino. We learned the principles of PWM and you saw that PWM is a technique that allows for the **simulation of analog behaviors** using **digital outputs**. 
+
+Building upon this foundational knowledge, in this labsson, we aim to further study the applications of PWM in more advanced scenarios, such as **controlling the speed and direction of DC motors**. 
+
+## Warm-Up Activity: Controlling DC Motor Speed and Direction
+
+**Objective:** This activity aims to introduce you to the basics of **controlling a DC motor's speed and direction using an Arduino**. By engaging in this exercise, you will learn how to use **digital** and **PWM signals** to manipulate a motor's operational characteristics.
+
+**Materials Needed:**
+- 1 x Arduino Uno
+- 1 x DC Motor (use the one that you have in your kit)
+- 1 x Motor Driver (for now let's use the L293D IC that you have in your kit)
+- Jumper wires
+- 1 x Breadboard
+- External Power Supply (depends on motor requirements, for now use the power supply module in your kit)
+- Fan to see the direction of the motor
+
+**Important note 1:** You cannot just **plug the DC motor into the Arduino like LEDs** because DC motors require **more current** than an **Arduino pin can supply**, and the **voltage requirements of a DC motor may exceed what an Arduino can safely handle**. Directly connecting a motor to an Arduino without proper interfacing can lead to **damage of the Arduino's output pins**, or in severe cases, the entire **microcontroller**. To safely control a DC motor with an Arduino, it is essential to use a **motor driver** or an **H-bridge circuit** that can handle the **motor's current and voltage requirements**. These components act as **intermediaries**, **receiving control signals from the Arduino and using an external power source to drive the motor**, thus protecting the Arduino from potential damage.
+
+For the above reason, we use a **motor driver like the L293D IC**, which **can handle higher currents and voltages than the Arduino pins can** directly manage. The L293D IC acts as an **interface** between the Arduino and the DC motor, **effectively translating the low-current control signals from the Arduino into the higher-current signals needed to drive the motor**. 
+
+**Important note 2:** Both the **power supply** and the **motor driver** are **motor dependent**, meaning their specifications must be chosen based on the **requirements of the motor being used**. The **power supply must provide sufficient voltage and current to meet the motor's operational needs**, while the **motor driver** must be capable of **handling the motor's maximum current draw** without **overheating or failing**. From this you can conclude that you **cannot control a bigger motor** with the **current setup** and you will need different power supply and motor driver for that. 
+
+***
+
+First, look up the requirements of the DC motor (look for voltage and stall current ratings) in your kit and make sure that the L293D motor driver (look for the current it can supply and its operational voltage) and the power supply module (what were the most important factors in choosing a power supply?) can provide those requirements.
+- What does the stall current of the dc motor mean?
+- Can you use the aforementioned components to operate an 10 HP (horsepower) DC motor? Why? 
+
+***
+
+### Step-by-Step Guide for Building the Motor Speed and Direction Control Circuit
+
+The first step to control the speed and direction of your DC motor is to build the circuit. Follow the steps below to do this. 
+
+1. Put the power supply module, and the L293D IC on the breadboard. Pay attention to the positive and negative pins of the power supply and make sure that they are corresponding to those of the breadboard. 
+2. Note that the jumpers on the power supply module can be hooked to pins on either side and they can control whether the output voltage is 5 v or 3.3 v. Choose where the jumpers should be based on the requirements. 
+3. Make the ground connection: make sure that your Arduino, power supply module, and the motor controller all have a common ground
+4. Get familiar with the L293D IC pins:
+
+<figure>
+<p align="center">
+<img width="392" alt="L293D pins" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/d2b27e95-d094-4321-8c25-a8e4135d40f4">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+- Note where pin 1 is and how the pins are numbered. 
+- This chip can control the speed and direction of two appropriately-sized DC motors and thats why there are two of everything. Pins on the left side can control one motor and pins on the right can control another motor. So, since we have only one motor, we will use the pins on one side (for example left), so all the following statements are based on these pins. 
+- Pin 1 (EN1): Controls the speed of the motor through PWM, so where should you connect that on Arduino and what line of code is needed for this? Figure this out and then connect it to an appropriate pin on Arduino. 
+- Pin 2 (IN1) and Pin 7 (IN2) can control the direction of the motor. By digitalWriting one pin to `HIGH` and the other to `LOW`, the motor can turn in one direction, and if you change the order, the turning direction will change. Assign two digital pins on Arduino for these pins and make the connection. 
+- Pin 3 (OUT1) and Pin 6 (OUT2) are the output pins that directly connect to the motor you want to control. When you apply input signals to control the direction (through pins 2 and 7 for this pair), OUT1 and OUT2 deliver the power from the source (connected to the L293D's supply pin for the motors) to the motor. Now, based on this explanation, connect the red wire of the DC motor to Pin 3 and the black wire of the DC motor to pin 6. 
+- Pin 4 (GND) is the ground so connect this to the common ground. 
+- Pin 8 ($`V_s`$) is the supply voltage pin for the motors.
+
+### Steps to Writing Your Arduino Code for Controlling Speed and Direction of the DC motor
+
+1. Setup your pins. Assign two digital pins to controlling the motor's rotation direction and assign one PWM pin to control the motor's speed. Also declare and initialize a variable for motor speed (that will take a number between 0-255). 
+2. In the `setup()` function, define your pin modes (you know the drill). 
+3. In the `loop()` function, write the code to control the direction and speed of the dc motor. 
+4. Now upload the code to your Arduino board. Experiment by changing the speed value to see how it affects the motor's speed. How low can you get with this number? Why?
+5. Reverse the motor's direction by swapping the `HIGH` and `LOW` states assigned to direction pins. 
+6. Feel free to **play around** with the code to achieve different actions from the motor. For example, write a couple lines of code and try to turn off the DC motor after continuous rotation for some time.  
+ 
+## Some Physics Behind DC Motors
+
+DC motors come in various types, each designed to serve specific applications and operational requirements. Whether it's the simplicity of a **brushed motor**, or the efficiency of a brushless motor, the **underlying principles of operation** remain consistent across all the variations. In this part, we will first study the **core principles** that govern the operation of DC motors. These principles are universal and lay the foundation for understanding how these motors convert **electrical energy** into **mechanical motion**. While our focus will predominantly be on **brushed DC motors**, it's important to remember that the concepts we cover are applicable to all types of DC motors.
+
+***
+
+### Basic Principle of All DC Motors: Electromagnetic Induction
+
+Let's start with a touch of nostalgia and a dash of science. Remember when you were a child, and you created a **simple electromagnet**? You took a nail, wrapped a wire around it, and connected the ends of the wire to a battery. You observed that the nail became a magnet, capable of picking up small metal objects. This experiment was your first encounter with electromagnetic induction:
+
+<figure>
+<p align="center">
+<img width="606" alt="electromagnet_childhood" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/db6a3958-5892-4970-8049-98d6d6f31d6d">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+Here, the **electric current** flowing through the inductor **created a magnetic field around the nail**, turning it into an electromagnet. So, by applying **voltage** to an inductor, you can create a magnetic field around it. 
+
+![electromagnet_childhood_experiment](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/cfd94132-c7d5-4ac4-b070-b6b7545854e6)
+
+**Alternatively**, the process of **electromagnetic induction** can be observed from another perspective: instead of running an electric current through an inductor to create a magnetic field, imagine **moving a magnet around an inductor** (a coil of wire). This movement **induces an electric current in the inductor**. 
+
+![electromagnetism_faraday_law](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/1c8bdfa0-770f-43b8-a5ba-c947955d81f6)
+
+When you move a magnet in proximity to a coil of wire, you are changing the **magnetic flux** (the amount of magnetic field passing through the coil) over time. According to **Faraday's law of electromagnetic induction**, this **change in magnetic flux** induces an **electromotive force (EMF) in the coil**, which **drives an electric current through** the circuit connected to the coil. This process is the basis for **electric generators**, where **mechanical energy (the movement of the magnet)** is converted into **electrical energy (the induced current)**.
+
+Now, how can we use these principles to create **rotational motion** as seen in a DC motor? Imagine we have a **permanent magnet** and an **inductor** placed within this **magnet's field**. When **DC voltage is applied**, current flows through the coil, turning it into an electromagnet due to electromagnetic induction, as previously explained. This electromagnet, created by the current flowing through the coil, has a north and a south pole. The **magnetic field generated by the coil interacts with the magnetic field of the permanent magnets**. According to the **Lorentz force law**, which states that a **current-carrying conductor** placed in a **magnetic field** experiences a **force**, the coil (current-carrying conductor) experiences a force in the magnetic field of the permanent magnets. In the context of our DC motor, this force acts on the coil, causing it to rotate.
+
+![lorenz_force_dc_motor](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/d227a1f8-d43c-43bc-8c20-f41eb218858c)
+
+But there is an odd thing in the above animation. When the conductor is at a **90-degree angle** to the magnetic field lines (perpendicular), the torque (the force that causes rotation) on the coil becomes zero (the direction of the force is up at the top and down at the bottom). This causes the conductor to lock in vertical position. So, **what can we do to solve this issue?** Let's talk about this in the next section. 
+
+### Physics Behind Brushed DC Motors
+
+To solve the above issue, brushed DC motors use a **commutator**. A commutator is a **mechanical switch** that plays a crucial role in the operation of brushed DC motors by **reversing the direction of current through the motor's windings at precisely the right moments to ensure continuous rotation**. 
+
+https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/7f3c5b99-397e-407e-9d44-ff22d89f9f84
+
+As you see in the animation above, a commutator is made up of segments of conductive material, typically copper, attached to the motor's rotor (the rotating part of the motor). Each segment is connected to different parts of the rotor winding. As the rotor spins, these segments make and break contact with **stationary brushes** (made of carbon or other conductive materials) that are **connected to the power supply**.
+
+When the rotor (and thus the commutator) begins to turn, the **brushes** remain in contact with the commutator segments. As each segment rotates past the brushes, the electrical connection between the power source and the rotor windings is broken and then re-established with the next segment. This action **reverses the direction of the current** in the windings every half turn (or every half cycle of the rotor's rotation).
+
+By systematically reversing the **current's direction** in this manner, the commutator ensures that the magnetic poles created by the current in the rotor always oppose the stationary magnetic poles of the **stator** (**the non-moving part of the motor**), thus maintaining **continuous rotation**. Without this mechanism, the motor would not be able to convert DC electrical energy into mechanical energy efficiently.
+
+***
+
+There is **another issue** with the above design related to the **motion of the armature as it reaches the 90-degree position**. This issue concerns the **smoothness of the motor's operation**, particularly as the armature (the rotating part of the motor that includes the coils) aligns with the magnetic field lines. At this point, just as the commutator switches the current's direction to maintain rotation, the armature experiences a moment where the electromagnetic forces acting upon it are transitioning. This transition can lead to less smooth motion. 
+
+https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/e203f811-6323-443b-b316-206133336f36
+
+To solve the issue of less smooth motion as the armature reaches the 90-degree position, adding more coils to the armature can be an effective strategy. This approach aims to ensure that as one coil is passing through the critical transition point, other coils are positioned in such a way that they are not at this point and thus can continue to produce torque without interruption (each coil has their own set of commutators):
+
+https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/78a2887a-b5e6-4e0b-bdd7-aaa4f1f5cee5
+
+The more coils you add, the smoother the rotation will be:
+
+![more_coils_smooth_motion_dc_motor](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/9a474dd2-68ce-41df-877b-4b656372edcd)
+
+***
+
+### Summary of Physics Behind Brushed DC Motors
+
+<figure>
+<p align="center">
+<img width="392" alt="a brushed dc motor" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/b47182c9-7057-4f7e-a21b-34a778963355">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+Brushed DC motors are among the simplest and most widely used types of electric motors, known for their reliability, simplicity, and ease of control. A brushed DC motor operates on the principle of **electromagnetic induction**. It consists of a **stator** containing fixed permanent magnets (the stationary part) and a **rotor/coil** (the rotating part) connected through a **commutator** and **brushes** to a **voltage source**. 
+
+Brushed DC motors leverage the interaction between the **magnetic fields generated by the stator** and the **rotor** to produce **rotational motion**. The basic components and their functions in this process are key to understanding how these motors operate:
+
+- **Stator**: The stator typically contains a set of permanent magnets or electromagnets arranged in a circular fashion to produce a magnetic field.
+- **Rotor**: The rotor consists of a coil of wire wound around a central core. This coil, known as the armature, is connected to the commutator.
+- **Commutator**: The commutator is a segmented cylindrical device mounted on the rotor shaft. It provides electrical connections between the armature windings and the external circuit through stationary brushes.
+- **Brushes**: Brushes are conductive contacts that maintain electrical contact with the commutator as it rotates. They deliver current to the armature windings.
+
+***
+
+### Concluding Marks About the Physics Behind DC Motors
+
+While brushed DC motors are among the most common and widely understood types of DC motors, due to their simplicity, reliability, and ease of control, it's important to recognize that they represent just one category within a broader family of DC motors. Other types of DC motors include **brushless DC (BLDC) motors**, and **coreless or ironless DC motors**. Despite the differences in construction and operation among these various types of DC motors, **the underlying principle that governs their functionality remains consistent**: **the conversion of electrical energy into mechanical motion through electromagnetic induction** and **the interaction of magnetic fields**. 
+
+Brushless DC motors, for example, **eliminate the need for brushes and commutators** by using **electronic commutation**, which significantly reduces wear and increases efficiency, reliability, and lifespan. Coreless or ironless DC motors, on the other hand, feature a rotor without an iron core, which greatly reduces inertia, enabling very quick acceleration and deceleration. 
+
+In conclusion, while brushed DC motors are a staple in many applications due to their straightforward design and control, the evolving landscape of technology and applications continues to drive the development and adoption of **other types of DC motors**. However, at the heart of all these motors is the basic principle of **electromagnetic induction**. 
+
+## Principles Behind DC Motor Control
+
+At the start of this labsson, and in the warmup activity, we controlled the DC motor's direction and speed. The speed and direction of a brushed DC motor can be controlled by varying the **voltage applied to the motor terminals** and **by reversing the polarity of the applied voltage**. This is typically achieved using electronic circuits such as **H-bridge configurations** or **pulse-width modulation (PWM) techniques.**
+
+**H-bridges** are used to facilitate the reversal of motor direction. An H-bridge is an electronic circuit that controls the direction of current flow through a load, such as a motor, to be controlled, enabling bidirectional motion. An H-bridge typically consists of four **switches** (transistors or MOSFETs) arranged in an "H" configuration, hence the name. The load, usually a motor, is connected between the two legs of the "H," and the switches control the flow of current through the load as shown in the figures:
+
+<figure>
+<p align="center">
+<img width="392" alt="H-bridge_1" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/c6e3a1e2-8b48-4c7c-bf30-4f41624435af">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+ 
+<figure>
+<p align="center">
+<img width="392" alt="H-bridge_2" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/4a18aa94-e380-4f1e-983d-ef0f59d5b65f">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+The operation is as follows:
+
+- **Forward Direction (Clockwise Rotation for Motors):** To drive the motor in the forward direction, the upper-left and lower-right switches are closed (turned on), while the upper-right and lower-left switches are open (turned off). This configuration allows current to flow from the positive supply through the upper-left switch, through the motor, and then back to the negative supply through the lower-right switch, causing the motor to rotate in the desired direction.
+
+- **Reverse Direction (Counterclockwise Rotation for Motors):** To drive the motor in the reverse direction, the upper-right and lower-left switches are closed, while the upper-left and lower-right switches are open. This arrangement reverses the polarity of the voltage across the motor, causing it to rotate in the opposite direction.
+
+**Speed Control Using PWM:**
+
+The switches in an H-bridge are typically controlled by a microcontroller or other control circuitry. By selectively turning the switches on and off in different combinations, the direction and speed of the motor can be controlled precisely. This is often achieved using pulse-width modulation (PWM) techniques, where the switches are rapidly switched on and off at varying duty cycles to adjust the average voltage applied to the motor.
+
+The **L293D IC** that we used in the warmup activity is an example of an **H-bridge** that uses the same principle above to control the speed and direction of the DC motors. As we saw, it has **two H-bridges**, meaning it can control **two DC motors** simultaneously in both clockwise and counterclockwise directions. 
+
+## Class Activity: Controlling the Speed and Direction of the DC Motor with Another H-bridge Motor Driver IC L298N
+
+**Objective:** In this class activity, we will explore how to control the speed and direction of a DC motor using the **L298N H-bridge motor driver IC**. The L298N is a powerful, **dual H-bridge driver** designed to handle **larger current loads than the L293D**, making it suitable for driving **a wide range of DC motors**.
+
+
+
+
+
+
+
+
