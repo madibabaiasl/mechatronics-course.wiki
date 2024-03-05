@@ -27,7 +27,7 @@ For the above reason, we use a **motor driver like the L293D IC**, which **can h
 
 First, look up the requirements of the DC motor (look for voltage and stall current ratings) in your kit and make sure that the L293D motor driver (look for the current it can supply and its operational voltage) and the power supply module (what were the most important factors in choosing a power supply?) can provide those requirements.
 - What does the stall current of the dc motor mean?
-- Can you use the aforementioned components to operate an 10 HP (horsepower) DC motor? Why? 
+- Can you use the aforementioned components to operate a 10 HP (horsepower) DC motor? Why? 
 
 ***
 
@@ -189,11 +189,3 @@ The **L293D IC** that we used in the warmup activity is an example of an **H-bri
 ## Class Activity: Controlling the Speed and Direction of the DC Motor with Another H-bridge Motor Driver IC L298N
 
 **Objective:** In this class activity, we will explore how to control the speed and direction of a DC motor using the **L298N H-bridge motor driver IC**. The L298N is a powerful, **dual H-bridge driver** designed to handle **larger current loads than the L293D**, making it suitable for driving **a wide range of DC motors**.
-
-
-
-
-
-
-
-
