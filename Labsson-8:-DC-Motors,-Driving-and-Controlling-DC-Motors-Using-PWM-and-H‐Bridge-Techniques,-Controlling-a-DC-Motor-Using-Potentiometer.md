@@ -42,7 +42,7 @@ The first step to control the speed and direction of your DC motor is to build t
 
 <figure>
 <p align="center">
-<img width="392" alt="L293D pins" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/d2b27e95-d094-4321-8c25-a8e4135d40f4">
+<img width="392" alt="L293D pins" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/3f583e3c-1fdb-4f8c-9e28-9e157d01075e">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
