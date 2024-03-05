@@ -113,7 +113,7 @@ By systematically reversing the **current's direction** in this manner, the comm
 
 There is **another issue** with the above design related to the **motion of the armature as it reaches the 90-degree position**. This issue concerns the **smoothness of the motor's operation**, particularly as the armature (the rotating part of the motor that includes the coils) aligns with the magnetic field lines. At this point, just as the commutator switches the current's direction to maintain rotation, the armature experiences a moment where the electromagnetic forces acting upon it are transitioning. This transition can lead to less smooth motion. 
 
-https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/e203f811-6323-443b-b316-206133336f36
+https://github.com/madibabaiasl/mechatronics-course/assets/118206851/787ab4db-b4b4-4aeb-ab3e-6c46b0d161ed
 
 To solve the issue of less smooth motion as the armature reaches the 90-degree position, adding more coils to the armature can be an effective strategy. This approach aims to ensure that as one coil is passing through the critical transition point, other coils are positioned in such a way that they are not at this point and thus can continue to produce torque without interruption (each coil has their own set of commutators):
 
