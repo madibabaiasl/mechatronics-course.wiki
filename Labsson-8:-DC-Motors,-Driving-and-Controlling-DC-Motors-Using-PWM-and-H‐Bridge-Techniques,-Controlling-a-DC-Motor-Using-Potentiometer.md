@@ -215,8 +215,7 @@ The L298N module that incorporates the above IC looks like this:
 </p>
 </figure>
 
-Based on what you have learned about L293D, drive your motor using this module. 
-
+Based on what you have learned about L293D, drive your motor using this module. You may need a power supply more than 5v to run the motor efficiently. Connect the positive side of the rail to 12v on L298N, and supply a voltage more than 5v say 6 v.
 
 
 
