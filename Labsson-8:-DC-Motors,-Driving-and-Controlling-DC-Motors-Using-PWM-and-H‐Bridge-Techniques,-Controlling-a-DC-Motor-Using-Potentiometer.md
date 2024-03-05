@@ -183,6 +183,10 @@ The operation is as follows:
 
 - **Reverse Direction (Counterclockwise Rotation for Motors):** To drive the motor in the reverse direction, the upper-right and lower-left switches are closed, while the upper-left and lower-right switches are open. This arrangement reverses the polarity of the voltage across the motor, causing it to rotate in the opposite direction.
 
+In the link below, you can see the inner circuit of the L293D IC that we used to drive the DC motor and how the H-bridge concept is used to change the motor direction:
+
+https://www.engineersgarage.com/l293d-pin-description-and-working/
+
 **Speed Control Using PWM:**
 
 The switches in an H-bridge are typically controlled by a microcontroller or other control circuitry. By selectively turning the switches on and off in different combinations, the direction and speed of the motor can be controlled precisely. This is often achieved using pulse-width modulation (PWM) techniques, where the switches are rapidly switched on and off at varying duty cycles to adjust the average voltage applied to the motor.
