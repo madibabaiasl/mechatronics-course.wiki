@@ -221,8 +221,6 @@ Based on what you have learned about L293D, drive your motor using this module. 
 
 Now get inspiration from the dimmable LED project and design a circuit to control the speed/direction of the DC motor using a potentiometer. Imagine what your motor should do when you turn the knob and design your own project. 
 
-***
-
 ## Guidelines for the lab report
 
 - The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
