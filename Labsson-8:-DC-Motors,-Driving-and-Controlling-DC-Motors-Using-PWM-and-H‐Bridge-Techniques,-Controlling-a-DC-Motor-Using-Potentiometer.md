@@ -159,7 +159,7 @@ In conclusion, while brushed DC motors are a staple in many applications due to 
 
 ## Principles Behind DC Motor Control
 
-At the start of this labsson, and in the warmup activity, we controlled the DC motor's direction and speed. The speed and direction of a brushed DC motor can be controlled by varying the **voltage applied to the motor terminals** and **by reversing the polarity of the applied voltage**. This is typically achieved using electronic circuits such as **H-bridge configurations** or **pulse-width modulation (PWM) techniques.**
+At the start of this labsson, and in the warmup activity, we controlled the DC motor's direction and speed. The speed and direction of a brushed DC motor can be controlled by varying the **voltage applied to the motor terminals** and **by reversing the polarity of the applied voltage**. This is typically achieved using electronic circuits such as **H-bridge configurations** and **pulse-width modulation (PWM) techniques.** We have learned about PWM, so let's now talk about H-bridges. 
 
 **H-bridges** are used to facilitate the reversal of motor direction. An H-bridge is an electronic circuit that controls the direction of current flow through a load, such as a motor, to be controlled, enabling bidirectional motion. An H-bridge typically consists of four **switches** (transistors or MOSFETs) arranged in an "H" configuration, hence the name. The load, usually a motor, is connected between the two legs of the "H," and the switches control the flow of current through the load as shown in the figures:
 
