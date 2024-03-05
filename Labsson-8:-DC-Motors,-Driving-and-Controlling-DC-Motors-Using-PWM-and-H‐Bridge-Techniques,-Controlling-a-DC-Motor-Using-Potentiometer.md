@@ -217,6 +217,15 @@ The L298N module that incorporates the above IC looks like this:
 
 Based on what you have learned about L293D, drive your motor using this module. You may need a power supply more than 5v to run the motor efficiently. Connect the positive side of the rail to 12v on L298N, and supply a voltage more than 5v say 6 v.
 
+## Control the Speed and Direction of the DC Motor Using a Potentiometer
 
+Now get inspiration from the dimmable LED project and design a circuit to control the speed/direction of the DC motor using a potentiometer. Imagine what your motor should do when you turn the knob and design your own project. 
 
+***
 
+## Guidelines for the lab report
+
+- The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
+- **Submit your code** as well. You can send a link to a GitHub repository or directly submit your Arduino code. 
+
+Good luck!
