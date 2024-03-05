@@ -76,18 +76,18 @@ Let's start with a touch of nostalgia and a dash of science. Remember when you w
 
 <figure>
 <p align="center">
-<img width="606" alt="electromagnet_childhood" src="https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/db6a3958-5892-4970-8049-98d6d6f31d6d">
+<img width="606" alt="electromagnet_childhood" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/d57334a6-d06d-4616-9fc9-a0745648c6d8">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
 
 Here, the **electric current** flowing through the inductor **created a magnetic field around the nail**, turning it into an electromagnet. So, by applying **voltage** to an inductor, you can create a magnetic field around it. 
 
-![electromagnet_childhood_experiment](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/cfd94132-c7d5-4ac4-b070-b6b7545854e6)
+![electromagnet_childhood_experiment](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/f2708415-d0b4-4498-8779-5a3546410ac0)
 
 **Alternatively**, the process of **electromagnetic induction** can be observed from another perspective: instead of running an electric current through an inductor to create a magnetic field, imagine **moving a magnet around an inductor** (a coil of wire). This movement **induces an electric current in the inductor**. 
 
-![electromagnetism_faraday_law](https://github.com/madibabaiasl/mechatronics-course-private/assets/118206851/1c8bdfa0-770f-43b8-a5ba-c947955d81f6)
+![electromagnetism_faraday_law](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/0e7d0b82-9d33-4a45-90bc-601e366bedd6)
 
 When you move a magnet in proximity to a coil of wire, you are changing the **magnetic flux** (the amount of magnetic field passing through the coil) over time. According to **Faraday's law of electromagnetic induction**, this **change in magnetic flux** induces an **electromotive force (EMF) in the coil**, which **drives an electric current through** the circuit connected to the coil. This process is the basis for **electric generators**, where **mechanical energy (the movement of the magnet)** is converted into **electrical energy (the induced current)**.
 
