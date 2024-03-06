@@ -185,7 +185,14 @@ The operation is as follows:
 
 **Speed Control Using PWM:**
 
-The switches in an H-bridge are typically controlled by a microcontroller or other control circuitry. By selectively turning the switches on and off in different combinations, the direction and speed of the motor can be controlled precisely. This is often achieved using pulse-width modulation (PWM) techniques, where the switches are rapidly switched on and off at varying duty cycles to adjust the average voltage applied to the motor.
+We have already studied that we can control the speed of a DC motor using a technique called PWM. By changing the duty cycle, you can change the amount of the power delivered to the motor and you can control its speed:
+
+<figure>
+<p align="center">
+<img width="392" alt="PWM_motor_speed" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/97e8b7c6-1948-4177-ad5a-0b6a4a6f7640">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 The **L293D IC** that we used in the warmup activity has an inner **H-bridge** that uses the same principle above to control the speed and direction of the DC motors. As we saw, it has **two H-bridges**, meaning it can control **two DC motors** simultaneously in both clockwise and counterclockwise directions. In the link below, you can see the inner circuit of the L293D IC that we used to drive the DC motor and how the H-bridge concept is used to change the motor direction:
 
