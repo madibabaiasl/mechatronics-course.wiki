@@ -189,7 +189,7 @@ We have already studied that we can control the speed of a DC motor using a tech
 
 <figure>
 <p align="center">
-<img width="392" alt="PWM_motor_speed" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/97e8b7c6-1948-4177-ad5a-0b6a4a6f7640">
+<img width="588" alt="PWM_motor_speed" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/a73172fb-d914-45c8-a2ec-74e82d2cd806">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
