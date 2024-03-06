@@ -228,7 +228,7 @@ Note: L293D and L298N are two examples of DC motor drivers. There are newer vers
 
 https://www.pololu.com/category/11/brushed-dc-motor-drivers
 
-## Control the Speed and Direction of the DC Motor Using a Potentiometer
+## Class Activity: Control the Speed and Direction of the DC Motor Using a Potentiometer
 
 Now get inspiration from the dimmable LED project and design a circuit to control the speed/direction of the DC motor using a potentiometer. Imagine what your motor should do when you turn the knob and design your own project. 
 
