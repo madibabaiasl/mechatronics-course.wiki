@@ -217,6 +217,10 @@ The L298N module that incorporates the above IC looks like this:
 
 Based on what you have learned about L293D, drive your motor using this module. You may need a power supply more than 5v to run the motor efficiently. Connect the positive side of the rail to 12v on L298N, and supply a voltage more than 5v say 6 v.
 
+Note: L293D and L298N are two examples of DC motor drivers. There are newer versions of motor drivers but the underlying principles in all of them are the same. Examples can be seen in the link below that are newer versions of motor drivers:
+
+https://www.pololu.com/category/11/brushed-dc-motor-drivers
+
 ## Control the Speed and Direction of the DC Motor Using a Potentiometer
 
 Now get inspiration from the dimmable LED project and design a circuit to control the speed/direction of the DC motor using a potentiometer. Imagine what your motor should do when you turn the knob and design your own project. 
