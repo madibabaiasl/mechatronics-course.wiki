@@ -222,7 +222,7 @@ The L298N module that incorporates the above IC looks like this:
 </p>
 </figure>
 
-Based on what you have learned about L293D, drive your motor using this module. You may need a power supply more than 5v to run the motor efficiently. Connect the positive side of the rail to 12v on L298N, and supply a voltage more than 5v say 6 v. Note that EN is short for Enable and it will power the motor. We saw that we can send a PWM to turn the motor on and off really fast to control the speed. 
+Based on what you have learned about L293D, drive your motor using this module. **You may need a power supply more than 5v** to run the motor efficiently. Connect the positive side of the rail to 12v on L298N, and supply a voltage more than 5v say 6 v. Note that EN is short for Enable and it will power the motor. We saw that we can send a PWM to turn the motor on and off really fast to control the speed. 
 
 Note: L293D and L298N are two examples of DC motor drivers. There are newer versions of motor drivers but the underlying principles in all of them are the same. Examples can be seen in the link below that are newer versions of motor drivers:
 
