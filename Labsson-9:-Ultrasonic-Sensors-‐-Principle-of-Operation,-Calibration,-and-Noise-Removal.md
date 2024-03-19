@@ -247,5 +247,11 @@ void loop() {
 }
 ```
 
+Open up your serial monitor and **enjoy your calibrated, noise-free sensor data**. 
 
-Open up your serial monitor and enjoy your calibrated, noise-free sensor data. 
+## Guidelines for the lab report
+
+- The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
+- **Submit your code** as well. You can send a link to a GitHub repository or directly submit your Arduino code. 
+
+Good luck!
