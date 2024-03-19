@@ -222,7 +222,7 @@ for (int i = 0; i < windowSize; i++) {
   - **Update Index:** Increment the array index for the next reading. Ensure it wraps around when it reaches the end of the array (use modulus operation).
   - Print the moving average distance to the Serial Monitor for observation.
 
-Code below can help you achieve this:
+Code below can help you start with this:
 
 ```C++
 void loop() {
