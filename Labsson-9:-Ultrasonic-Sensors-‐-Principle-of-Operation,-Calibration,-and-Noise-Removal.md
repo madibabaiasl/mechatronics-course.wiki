@@ -194,7 +194,7 @@ As you see, the initial spike to 200 cm significantly affects the early averages
 This example demonstrates how the SMA filter can stabilize ultrasonic sensor readings by averaging out anomalies and spikes, making the data more reliable for practical applications like navigation or obstacle avoidance in robotics.
 
 ***
-Now, apply this filter to the ultrasonic sensor's calibrated data to smooth out the readings. Here’s a simplified algorithm to guide you through the process:
+Now, apply this filter to the ultrasonic sensor's calibrated data (that you have done in the previous step) to smooth out the readings. Here’s a simplified algorithm to guide you through the process:
 
 - **Initialize Variables:** Declare an **array to store recent distance readings** and **variables for the array index**, **the number of readings (Window Size)**, and for **calculating the sum and average of these readings**. Here is a guide on how to do this:
 
