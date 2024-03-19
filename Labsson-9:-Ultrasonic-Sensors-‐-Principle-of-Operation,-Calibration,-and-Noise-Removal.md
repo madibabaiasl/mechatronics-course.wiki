@@ -146,7 +146,7 @@ When working with ultrasonic sensor, for distance measurement, you may notice th
 
 These **variations**, or "**noise**," can make your **sensor's data** seem **erratic**, making it challenging to make accurate measurements or decisions based on this data. To get more reliable readings from the sensor, we use **noise filtering techniques**.
 
-### Moving Average Filter: A Practical Approach
+### Moving Average Filter
 
 One effective way to reduce noise in your sensor readings is to use a **Moving Average Filter**. This technique smoothens the data by averaging a set number of readings. The Simple Moving Average (SMA) is a method used to smooth out data points to help reveal the underlying trend or pattern. By **averaging a series of data points over a specific window**, the SMA reduces the impact of **random fluctuations** or **noise**, making it easier to analyze trends. Here's how it works:
 
