@@ -206,7 +206,7 @@ long total = 0; // For calculating the sum of the window's readings.
 float average = 0; // For storing the calculated average distance.
 ```
 
-Note that `distanceReadings[]` is an array that holds the last windowSize distance readings. The idea behind this is to keep track of a fixed number of recent readings (determined by windowSize) to calculate a moving average. Let's say you've chosen a windowSize of 5. This means your distanceReadings array will hold the last 5 distance measurements. In C++, when you see a declaration like `int distanceReadings[windowSize];`, it's declaring the entire array itself, with a size specified by windowSize.
+Note that `distanceReadings[]` is an array that holds the last windowSize distance readings. The idea behind this is to keep track of a fixed number of recent readings (determined by windowSize) to calculate a moving average. Let's say you've chosen a windowSize of 5. This means your distanceReadings array will hold the last 5 distance measurements. In C++, when you see a declaration like `int distanceReadings[windowSize];`, it's declaring the entire array itself, with a size specified by windowSize. Therefore, `int distanceReadings[windowSize];` declares an array named `distanceReadings` that can hold windowSize number of int (integer) values.
 
 - **Array Initialization:** Initialize the array with zeros to prepare it for storing distance readings. The code below helps you do this (put this in the `setup()` function as you want it to be executed only once):
 
