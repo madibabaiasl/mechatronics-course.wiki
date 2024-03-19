@@ -72,7 +72,7 @@ DC motors come in various types, each designed to serve specific applications an
 
 ### Basic Principle of All DC Motors: Electromagnetic Induction
 
-Let's start with a touch of nostalgia and a dash of science. Remember when you were a child, and you created a **simple electromagnet**? You took a nail, wrapped a wire around it, and connected the ends of the wire to a battery. You observed that the nail became a magnet, capable of picking up small metal objects. This experiment was your first encounter with electromagnetic induction:
+Let's start with a touch of nostalgia and a dash of science. Remember when you were a child, and you created a **simple electromagnet**? You took a nail, wrapped a wire around it, and connected the ends of the wire to a battery. You observed that the nail became a magnet, capable of picking up small metal objects. This experiment was your first encounter with **electromagnetic induction**:
 
 <figure>
 <p align="center">
