@@ -72,7 +72,7 @@ Note that the division by 2 accounts for the **round trip of the ultrasonic puls
 - Verify and upload your sketch to Arduino. 
 - Open the Serial Monitor, place objects at different distances in front of the ultrasonic sensor to see the distance measurements in the Serial Monitor. Get a ruler and measure to see if the real measurement matches the one that you see in Serial Monitor. In case they don't explain why? 
 
-## Sensor Data Calibration and Applying it to the Ultrasonic Sensor
+## Sensor Data Calibration and Applying it to the Ultrasonic Sensor Data
 
 **Device calibration** is the process of adjusting and fine-tuning the performance of a measuring or sensing device to ensure its **accuracy** and **reliability**. The primary **goal of calibration** is to **bring the measurements made by a device in line with known standards or reference values**. This ensures that the device provides **accurate and consistent results**, making it trustworthy for various applications.
 
@@ -140,7 +140,7 @@ Where, $`y_i`$ represents the **actual values**, $`\hat{y}_i`$ denotes the **pre
 
 - Step 5: **Update your code**. Apply the linear fit equation to the code to **change the uncalibrated reading to a calibrated reading**.
 
-## Noise Removal for Sensors and Applying it to the Ultrasonic Sensor
+## Noise Removal for Sensors and Applying it to the Ultrasonic Sensor Data
 
 When working with ultrasonic sensor, for distance measurement, you may notice that the readings **fluctuate** unexpectedly, even if the object's distance from the sensor hasn't changed. This **fluctuation** is what we refer to as **noise**. Noise can come from various sources, such as **electrical interference**, **air currents**, or even **slight changes in the angle of the reflected ultrasonic wave**.
 
