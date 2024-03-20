@@ -108,7 +108,7 @@ $`SSE = \sum\limits_{i=1}^{n} (y_i - \hat{y}_i)^2`$
 
 <figure>
 <p align="center">
-<img width="369" alt="linear regression" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/292797c7-0cbe-423d-9f14-24ea1d38e3e5">
+<img width="369" alt="linear regression" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/0615e6d4-e6c7-4a44-8273-af0b7de76de4">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
