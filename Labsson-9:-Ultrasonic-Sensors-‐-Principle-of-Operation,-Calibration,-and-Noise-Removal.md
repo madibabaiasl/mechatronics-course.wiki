@@ -106,6 +106,13 @@ Linear fitting, also known as **linear regression**, is a statistical method tha
 
 $`SSE = \sum\limits_{i=1}^{n} (y_i - \hat{y}_i)^2`$  
 
+<figure>
+<p align="center">
+<img width="369" alt="linear regression" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/292797c7-0cbe-423d-9f14-24ea1d38e3e5">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
 By inserting the predicted value $`\hat{y}_i = mx_i + b`$ in the above equation, we can write the Sum of Squared Errors (SSE) as:
 
 $`SSE = \sum\limits_{i=1}^{n} (y_i - (mx_i + b))^2`$
