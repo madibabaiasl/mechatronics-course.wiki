@@ -14,14 +14,15 @@ The **HC-SR04 ultrasonic sensor** is a widely used sensor for **distance measure
 </figure>
 
 - **Transmitter/Receiver (T/R) Pair:** The sensor has a pair of transducers, one for **transmitting ultrasonic pulses (transmitter)** and the other for **receiving the reflected waves (receiver)**. If you look at your sensor, they are identified with the letters T and R. 
-- **Control Circuit:** The sensor includes a control circuit responsible for **triggering the transmitter** and **measuring the time delay for the received echoes**.
-- **Trigger (Trig) Pin:** The Trigger pin (Trig) is used to **initiate the ultrasonic pulse**. When a **pulse** is sent to this pin, the sensor **transmits an ultrasonic wave**.
-- **Echo Pin:** The Echo pin (Echo) is used to **measure the time** it takes for the **ultrasonic pulse to travel to the target and back**. It **receives the echo signal**.
-- **VCC and GND Pins:**  Standard power pins for connecting the sensor to a power source.
 
 The video below shows how the transmitter and the receiver work:
 
 https://github.com/madibabaiasl/mechatronics-course/assets/118206851/5623ba82-b4ef-469d-9f71-2b7222b081dc
+
+- **Control Circuit:** The sensor includes a control circuit responsible for **triggering the transmitter** and **measuring the time delay for the received echoes**.
+- **Trigger (Trig) Pin:** The Trigger pin (Trig) is used to **initiate the ultrasonic pulse**. When a **pulse** is sent to this pin, the sensor **transmits an ultrasonic wave**.
+- **Echo Pin:** The Echo pin (Echo) is used to **measure the time** it takes for the **ultrasonic pulse to travel to the target and back**. It **receives the echo signal**.
+- **VCC and GND Pins:**  Standard power pins for connecting the sensor to a power source.
 
 To **measure distance**, the HC-SR04 sends a short ultrasonic pulse (see video above). **The pulse is generated when a `HIGH` level is applied to the Trig pin for at least 10 microseconds**. When the **trigger pin** is set `HIGH` for at least **10 microseconds**, the sensor emits an 8 cycle sonic burst (8 cycle burst of ultrasound) at 40 kHz:
 
