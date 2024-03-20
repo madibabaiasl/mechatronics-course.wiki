@@ -278,8 +278,6 @@ void loop() {
 }
 ```
 
-Open up your serial monitor and **enjoy your calibrated, noise-free sensor data**. 
-
 ***
 
 Let's visualize both data (averaged and previous calibrated data) and see if the filter is actually working. For this you will need to save the data to a .csv file to be able to visualize them but to do this we need some additional steps as the plotter in Arduino is not user-friendly and you have no control over it. There are different methods to save the data that you see in Arduino's Serial monitor (like downloading different software), but I decided to write a Python code that reads the Serial port of your computer and saves the data as a .csv file. Here are the steps:
