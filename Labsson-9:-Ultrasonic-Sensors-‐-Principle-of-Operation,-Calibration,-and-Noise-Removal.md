@@ -201,9 +201,16 @@ Now let's plot the data (both the original measurements and the smoothed measure
 </p>
 </figure>
 
+As you see from the figure above, random fluctuation are smoothed out. Note that **applying a larger window size will further smooth out the data**. 
 
+Figure below shows applying this filter to real sensor data and the smoothing effect it has to mitigate the effect of the noise:
 
-
+<figure>
+<p align="center">
+<img width="473" alt="SMA_sensor_noisy_smoothed_data" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/e0b923cf-3b90-46ee-a3a6-a6457bc2c7b8">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 
 
