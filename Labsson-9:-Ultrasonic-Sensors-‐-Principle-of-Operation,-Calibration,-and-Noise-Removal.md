@@ -218,12 +218,6 @@ https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.p
 
 ***
 
-
-
-
-
-
-
 Now, apply this filter to the ultrasonic sensor's calibrated data (that you have done in the previous step) to smooth out the readings. Here’s a simplified algorithm to guide you through the process:
 
 - **Initialize Variables:** Declare an **array to store recent distance readings** and **variables for the array index**, **the number of readings (Window Size)**, and for **calculating the sum and average of these readings**. Here is a guide on how to do this:
@@ -264,7 +258,7 @@ void loop() {
     distanceReadings[readIndex] = newDistance;
     // Add the new reading to the total
     total = total + distanceReadings[readIndex];
-    // Move to the next position in the array
+    // Move to the next position in the array, wrapping around if necessary. 
     readIndex = (readIndex + 1) % windowSize;
 
     // Calculate the average
