@@ -258,7 +258,14 @@ void loop() {
     distanceReadings[readIndex] = newDistance;
     // Add the new reading to the total
     total = total + distanceReadings[readIndex];
+
     // Move to the next position in the array, wrapping around if necessary. 
+    // Explaining this line of code: 
+    // Assume windowSize is 5, meaning the array can hold 5 measurements. Here’s what happens as readIndex increments:
+    // Initially, readIndex = 0.
+    // After one loop, readIndex = (0 + 1) % 5 = 1.
+    // This continues until readIndex = 4 (the last valid index for the array).
+    // On the next increment, readIndex = (4 + 1) % 5 = 5 % 5 = 0. Thus, readIndex loops back to the start of the array.
     readIndex = (readIndex + 1) % windowSize;
 
     // Calculate the average
