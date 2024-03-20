@@ -207,7 +207,7 @@ Figure below shows applying this filter to real sensor data and the smoothing ef
 
 <figure>
 <p align="center">
-<img width="473" alt="SMA_sensor_noisy_smoothed_data" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/e0b923cf-3b90-46ee-a3a6-a6457bc2c7b8">
+<img width="568" alt="SMA_sensor_noisy_smoothed_data" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/e0b923cf-3b90-46ee-a3a6-a6457bc2c7b8">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
