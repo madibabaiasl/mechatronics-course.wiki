@@ -1,6 +1,6 @@
 ## Introduction 
 
-In this labsson, we will become familiar with a very common type of sensors named **ultrasonic sensors**, their **principle of operation**, a general **calibration** method and **a general noise removal method**. A separate labsson is dedicated to these sensors because of their importance but we will become familiar with more sensors in the **mobile robots module** and we can incorporate different sensors in our projects based on the **requirements and needs** of the project. 
+In this labsson, we will become familiar with a very common type of sensors named **ultrasonic sensors**, their **principle of operation**, a general **calibration** method and **a general noise removal method** that are applicable to many sensors. A separate labsson is dedicated to these sensors because of their importance but we will become familiar with more sensors in the **mobile robots module** and we can incorporate different sensors in our projects based on the **requirements and needs** of the project. 
 
 ## Ultrasonic Sensors - Principle of Operation
 
