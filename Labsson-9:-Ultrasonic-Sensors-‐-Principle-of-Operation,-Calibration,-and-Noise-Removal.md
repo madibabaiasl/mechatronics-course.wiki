@@ -48,6 +48,10 @@ $`\text{Distance} = \text{Speed of Sound} \times \frac{\text{Time of Flight}}{2}
 
 Note that the division by 2 accounts for the **round trip of the ultrasonic pulse**.
 
+## Class Activity: Wiring Instructions and Arduino Code Instructions for Running the Ultrasonic Sensor
+
+In this class activity, you will be guided through the process of wiring your ultrasonic sensor to an Arduino and are given instructions for creating the Arduino code necessary to operate the sensor.
+
 ***
 
 ### Wiring Instructions
