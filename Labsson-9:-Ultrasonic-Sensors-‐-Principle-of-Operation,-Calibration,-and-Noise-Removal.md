@@ -58,7 +58,7 @@ In this class activity, you will be guided through the process of wiring your ul
 
 **Connecting the HC-SR04** ultrasonic sensor to Arduino is pretty straightforward:
 - Connect the VCC and GND pins to the 5V power source, and the ground (GND) of Arduino, respectively.
-- Trig and Echo pins can be connected to any **digital pins** on Arduino. Just pay attention to which pin should be an input and which should be an output. 
+- Trig and Echo pins can be connected to any **digital pins** on Arduino. Just pay attention to which pin should be an input and which should be an output (if you are writing to a pin, it is an output and if you are reading from it, it is an input). 
 - Optionally, connect a resistor (around 330Ω) between the Trig pin and the digital pin to prevent floating.
 
 ***
