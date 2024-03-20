@@ -140,7 +140,7 @@ $`b = \frac{\sum{y_i} - m\sum{x_i}}{n}`$
 Therefore the equation of the line that can predict the data can be written as: $`\hat{y} = mx+b`$. Note that $`n`$ is the number of data points, $`\Sigma`$ denotes summation, $`x`$ and $`y`$ are values measured by sensor, and the ground truth values, respectively, and $`xy`$ is their product.
  
 So the procedure to find a line that can predict the data points can be summarized as follows:
-- Step 1: Gather Data. This step has already been covered.
+- Step 1: Gather Data. By now you have gathered your data in the previous part.
 - Step 2: Calculate Linear Regression Parameters. Use a **linear regression algorithm** or method to calculate the slope $`m`$ and intercept $`b`$. Common methods include the **least squares method** that we talked above. 
 - Step 3: Use the calculated slope and intercept to find the equation to predict values: $`\hat{y} = mx+b`$. 
 - Step 4: Evaluate the Fit. Compare the **predicted values** with the **actual values** to assess how well the linear model fits the data. Common evaluation metrics include the **coefficient of determination** ($`R^2`$): 
