@@ -159,13 +159,29 @@ These **variations**, or "**noise**," can make your **sensor's data** seem **err
 
 ### Moving Average Filter
 
-One effective way to reduce noise in your sensor readings is to use a **Moving Average Filter**. This technique smoothens the data by averaging a set number of readings. The Simple Moving Average (SMA) is a method used to smooth out data points to help reveal the underlying trend or pattern. By **averaging a series of data points over a specific window**, the SMA reduces the impact of **random fluctuations** or **noise**, making it easier to analyze trends. Here's how it works:
+One effective way to reduce noise in your sensor readings is to use a **Moving Average Filter**. This technique smoothens the data by averaging a set number of readings. The **Simple Moving Average (SMA)** is a method used to smooth out data points to help reveal the underlying trend or pattern. By **averaging a series of data points over a specific window**, the SMA reduces the impact of **random fluctuations** or **noise**, making it easier to analyze trends. Here's how it works:
 
-- **Window Size:** You select a number of consecutive data points, known as the window size. This determines how many of the most recent readings will be averaged to calculate the SMA.
+- **Window Size:** You select a number of consecutive data points, known as the **window size**. This determines how many of the most recent readings will be averaged to calculate the SMA.
 - **Calculation:** For each new data point, you calculate the average of the values within the current window. This involves adding up all the data points in the window and dividing by the window size.
 - **Updating:** As new data points are collected, the window moves forward, dropping the oldest data point and including the newest one in the calculation.
 
 The result is a series of averages that smooths out short-term fluctuations and highlights longer-term trends or cycles in the data. This technique is particularly useful in situations where data is noisy or prone to sudden spikes, as it helps to provide a clearer view of the data's movement over time.
+
+**Mathematically** SMA can be expressed as:
+
+$`{SMA}_i = \frac{1}{M} \sum\limits_{j=0}^{M-1}d_{i+j}`$
+
+Where, $`{SMA}_i`$ is the **simple moving average** at the $`i^{th}`$ position in the smoothed series, M is the total number of data points in the window used to calculate the average, including the current point $`d_i`$ and the next M-1 points, and $`d_{i+j}`$ represents each data point in the window, starting from the current data point $`d_i`$ and including the next M-1 points in the series. 
+
+
+
+
+
+
+
+
+
+  
 
 By applying SMA to ultrasonic sensor readings, it helps to stabilize the distance measurements by averaging out anomalies and noise, providing more reliable data for further analysis or decision-making processes. **Here's how you cab apply it to your ultrasonic sensor**:
 
