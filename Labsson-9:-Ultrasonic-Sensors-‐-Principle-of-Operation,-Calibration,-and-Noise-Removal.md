@@ -187,7 +187,7 @@ Here is how we can calculate these values (here the window size is 3):
 
 <figure>
 <p align="center">
-<img width="369" alt="SMA_example" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/42ec87ec-ac12-4a1a-8441-0a97b1508d31">
+<img width="443" alt="SMA_example" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/42ec87ec-ac12-4a1a-8441-0a97b1508d31">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
