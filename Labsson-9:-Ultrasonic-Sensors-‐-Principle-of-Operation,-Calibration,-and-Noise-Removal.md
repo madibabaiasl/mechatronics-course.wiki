@@ -308,6 +308,12 @@ delay(10);
 
 **Step 3. Install Python:** Python does not come pre-installed on most operating systems, with the exception of some Linux distributions and macOS. However, the pre-installed version on macOS might not be the latest, and you might still want to install a newer version or manage multiple versions of Python. To check if you have Python installed, and to see which version it is, open a terminal (on Linux or macOS) or Command Prompt (on Windows) and type: `python --version` or `python3 --version`. If Python is installed, this command will display the version number. If not, or if you need to install a different version, download Python from the [official Python website](https://www.python.org/downloads/). During installation on Windows, make sure to tick the box labeled "Add Python to PATH" to ensure that the Python interpreter can be easily run from any command prompt or terminal window.
 
+Also in order to **reading data from a serial port** and writing it to a file, you'll need the `pyserial` library installed on your computer. This library provides the necessary functionalities to interact with the serial port. To install `pyserial`, you can use `pip3`, the Python package installer. Follow these steps:
+- Open your terminal (or Command Prompt).
+- Type the following command and press Enter: `pip3 install pyserial`
+
+This command downloads and installs the `pyserial` package and makes the `serial` module available for your script to import and use.
+
 **Step 4. Install the Python extension for VS Code**:
 - Open VS Code, go to the **Extensions** view by clicking on the square icon on the sidebar.
 - Search for "Python" and install the extension provided by Microsoft.
