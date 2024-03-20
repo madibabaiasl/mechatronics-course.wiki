@@ -173,6 +173,30 @@ $`{SMA}_i = \frac{1}{M} \sum\limits_{j=0}^{M-1}d_{i+j}`$
 
 Where, $`{SMA}_i`$ is the **simple moving average** at the $`i^{th}`$ position in the smoothed series, M is the total number of data points in the window used to calculate the average, including the current point $`d_i`$ and the next M-1 points, and $`d_{i+j}`$ represents each data point in the window, starting from the current data point $`d_i`$ and including the next M-1 points in the series. 
 
+***
+
+Example: Suppose that we are measuring the distance to a stationary object using our ultrasonic sensor, but due to factors like sensor noise and environmental conditions, the readings vary around the true distance. The true distance is 100 cm but the ten successive measurements that sensor shows is as follows that show random fluctuations to the true distance:
+
+$`[100,105,101,99,98,106,110,99,102,100]`$
+
+Let's now demonstrate how a moving average filter can smooth these measurements to provide a more consistent estimate of the true distance, reducing the impact of noise. Consider that the window size is 3, so applying the SMA will give us the following values:
+
+$`[102.0,101.67,99.33,101.0,104.67,105.0,103.67,100.33]`$
+
+Here is how we can calculate these values (here the window size is 3):
+
+<figure>
+<p align="center">
+<img width="369" alt="SMA_example" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/42ec87ec-ac12-4a1a-8441-0a97b1508d31">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+
+
+
+
 
 
 
