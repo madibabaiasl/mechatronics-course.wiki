@@ -100,7 +100,7 @@ We will **calibrate our ultrasonic sensor** using a **best linear fit method**. 
 
 ***
 
-### Linear fitting
+### Optimizing Sensor Accuracy: Linear Fitting
 
 Linear fitting, also known as **linear regression**, is a statistical method that its goal is to find the best-fitting straight line through the data points that minimizes the sum of the **squared differences** between the ground truth values ($`y_i`$) and the values predicted by the line ($`\hat{y}_i`$). The sum of squared differences is also called Sum of Squared **Errors** (SSE):
 
