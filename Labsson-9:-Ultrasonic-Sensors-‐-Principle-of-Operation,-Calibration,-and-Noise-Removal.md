@@ -280,6 +280,83 @@ void loop() {
 
 Open up your serial monitor and **enjoy your calibrated, noise-free sensor data**. 
 
+***
+
+Let's visualize both data (averaged and previous calibrated data) and see if the filter is actually working. For this you will need to save the data to a .csv file to be able to visualize them but to do this we need some additional steps as the plotter in Arduino is not user-friendly and you have no control over it. There are different methods to save the data that you see in Arduino's Serial monitor (like downloading different software), but I decided to write a Python code that reads the Serial port of your computer and saves the data as a .csv file. Here are the steps:
+
+**Step 1.** First you need to **print both the filtered data and the calibrated distance data** and you will also need **time stamps**. In order to add time stamps to data, add the following code to the `loop()` function to capture the current time:
+
+```C++
+unsigned long currentTime = micros();
+```
+
+And make sure to print it along with the filtered and non-filtered data (I added a small delay to capture as many data as possible):
+
+```C++
+Serial.print(currentTime);
+Serial.print(","); 
+Serial.print(average);
+Serial.print(",");
+Serial.println(calibrated_distance);
+    
+// Add a delay before the next measurement
+delay(10); 
+```
+
+**Step 2. Install Visual Studio Code (VS Code)**:
+- Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the installer for your operating system (Windows, macOS, Linux).
+- Follow the installation instructions to install VS Code on your computer.
+
+**Step 3. Install Python:** Python does not come pre-installed on most operating systems, with the exception of some Linux distributions and macOS. However, the pre-installed version on macOS might not be the latest, and you might still want to install a newer version or manage multiple versions of Python. To check if you have Python installed, and to see which version it is, open a terminal (on Linux or macOS) or Command Prompt (on Windows) and type: `python --version` or `python3 --version`. If Python is installed, this command will display the version number. If not, or if you need to install a different version, download Python from the [official Python website](https://www.python.org/downloads/). During installation on Windows, make sure to tick the box labeled "Add Python to PATH" to ensure that the Python interpreter can be easily run from any command prompt or terminal window.
+
+**Step 4. Install the Python extension for VS Code**:
+- Open VS Code, go to the **Extensions** view by clicking on the square icon on the sidebar.
+- Search for "Python" and install the extension provided by Microsoft.
+
+**Step 5. Create a Python Script**:
+- Create a new file in VS Code with the extension .py, for example, read_sensor_data.py.
+- Copy the Python code below into this file:
+
+```Python
+import serial
+import time
+
+# Configuration
+serial_port = '/dev/cu.usbmodem11101'  # Change this to your Arduino's serial port
+baud_rate = 9600  # Change this to the baud rate of your Arduino
+output_file_path = 'sensor_data.csv'
+
+# Opening the serial port and the output file
+with serial.Serial(serial_port, baud_rate) as ser, open(output_file_path, 'w') as outfile:
+    print(f"Reading from serial port {serial_port} and writing to {output_file_path}...")
+
+    try:
+
+        while True:
+            # Read one line from the serial port
+            line = ser.readline().decode('utf-8').strip()
+
+            # Combine the timestamp and data
+            csv_line = f"{line}\n"
+            
+            # Write the line to the output file
+            outfile.write(csv_line)
+
+            # Optionally, print to console for monitoring
+            print(csv_line, end='')
+
+    except KeyboardInterrupt:
+        # User interrupted the process, exit gracefully
+        print("Data collection stopped by user.")
+```
+
+
+
+
+
+
+
+
 ## Guidelines for the lab report
 
 - The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
