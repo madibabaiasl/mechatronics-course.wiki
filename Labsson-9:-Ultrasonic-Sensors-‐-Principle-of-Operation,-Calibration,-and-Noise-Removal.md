@@ -196,7 +196,7 @@ Now let's plot the data (both the original measurements and the smoothed measure
 
 <figure>
 <p align="center">
-<img width="710" alt="SMA_smoothing_effect" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1f8e1948-a041-46fe-b884-e95663282d1a">
+<img width="473" alt="SMA_smoothing_effect" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1f8e1948-a041-46fe-b884-e95663282d1a">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
