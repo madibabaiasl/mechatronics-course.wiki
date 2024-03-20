@@ -117,7 +117,7 @@ By inserting the predicted value $`\hat{y}_i = mx_i + b`$ in the above equation,
 
 $`SSE = \sum\limits_{i=1}^{n} (y_i - (mx_i + b))^2`$
 
-So, the **goal** is to find the values of m and b such that the SSE is minimized (and thus the error is minimized). This means we want to adjust the slope m and the intercept b of our **linear model** so that the sum of the squared differences between the actual observed values ($`y_i`$) and the predicted values ($`\hat{y}_i = mx_i + b`$) is as small as possible. This **optimization problem** leads us to the best-fitting line through our data points, according to the least squares criterion. 
+So, the **goal** is to find the values of m and b such that the SSE is minimized (and thus the error is minimized). This means we want to adjust the slope m and the intercept b of our **linear model** so that the sum of the squared differences between the actual observed values ($`y_i`$) and the predicted values ($`\hat{y}_i = mx_i + b`$) is as small as possible. Note that $`x_i, i=1,...,n`$ are the **faulty measured values by the sensor**. This **optimization problem** leads us to the best-fitting line through our data points, according to the least squares criterion. 
 
 To achieve this goal, we solve for m and b that make the partial derivatives of SSE with respect to m and b equal to zero. These conditions are necessary for a minimum in the SSE surface. 
 
