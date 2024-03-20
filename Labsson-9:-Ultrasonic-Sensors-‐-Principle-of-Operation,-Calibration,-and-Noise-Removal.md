@@ -212,53 +212,18 @@ Figure below shows applying this filter to real sensor data and the smoothing ef
 </p>
 </figure>
 
+To learn more about Moving Average Filters, you can refer to the following link:
 
-
-
-
-
-
-
-  
-
-By applying SMA to ultrasonic sensor readings, it helps to stabilize the distance measurements by averaging out anomalies and noise, providing more reliable data for further analysis or decision-making processes. **Here's how you cab apply it to your ultrasonic sensor**:
-
-- **Step 1. Choose Your Window Size:** Decide on the number of readings you'll average together. This is your "window size." For example, a window size of 5 means you'll average the current reading with the previous four readings.
-- **Step 2. Collect Readings:** Each time your ultrasonic sensor takes a reading, add it to a list of the most recent readings, ensuring the list doesn't exceed your chosen window size.
-- **Step 3. Calculate the Average:** Find the average of the readings in your window. This averaged value is less prone to sudden spikes or drops, giving you a smoother and more stable reading.
-- **Step 4. Update Your Data:** Use this average as your current distance measurement, and proceed with your project's logic based on this filtered reading.
-
-**Example with the Ultrasonic Sensor:**
-
-Let's see an example showing how the Simple Moving Average (SMA) filter can be applied to ultrasonic sensor readings to smooth out noise and provide more stable distance measurements. For this example, we will simulate receiving a series of distance readings from an ultrasonic sensor and show how the SMA filter processes these readings.
-
-Imagine we're using an HC-SR04 ultrasonic sensor to measure the distance to the nearest object in a robotic application. The sensor provides distance readings in centimeters (cm). However, due to environmental factors like air turbulence or minor obstructions, the readings can sometimes be erratic. We decide to implement an SMA filter with a window size of 5 to smooth these readings.
-
-Suppose that the sensor provides us with the following series of readings in quick succession: 100, 105, 102, 200, 101, 99, 95, 103, 100, 98. The objective is to apply an SMA filter with a window size of 5 to these readings and calculate the moving averages as new data comes in.
-
-- Initial Readings (First Window): 100, 105, 102, 200, 101
-  - Average: (100 + 105 + 102 + 200 + 101) / 5 = 121.6 cm
-
-- Next Window (after adding 99): 105, 102, 200, 101, 99
-  - Average: (105 + 102 + 200 + 101 + 99) / 5 = 121.4 cm
-
-- Next Window (after adding 95): 102, 200, 101, 99, 95
-  - Average: (102 + 200 + 101 + 99 + 95) / 5 = 119.4 cm
-
-- Next Window (after adding 103): 200, 101, 99, 95, 103
-  - Average: (200 + 101 + 99 + 95 + 103) / 5 = 119.6 cm
-
-- Next Window (after adding 100): 101, 99, 95, 103, 100
-  - Average: (101 + 99 + 95 + 103 + 100) / 5 = 99.6 cm
-
-- Final Window (after adding 98): 99, 95, 103, 100, 98
-  - Average: (99 + 95 + 103 + 100 + 98) / 5 = 99.0 cm
-
-As you see, the initial spike to 200 cm significantly affects the early averages, but as we continue to apply the SMA filter, this outlier's impact diminishes. By the last window, the averages reflect more stable and realistic distance measurements (99.6 cm and 99.0 cm), closer to the majority of the readings, indicating that the noise (the spike) has been effectively smoothed out.
-
-This example demonstrates how the SMA filter can stabilize ultrasonic sensor readings by averaging out anomalies and spikes, making the data more reliable for practical applications like navigation or obstacle avoidance in robotics.
+https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.pdf
 
 ***
+
+
+
+
+
+
+
 Now, apply this filter to the ultrasonic sensor's calibrated data (that you have done in the previous step) to smooth out the readings. Here’s a simplified algorithm to guide you through the process:
 
 - **Initialize Variables:** Declare an **array to store recent distance readings** and **variables for the array index**, **the number of readings (Window Size)**, and for **calculating the sum and average of these readings**. Here is a guide on how to do this:
