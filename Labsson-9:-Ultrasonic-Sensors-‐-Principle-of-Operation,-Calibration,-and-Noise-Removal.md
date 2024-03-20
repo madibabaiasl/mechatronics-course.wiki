@@ -74,7 +74,7 @@ In this class activity, you will be guided through the process of wiring your ul
   - Next, calculate the distance and put the equation in your code. 
   - Finally, print the distance to the Serial Monitor, and do not forget to add a brief delay before the next measurement. 
 - Verify and upload your sketch to Arduino. 
-- Open the Serial Monitor, place objects at different distances in front of the ultrasonic sensor to see the distance measurements in the Serial Monitor. Get a ruler and measure to see if the real measurement matches the one that you see in Serial Monitor. In case they don't explain why? 
+- Open the Serial Monitor, place objects at different distances in front of the ultrasonic sensor to see the distance measurements in the Serial Monitor. Get a ruler and measure to see if the real measurement matches the one that you see in Serial Monitor. In case they don't explain why? Do you see a lot of fluctuations in data? Explain what this fluctuation is. 
 
 ## Sensor Data Calibration and Applying it to the Ultrasonic Sensor Data
 
