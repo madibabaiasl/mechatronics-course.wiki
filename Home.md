@@ -16,3 +16,5 @@ Welcome to the mechatronics systems design course wiki! Click on the lesson from
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-7:-Understanding-Pulse-Width-Modulation-PWM,-Controlling-LED-brightness-and-Modulating-Speaker-Volume-and-Pitch-using-PWM,-and-Reading-Writing-Analog-Signals-in-Arduino">Labsson 7: Understanding Pulse Width Modulation PWM, Controlling LED brightness and Modulating Speaker Volume and Pitch using PWM, and Reading Writing Analog Signals in Arduino</a>
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-8:-DC-Motors,-Driving-and-Controlling-DC-Motors-Using-PWM-and-H%E2%80%90Bridge-Techniques,-Controlling-a-DC-Motor-Using-Potentiometer">Labsson 8: DC Motors, Driving and Controlling DC Motors Using PWM and H‐Bridge Techniques, Controlling a DC Motor Using Potentiometer</a>
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-9:-Ultrasonic-Sensors-%E2%80%90-Principle-of-Operation,-Calibration,-and-Noise-Removal">Labsson 9: Ultrasonic Sensors ‐ Principle of Operation, Calibration, and Noise Removal</a>
+
+## <a href="">Module 3: Wheeled Mobile Robots</a>
