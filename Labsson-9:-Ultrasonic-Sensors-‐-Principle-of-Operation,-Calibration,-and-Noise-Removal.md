@@ -90,7 +90,7 @@ To visualize the data that you see on Serial monitor, you will need to save the 
 unsigned long currentTime = micros();
 ```
 
-And make sure to print it along with the distance (I added a small delay to capture as many data as possible):
+And make sure to print it along with the distance (add comma between the time and the measured distance and add a small delay to capture as many data as possible):
 
 ```C++
 Serial.print(currentTime);
