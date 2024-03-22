@@ -80,7 +80,7 @@ In this class activity, you will be guided through the process of wiring your ul
 
 ### Visualizing Sensor Data
 
-Let's now **visualize data** (measured **distance** by the sensor **vs. time**) and figure out the **nature of the noise**. Depending on the nature of the noise, you should decided whether you should do the noise removal first or calibration first. If the noise is a lot such that it is obscuring the actual data, then you need to remove noise first but if it is just some random noise, then do the calibration first. 
+Let's now **visualize data** (measured **distance** by the sensor **vs. time**) and figure out the **nature of the noise**. Depending on the nature of the noise, you should decide whether you should do the noise removal first or calibration first. If the noise is a lot such that it is obscuring the actual data, then you need to remove noise first but if it is just some random noise, then do the calibration first. 
 
 To visualize the data that you see on Serial monitor, you will need to save the data to a .csv file, but to do this we need some additional steps as the plotter in Arduino is not user-friendly and you have no control over it. There are different methods to save the data that you see in Arduino's Serial monitor (like downloading different software), but I decided to write a **Python code** that reads the Serial port of your computer and saves the data as a .csv file. Here are the steps:
 
