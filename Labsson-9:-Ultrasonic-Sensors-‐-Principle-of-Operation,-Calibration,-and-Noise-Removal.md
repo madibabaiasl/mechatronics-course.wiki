@@ -156,7 +156,7 @@ with serial.Serial(serial_port, baud_rate) as ser, open(output_file_path, 'w') a
 Don't forget to replace the `serial_port` variable's value in the Python script with the correct port for your Arduino (you know the drill on how to find it). 
 
 **Step 6: Collect and Visualize Sensor Data**:
-- **Upload Your Arduino Code:** With your Arduino connected to your computer, upload the code you've prepared for capturing sensor readings. Make sure this code prints the raw sensor data to the Serial Monitor in a format compatible with your Python script (usually **comma-separated** as I gave you above).
+- **Upload Your Arduino Code:** With your Arduino connected to your computer, upload the code you've prepared for capturing sensor readings. Make sure this code prints the raw sensor data and time to the Serial Monitor in a format compatible with your Python script (usually **comma-separated** as I gave you above).
 - **Close the Arduino Serial Monitor:** Before running your Python script, ensure the Arduino IDE's Serial Monitor is closed to avoid conflicts over serial port access.
 - **Run your Python script.** You should see the timestamp, and unfiltered data being printed to the terminal, indicating that data collection has begun.
 - **Collect Data:** Place an object in front of your sensor. A thin, rectangular object often works well for consistent readings. Maintain each position briefly to collect a range of data points. Gradually move the object away from the sensor to gather more varied data. This process helps in capturing a range of distance measurements for analysis.
