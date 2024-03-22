@@ -76,6 +76,94 @@ In this class activity, you will be guided through the process of wiring your ul
 - Verify and upload your sketch to Arduino. 
 - Open the Serial Monitor, place objects at different distances in front of the ultrasonic sensor to see the distance measurements in the Serial Monitor. Get a ruler and measure to see if the real measurement matches the one that you see in Serial Monitor. In case they don't explain why? Do you see a lot of fluctuations in data? Explain what this fluctuation is. 
 
+***
+
+### Visualizing Sensor Data
+
+Let's now **visualize data** (measured **distance** by the sensor **vs. time**) and figure out the **nature of the noise**. Depending on the nature of the noise, you should decided whether you should do the noise removal first or calibration first. If the noise is a lot such that it is obscuring the actual data, then you need to remove noise first but if it is just some random noise, then do the calibration first. 
+
+To visualize the data that you see on Serial monitor, you will need to save the data to a .csv file, but to do this we need some additional steps as the plotter in Arduino is not user-friendly and you have no control over it. There are different methods to save the data that you see in Arduino's Serial monitor (like downloading different software), but I decided to write a **Python code** that reads the Serial port of your computer and saves the data as a .csv file. Here are the steps:
+
+**Step 1.** First you need to **print the measured distance by the sensor** and you will also need **time stamps**. In order to add time stamps to data, add the following code to the `loop()` function to capture the current time:
+
+```C++
+unsigned long currentTime = micros();
+```
+
+And make sure to print it along with the distance (I added a small delay to capture as many data as possible):
+
+```C++
+Serial.print(currentTime);
+Serial.print(","); 
+Serial.print(measured_distance);
+
+// Add a delay before the next measurement
+delay(10); 
+```
+**Step 2. Install Visual Studio Code (VS Code)**:
+- Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the installer for your operating system (Windows, macOS, Linux).
+- Follow the installation instructions to install VS Code on your computer.
+
+**Step 3. Install Python:** Python does not come pre-installed on most operating systems, with the exception of some Linux distributions and macOS. However, the pre-installed version on macOS might not be the latest, and you might still want to install a newer version or manage multiple versions of Python. To check if you have Python installed, and to see which version it is, open a terminal (on Linux or macOS) or Command Prompt (on Windows) and type: `python --version` or `python3 --version`. If Python is installed, this command will display the version number. If not, or if you need to install a different version, download Python from the [official Python website](https://www.python.org/downloads/). During installation on Windows, make sure to tick the box labeled "Add Python to PATH" to ensure that the Python interpreter can be easily run from any command prompt or terminal window.
+
+Also in order to **reading data from a serial port** and writing it to a file, you'll need the `pyserial` library installed on your computer. This library provides the **necessary functionalities to interact with the serial port**. To install `pyserial`, you can use `pip3`, the Python package installer. Follow these steps:
+- Open your terminal (or Command Prompt).
+- Type the following command and press Enter: `pip3 install pyserial`
+
+This command downloads and installs the `pyserial` package and makes the `serial` module available for your script to import and use.
+
+**Step 4. Install the Python extension for VS Code**:
+- Open VS Code, go to the **Extensions** view by clicking on the square icon on the sidebar.
+- Search for "Python" and install the extension provided by Microsoft.
+
+**Step 5. Create a Python Script**:
+- Create a new file in VS Code with the extension .py, for example, read_sensor_data.py.
+- Copy the Python code below into this file:
+
+```Python
+import serial
+import time
+
+# Configuration
+serial_port = '/dev/cu.usbmodem11101'  # Change this to your Arduino's serial port
+baud_rate = 9600  # Change this to the baud rate of your Arduino
+output_file_path = 'sensor_data.csv'
+
+# Opening the serial port and the output file
+with serial.Serial(serial_port, baud_rate) as ser, open(output_file_path, 'w') as outfile:
+    print(f"Reading from serial port {serial_port} and writing to {output_file_path}...")
+
+    try:
+
+        while True:
+            # Read one line from the serial port
+            line = ser.readline().decode('utf-8').strip()
+
+            # Combine the timestamp and data
+            csv_line = f"{line}\n"
+            
+            # Write the line to the output file
+            outfile.write(csv_line)
+
+            # Optionally, print to console for monitoring
+            print(csv_line, end='')
+
+    except KeyboardInterrupt:
+        # User interrupted the process, exit gracefully
+        print("Data collection stopped by user.")
+```
+
+Don't forget to replace the `serial_port` variable's value in the Python script with the correct port for your Arduino (you know the drill on how to find it). 
+
+**Step 6: Collect and Visualize Sensor Data**:
+- **Upload Your Arduino Code:** With your Arduino connected to your computer, upload the code you've prepared for capturing sensor readings. Make sure this code prints the raw sensor data to the Serial Monitor in a format compatible with your Python script (usually **comma-separated** as I gave you above).
+- **Close the Arduino Serial Monitor:** Before running your Python script, ensure the Arduino IDE's Serial Monitor is closed to avoid conflicts over serial port access.
+- **Run your Python script.** You should see the timestamp, and unfiltered data being printed to the terminal, indicating that data collection has begun.
+- **Collect Data:** Place an object in front of your sensor. A thin, rectangular object often works well for consistent readings. Maintain each position briefly to collect a range of data points. Gradually move the object away from the sensor to gather more varied data. This process helps in capturing a range of distance measurements for analysis.
+- **Interrupt Data Collection:** When you have collected enough data, interrupt the data collection by pressing `Ctrl+C` in the terminal. This stops the Python script and completes the data logging process.
+- **Open and Visualize the Data:** Locate the .csv file generated by your Python script. You have several options to visualize this data and feel free to do your own way. What I did is that I used Excel and here is how to do it with EXcel: Open the CSV file in Excel, add titles to your columns, and use Excel's chart and graph features to visualize the data.
+- **Analyze the Results:** Look at your graph to see the nature of noise on your data and decide if you want to do calibration first or noise removal first. 
+
 ## Sensor Data Calibration and Applying it to the Ultrasonic Sensor Data
 
 **Device calibration** is the process of adjusting and fine-tuning the performance of a measuring or sensing device to ensure its **accuracy** and **reliability**. The primary **goal of calibration** is to **bring the measurements made by a device in line with known standards or reference values**. This ensures that the device provides **accurate and consistent results**, making it trustworthy for various applications.
@@ -278,89 +366,7 @@ void loop() {
 }
 ```
 
-Let's visualize both data (averaged and previous calibrated data) and see if the filter is actually working. For this you will need to save the data to a .csv file to be able to visualize them but to do this we need some additional steps as the plotter in Arduino is not user-friendly and you have no control over it. There are different methods to save the data that you see in Arduino's Serial monitor (like downloading different software), but I decided to write a Python code that reads the Serial port of your computer and saves the data as a .csv file. Here are the steps:
-
-**Step 1.** First you need to **print both the filtered data and the calibrated distance data** and you will also need **time stamps**. In order to add time stamps to data, add the following code to the `loop()` function to capture the current time:
-
-```C++
-unsigned long currentTime = micros();
-```
-
-And make sure to print it along with the filtered and non-filtered data (I added a small delay to capture as many data as possible):
-
-```C++
-Serial.print(currentTime);
-Serial.print(","); 
-Serial.print(average);
-Serial.print(",");
-Serial.println(calibrated_distance);
-    
-// Add a delay before the next measurement
-delay(10); 
-```
-**Step 2. Install Visual Studio Code (VS Code)**:
-- Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the installer for your operating system (Windows, macOS, Linux).
-- Follow the installation instructions to install VS Code on your computer.
-
-**Step 3. Install Python:** Python does not come pre-installed on most operating systems, with the exception of some Linux distributions and macOS. However, the pre-installed version on macOS might not be the latest, and you might still want to install a newer version or manage multiple versions of Python. To check if you have Python installed, and to see which version it is, open a terminal (on Linux or macOS) or Command Prompt (on Windows) and type: `python --version` or `python3 --version`. If Python is installed, this command will display the version number. If not, or if you need to install a different version, download Python from the [official Python website](https://www.python.org/downloads/). During installation on Windows, make sure to tick the box labeled "Add Python to PATH" to ensure that the Python interpreter can be easily run from any command prompt or terminal window.
-
-Also in order to **reading data from a serial port** and writing it to a file, you'll need the `pyserial` library installed on your computer. This library provides the **necessary functionalities to interact with the serial port**. To install `pyserial`, you can use `pip3`, the Python package installer. Follow these steps:
-- Open your terminal (or Command Prompt).
-- Type the following command and press Enter: `pip3 install pyserial`
-
-This command downloads and installs the `pyserial` package and makes the `serial` module available for your script to import and use.
-
-**Step 4. Install the Python extension for VS Code**:
-- Open VS Code, go to the **Extensions** view by clicking on the square icon on the sidebar.
-- Search for "Python" and install the extension provided by Microsoft.
-
-**Step 5. Create a Python Script**:
-- Create a new file in VS Code with the extension .py, for example, read_sensor_data.py.
-- Copy the Python code below into this file:
-
-```Python
-import serial
-import time
-
-# Configuration
-serial_port = '/dev/cu.usbmodem11101'  # Change this to your Arduino's serial port
-baud_rate = 9600  # Change this to the baud rate of your Arduino
-output_file_path = 'sensor_data.csv'
-
-# Opening the serial port and the output file
-with serial.Serial(serial_port, baud_rate) as ser, open(output_file_path, 'w') as outfile:
-    print(f"Reading from serial port {serial_port} and writing to {output_file_path}...")
-
-    try:
-
-        while True:
-            # Read one line from the serial port
-            line = ser.readline().decode('utf-8').strip()
-
-            # Combine the timestamp and data
-            csv_line = f"{line}\n"
-            
-            # Write the line to the output file
-            outfile.write(csv_line)
-
-            # Optionally, print to console for monitoring
-            print(csv_line, end='')
-
-    except KeyboardInterrupt:
-        # User interrupted the process, exit gracefully
-        print("Data collection stopped by user.")
-```
-
-Don't forget to replace the `serial_port` variable's value in the Python script with the correct port for your Arduino (you know the drill on how to find it). 
-
-**Step 6: Collect and Visualize Sensor Data**:
-- **Upload Your Arduino Code:** With your Arduino connected to your computer, upload the code you've prepared for capturing sensor readings. Make sure this code prints both the raw and filtered sensor data to the Serial Monitor in a format compatible with your Python script (usually **comma-separated** as I gave you above).
-- **Close the Arduino Serial Monitor:** Before running your Python script, ensure the Arduino IDE's Serial Monitor is closed to avoid conflicts over serial port access.
-- **Run your Python script.** You should see the timestamp, unfiltered data, and filtered data being printed to the terminal, indicating that data collection has begun.
-- **Collect Data:** Place an object in front of your sensor. A thin, rectangular object often works well for consistent readings. Maintain each position briefly to collect a range of data points. Gradually move the object away from the sensor to gather more varied data. This process helps in capturing a range of distance measurements for analysis.
-- **Interrupt Data Collection:** When you have collected enough data, interrupt the data collection by pressing Ctrl+C in the terminal. This stops the Python script and completes the data logging process.
-- **Open and Visualize the Data:** Locate the .csv file generated by your Python script. You have several options to visualize this data and feel free to do your own way. What I did is that I used Excel and here is how to do it with EXcel: Open the CSV file in Excel, add titles to your columns, and use Excel's chart and graph features to visualize the data.
-- **Analyze the Results:** Look at your graph to see the effect of the filtering on your data. The filtered data should show fewer fluctuations compared to the raw data, making trends easier to identify. Change your `windowSize` and see if your filter acts better. 
+- **Collect and visualize your data using the method explained above** (**averaged** and **calibrated data** vs time) and see if the filter is actually working.  
 
 ## Guidelines for the lab report
 
