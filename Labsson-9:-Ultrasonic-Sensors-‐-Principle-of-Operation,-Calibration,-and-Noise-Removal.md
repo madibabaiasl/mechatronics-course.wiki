@@ -167,6 +167,8 @@ Don't forget to replace the `serial_port` variable's value in the Python script 
   - **Systematic deviations** that show a **consistent bias** or **trend** away from the expected measurement. This could suggest systematic noise, possibly from calibration errors, sensor drift, or consistent environmental effects.
   - **Periodic variations** that repeat at regular intervals. This could indicate noise from cyclic sources, such as mechanical vibrations or electromagnetic interference from nearby equipment.
 
+**Note:** The above analysis of the noise is the **visual inspection** but for comprehensive analysis you can perform **statistical analysis**, and **frequency analysis** (performing Fourier Transform (FFT) on your data to convert it from the time domain to the frequency domain to see specific frequencies that dominate the noise) to further identify the noise that is out of the scope of this labsson but feel free to explore them as I know that you have encountered the theory in **Engineering Experimentation**. 
+
 ## Sensor Data Calibration and Applying it to the Ultrasonic Sensor Data
 
 **Device calibration** is the process of adjusting and fine-tuning the performance of a measuring or sensing device to ensure its **accuracy** and **reliability**. The primary **goal of calibration** is to **bring the measurements made by a device in line with known standards or reference values**. This ensures that the device provides **accurate and consistent results**, making it trustworthy for various applications.
