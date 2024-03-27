@@ -1,5 +1,11 @@
 We finished the previous labsson by installing the Arduino IDE. In this labsson, we are going to start programming the Ardunio Uno and do our first projects. Let's get started. 
 
+Some of cool implementations by students for this labsson:
+
+https://youtube.com/shorts/KEW3cNmSJ9A
+
+https://youtube.com/shorts/ZwG3kRXMjIs
+
 ## List of hardware and software needed
 - Arduino UNO board with USB cable
 - a Computer with the Arduino IDE installed
