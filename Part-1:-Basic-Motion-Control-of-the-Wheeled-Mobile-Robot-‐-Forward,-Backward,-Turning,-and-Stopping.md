@@ -13,7 +13,7 @@ In this project, we want to start to see how these individual parts - actuators,
 
 - **Assemble** the mobile robot and fully **charge** its battery
 - Gain a basic understanding of **how the wheeled robot move**
-- Program the robot for **basic movements** (moving **forward**, moving **backward**, turning **left**, turning **right**, and coming to a **stop**)
+- Program and calibrate the robot for **basic movements** (moving **forward**, moving **backward**, turning **left**, turning **right**, and coming to a **stop**)
 
 ## Assemble the Robot and Charge the Battery
 
