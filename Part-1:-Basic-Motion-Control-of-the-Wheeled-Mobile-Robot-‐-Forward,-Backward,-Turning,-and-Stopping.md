@@ -380,6 +380,6 @@ Some common techniques used in closed-loop control for wheeled robots include:
 - **Check off** each programming task with me
 - Submit your **code** and a **good video** of your designed course briefly explaining what is about. You can submit one video per group but each group member should be able to answer questions when being asked.  
 - I will ask questions from each group member about different parts of the project and they should be able to explain how things work. 
-- No need for written report (to avoid hating me). 
+- No need for a written report (to avoid hating me). 
 
 Good luck!
