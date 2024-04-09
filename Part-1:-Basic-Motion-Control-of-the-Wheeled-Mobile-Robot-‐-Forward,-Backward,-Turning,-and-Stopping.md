@@ -337,7 +337,7 @@ Use the calibrated forward, backward, right turn, and left turn movements to nav
 
 - Lay out a course that requires the robot to move straight, turn at specific angles, and navigate around obstacles. For example, the course could start with a straight path, followed by a 90-degree turn, a straight section, another turn, and a final straight path to the finish line.
 - Mark the start and finish lines, and clearly define the path and turning points.
-- Get creative a design whatever that comes to mind. Creative twists always have extra points. 
+- Get creative and design whatever that comes to mind. Creative twists always have extra points. 
 
 ## Some Important Notes about Calibration
 
