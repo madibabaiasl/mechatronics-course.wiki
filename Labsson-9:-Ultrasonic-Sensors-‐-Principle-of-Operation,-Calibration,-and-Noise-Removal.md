@@ -2,6 +2,8 @@
 
 In this labsson, we will become familiar with a very common type of sensors named **ultrasonic sensors**, their **principle of operation**, a general **calibration** method and **a general noise removal method** that are applicable to many sensors. A separate labsson is dedicated to these sensors because of their importance but we will become familiar with more sensors in the **mobile robots module** and we can incorporate different sensors in our projects based on the **requirements and needs** of the project. 
 
+Note: In nature, bats and whales understand distance with similar procedure and there are some man-made submarines that also have this feature. 
+
 ## Ultrasonic Sensors - Principle of Operation
 
 The **HC-SR04 ultrasonic sensor** is a widely used sensor for **distance measurement**, and obstacle detection in various electronic projects. It works based on the principle of **ultrasonic sound waves** and their **reflection**. The components of an HC-SR04 Ultrasonic Sensor are: 
