@@ -48,7 +48,7 @@ Using **small servo motors** with Arduino is pretty straightforward (Arduino can
 Servo servoMotor;
 
 // Define the servo pin
-// note that the pin should be one of Arduino's PWM pins
+// Note that the pin should be one of Arduino's PWM pins
 const int servoPin = 9;
 
 void setup() {
