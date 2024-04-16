@@ -104,7 +104,7 @@ int STBY = 3;
 // Scanner settings 
 Servo myservo; // servo object 
 const int servoPin = 10; // servo pin (look at where the wires from servo go on the shield)
-int rotation_delay = 2; // Servo scanning delay in milliseconds (adjust after tuning) 
+int rotation_delay = 2; // Servo scanning delay in milliseconds 
 const int echoPin = 12; // Echo pin connected (verify this by checking the pins on the shield)
 const int trigPin = 13; // Trig pin connected (verify this by checking the pins on the shield)
 const float m = [include your own from calibration]; // Linear fit slope (following calibration) 
