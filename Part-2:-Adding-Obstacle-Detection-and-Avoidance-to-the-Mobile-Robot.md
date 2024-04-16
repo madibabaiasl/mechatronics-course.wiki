@@ -226,7 +226,6 @@ void loop() {
         }
         delay(check_interval); // Wait for the check interval before checking again
     }
-    stopCar(); // Optionally stop the car after moving the desired distance
 ```
 
 ## Guidelines for the part 2 report
