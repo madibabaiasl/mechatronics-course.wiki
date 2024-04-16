@@ -204,7 +204,6 @@ void loop() {
     } else { 
       leftTurn(abs(steering_angle-90), 250); 
     } 
-    stopCar(); 
     delay(10); // stop 0.1 seconds before moving forward again 
   } 
 }
