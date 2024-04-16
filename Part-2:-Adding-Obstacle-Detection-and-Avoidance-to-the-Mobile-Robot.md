@@ -156,7 +156,7 @@ float Ultrasonic() {
 
 The car is equipped with an **ultrasonic sensor attached to a servo motor**. We need to use these utilities for **decision making** (**in part 1, you made decisions and now it's time for the robot to be able to make decisions**). **The car should keep moving forward till an obstacle appears within the sensor's range (the sensor is initially looking forward)**. If an **obstacle is detected**, the **car should stop** and the **servo motor performs a complete 180 degrees scan of the area**. The direction with the **furthest obstacle** should be the **optimal direction** to turn to. Each direction is marked with an angle, and therefore the function should return the optimal angle associated with the optimal direction. One thing to keep in mind is that, if multiple directions have close readings, the function should consider the direction closest to the current forward direction to avoid wasting energy and time on turning around.
 
-**I again wrote a quick code below for this part but this code is super slow and not optimal**. **Get inspiration from this code and make it faster and more optimal**: 
+**I again wrote a quick code below for this part but this code is not optimal**. **Get inspiration from this code and make it more optimal**: 
 
 ```cpp
 int ServoScan() { 
