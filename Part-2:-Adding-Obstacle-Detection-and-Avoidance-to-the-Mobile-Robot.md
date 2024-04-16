@@ -21,11 +21,18 @@ A **servo motor** is a rotary or linear actuator that allows for **precise contr
 
 ### How Servo Motors Interpret the Signal
 
-Servo motors interpret control signals in the form of **PWM (Pulse Width Modulation) signals**. The PWM signal consists of a repeating pulse where the width of the pulse determines the position of the servo motor's shaft:
+Servo motors interpret control signals in the form of **PWM (Pulse Width Modulation) signals**. The PWM signal consists of a repeating pulse (where we have studied before) where the **width of the pulse determines** the position of the servo motor's shaft:
 
-- A pulse width of 1.5 milliseconds typically corresponds to the center position of the servo motor.
-- A pulse width less than 1.5 milliseconds rotates the shaft in one direction (e.g., counterclockwise).
-- A pulse width greater than 1.5 milliseconds rotates the shaft in the opposite direction (e.g., clockwise).
+- A **pulse width of 1.5 milliseconds** typically corresponds to the **center position of the servo motor** (90 deg).
+- A pulse width **less than 1.5 milliseconds** rotates the shaft in one direction (e.g., **counterclockwise**).
+- A pulse width **greater than 1.5 milliseconds** rotates the shaft in the **opposite direction** (e.g., **clockwise**).
+
+<figure>
+<p align="center">
+<img width="522" alt="name" src="link">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 ### Using Servo Motors with Arduino
 
