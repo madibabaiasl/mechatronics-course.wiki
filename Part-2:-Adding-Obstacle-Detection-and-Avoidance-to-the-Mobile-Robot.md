@@ -107,8 +107,8 @@ const int servoPin = 10; // servo pin (look at where the wires from servo go on 
 int rotation_delay = 2; // Servo scanning delay in milliseconds 
 const int echoPin = 12; // Echo pin connected (verify this by checking the pins on the shield)
 const int trigPin = 13; // Trig pin connected (verify this by checking the pins on the shield)
-const float m = [include your own from calibration]; // Linear fit slope (following calibration) 
-const float b = [include your own from calibration]; // Linear fit offset (following calibration) 
+const float m = [include your own from calibration]; // Linear fit slope (following calibration of ultrasonic sensor) 
+const float b = [include your own from calibration]; // Linear fit offset (following calibration of ultrasonic sensor) 
 const float max_dist = 40; // Maximum detectable distance by ultrasonic sensor (in cm). Make sure to adjust this. 
 ```
 
