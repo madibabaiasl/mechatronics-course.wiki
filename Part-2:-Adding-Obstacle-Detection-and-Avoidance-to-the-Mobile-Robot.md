@@ -216,14 +216,22 @@ void loop() {
 - Modify the `forward` function to intermittently check for obstacles as it moves. This can be done by incorporating checks after moving a small fraction of the desired distance. Add this to the end of your `forward` function: 
 
 ```cpp
+    // Explanation: This line calculates the total time (in milliseconds) it should take for the robot to move the specified distance at the 
+    given speed.
     long time_to_move = distance / speed * 1000.0; // Total time to move the specified distance
+     // the following line captures the start of the movement 
+    // This records the current time (in milliseconds since the program started) right before the robot begins to move. This timestamp is used as a reference point to measure elapsed time.
     long start_time = millis();
+    // the following line defines how often (in milliseconds) the robot should check for obstacles in its path. A shorter interval means more frequent checks. 
     long check_interval = 10; // Time interval to check for obstacles in milliseconds. 
+   // This while loop runs as long as the elapsed time since start_time is less than time_to_move. It ensures the robot continues its intended movement for the calculated duration unless interrupted by detecting an obstacle.
     while (millis() - start_time < time_to_move) {
+        // inside the loop, the Ultrasonic() function checks the distance to the nearest obstacle. If this distance is less than or equal to max_dist (the threshold distance at which an obstacle is considered too close), the stopCar() function is called to halt the robot immediately, and the function exits (return).
         if (Ultrasonic() <= max_dist) {
             stopCar();
             return; // Stop moving if an obstacle is detected within the maximum detectable distance
         }
+        // After each obstacle check, the program pauses for check_interval milliseconds (set to 10 ms above) before checking again. This brief delay controls how frequently the robot checks for obstacles
         delay(check_interval); // Wait for the check interval before checking again
     }
 ```
