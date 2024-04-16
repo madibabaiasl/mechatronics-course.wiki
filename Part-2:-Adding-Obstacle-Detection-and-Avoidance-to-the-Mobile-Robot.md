@@ -218,7 +218,7 @@ void loop() {
 ```cpp
     long time_to_move = distance / speed * 1000.0; // Total time to move the specified distance
     long start_time = millis();
-    long check_interval = 100; // Time interval to check for obstacles in milliseconds
+    long check_interval = 10; // Time interval to check for obstacles in milliseconds. 
     while (millis() - start_time < time_to_move) {
         if (Ultrasonic() <= max_dist) {
             stopCar();
