@@ -195,12 +195,12 @@ void loop() {
   // Check the distance and behave accordingly 
   if (dist > max_dist) { 
     // No obstacles detected 
-    forward(25, 10); // Keep moving forward at 10 cm/sec. 
+    forward(25, 10); // Keep moving forward at your designated speed.  
   } else { 
     stopCar(); // Stop till a decision is made 
     int steering_angle = ServoScan(); // Scan the area and get optimal steering angle 
     if (steering_angle <= 90){ 
-      rightTurn(abs(steering_angle-90), 250); // rotate to the desired steering angle at 250 deg/sec. 
+      rightTurn(abs(steering_angle-90), 250); // rotate to the desired steering angle at your designated angular speed. 
     } else { 
       leftTurn(abs(steering_angle-90), 250); 
     } 
