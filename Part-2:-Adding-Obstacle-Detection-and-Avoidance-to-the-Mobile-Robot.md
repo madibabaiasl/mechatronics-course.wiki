@@ -129,7 +129,7 @@ void setup() {
  
   // Scanner setup 
   myservo.attach(servoPin); // Attach the servo to the pin 
-  myservo.write(90);  // Default servo position 
+  myservo.write(90);  // Default servo position which is the forward direction
   pinMode(trigPin, OUTPUT); // Attach ultrasonic trigger pin 
   pinMode(echoPin, INPUT); // Attach ultrasonic echo pin  
 } 
