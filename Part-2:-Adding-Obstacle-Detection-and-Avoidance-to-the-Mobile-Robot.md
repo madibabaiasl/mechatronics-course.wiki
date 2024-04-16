@@ -29,7 +29,7 @@ Servo motors interpret control signals in the form of **PWM (Pulse Width Modulat
 
 <figure>
 <p align="center">
-<img width="522" alt="name" src="link">
+<img width="522" alt="PWM_and_servo_rotation" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/fcac74dd-b9c8-4f84-add2-b3534e88cefb">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
