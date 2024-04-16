@@ -195,7 +195,7 @@ void loop() {
   // Check the distance and behave accordingly 
   if (dist > max_dist) { 
     // No obstacles detected 
-    forward(25, 10); // Keep moving forward at your designated speed.  
+    forward(25, 10); // Keep moving forward at your designated speed. Play around with this number to find an optimal number  
   } else { 
     stopCar(); // Stop till a decision is made 
     int steering_angle = ServoScan(); // Scan the area and get optimal steering angle 
