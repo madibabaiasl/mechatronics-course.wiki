@@ -14,7 +14,7 @@ A **servo motor** is a rotary or linear actuator that allows for **precise contr
 
 <figure>
 <p align="center">
-<img width="783" alt="small_servo_motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/aae38a48-c35c-4e76-8de9-8cf6ea4183e6">
+<img width="522" alt="small_servo_motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/aae38a48-c35c-4e76-8de9-8cf6ea4183e6">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
