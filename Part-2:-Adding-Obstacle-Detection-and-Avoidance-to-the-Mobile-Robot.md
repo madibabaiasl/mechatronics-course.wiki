@@ -70,6 +70,7 @@ void loop() {
   delay(1000); // Wait for 1 second
 }
 ```
+- Now, choose the `Sweep` code from the **Examples in the Arduino IDE** and upload it to your Arduino board to see how the servo motor can be programmed to move back and forth across its range automatically. 
 
 ## Obstacle Avoidance Using a Rotating Ultrasonic Sensor
 
