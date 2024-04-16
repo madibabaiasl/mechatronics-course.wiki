@@ -209,6 +209,27 @@ void loop() {
   } 
 }
 ```
+## Some Important Tips
+
+**You may see that your robot does not respond promptly to obstacles**. If you have this issue, you can do two things: 
+
+- Instead of moving a large distance at once, you could make the robot move shorter distances and check for obstacles more frequently. This allows the robot to react more promptly.
+- Modify the `forward` function to intermittently check for obstacles as it moves. This can be done by incorporating checks after moving a small fraction of the desired distance. Add this to the end of your `forward` function: 
+
+```cpp
+    long time_to_move = distance / speed * 1000.0; // Total time to move the specified distance
+    long start_time = millis();
+    long check_interval = 100; // Time interval to check for obstacles in milliseconds
+    while (millis() - start_time < time_to_move) {
+        if (Ultrasonic() <= max_dist) {
+            stopCar();
+            return; // Stop moving if an obstacle is detected within the maximum detectable distance
+        }
+        delay(check_interval); // Wait for the check interval before checking again
+    }
+    stopCar(); // Optionally stop the car after moving the desired distance
+```
+
 ## Guidelines for the part 2 report
 
 - Submit your **code** (note that your code should be written modular according to the above modules) and a **good video** of your robot actively moving through an obstacle course avoiding them. You can submit one video per group but each group member should be able to answer questions when being asked.
