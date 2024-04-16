@@ -10,7 +10,11 @@ So far, we have used **brushed DC motors**, but there's a class of **commercial 
 
 A **servo motor** is a rotary or linear actuator that allows for **precise control** of angular or linear position, velocity, and acceleration. Servo motors are widely used in robotics, automation, and model-making due to their ability to provide accurate and repeatable motion.
 
-**Servo motors** typically consist of a **DC motor**, a **gear train**, and a **feedback control system**. The feedback system includes a **potentiometer** or an **encoder** that provides **position feedback** to the **motor controller**, allowing it to adjust the motor's rotation to achieve the desired position.
+**Servo motors** typically consist of a **DC motor**, a **gear train**, and a **feedback control system**. The feedback system includes a **potentiometer** or an **encoder** that provides **position feedback** to the **motor controller**, allowing it to adjust the motor's rotation to achieve the desired position. The **potentiometer** inside the servo motor is **connected to the output shaft of the servo**. As the **servo gear rotates, so does the shaft of the potentiometer**. This rotation **changes the resistance of the potentiometer**, which in turn alters the voltage at the potentiometer's wiper (output). **The voltage at the wiper of the potentiometer provides a direct representation of the shaft's position. This voltage is read by the servo's control circuitry.**
+
+The **servo motor's control circuit** compares the **actual position of the servo** (as indicated by the **potentiometer's voltage**) to the **desired position** (**as indicated by the PWM signal sent to the servo**). **The desired position is encoded in the width of the PWM pulse that is applied to the servo motor.**
+
+If there is a **discrepancy between the actual position (from the potentiometer) and the desired position (from the PWM signal)**, the control circuit adjusts the **power supplied to the motor** to **move the shaft to the correct position**. 
 
 <figure>
 <p align="center">
