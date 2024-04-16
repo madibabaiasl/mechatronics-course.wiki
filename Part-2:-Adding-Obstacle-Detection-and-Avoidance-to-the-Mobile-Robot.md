@@ -74,106 +74,128 @@ void loop() {
 
 ## Obstacle Avoidance Using a Rotating Ultrasonic Sensor
 
-We need to create a code for wandering around with the mobile robot without hitting obstacles. This requires creating separate modular functions: **car motion module**, **ultrasonic module**, **servo scan module**, **setup module** and **loop module**.
+We need to create a code for wandering around with the mobile robot without hitting obstacles. This requires creating separate modular functions: **car motion module** (that you already implemented in part 1), **ultrasonic module** (which is largely done in labsson 9), **servo scan module**, **setup module** and **loop module**.
 
 ### Definitions and Global Variables
 
-Before starting the obstacle avoidance project, first include pin declarations and initiations. 
+Before starting the obstacle avoidance project, first include pin declarations and initiations (you can do this as you go along and when need arises as well). This is how my definition of variables look like (**note that I write quick codes just to quickly test that things are working and they are neither optimized for performance nor intended for use; they are simply meant to provide a functional demonstration or a proof of concept. So do not copy and just get inspiration on where to start**). 
+
+```cpp
+#include <Servo.h> 
+ 
+// Driving settings 
+int AIN1 = 7; 
+int BIN1 = 8;  
+int PWMA = 5; 
+int PWMB = 6; 
+int STBY = 3;  
+ 
+// Scanner settings 
+Servo myservo; // servo object 
+const int servoPin = 10; // servo pin (look at where the wires from servo go on the shield)
+int rotation_delay = 2; // Servo scanning delay in milliseconds (adjust after tuning) 
+const int echoPin = 12; // Echo pin connected (verify this by checking the pins on the shield)
+const int trigPin = 13; // Trig pin connected (verify this by checking the pins on the shield)
+const float m = [include your own from calibration]; // Linear fit slope (following calibration) 
+const float b = [include your own from calibration]; // Linear fit offset (following calibration) 
+const float max_dist = 40; // Maximum detectable distance by ultrasonic sensor (in cm). Make sure to adjust this. 
+```
 
 ### Setup Module
 
-The setup module sets the pin modes, initializes the car state to be stationary and brings the servo motor to the default position at 90 degrees (facing forward direction), as follows:
+The setup module sets the pin modes, initializes the car state to be stationary and brings the servo motor to the default position at 90 degrees (facing forward direction), as follows (**again this is a quick code to just get inspiration from**):
 
 ```cpp
-void setup() {
-  // Driving setup
-  pinMode(AIN1,OUTPUT); 
-  pinMode(BIN1,OUTPUT); 
-  pinMode(PWMA,OUTPUT); 
-  pinMode(PWMB,OUTPUT); 
-  pinMode(STBY,OUTPUT);
-  digitalWrite(STBY,HIGH);
-  stopCar();
-
-  // Scanner setup
-  myservo.attach(servoPin); // Attach the servo to the pin
-  myservo.write(90);  // Default servo position
-  pinMode(trigPin, OUTPUT); // Attach ultrasonic trigger pin
-  pinMode(echoPin, INPUT); // Attach ultrasonic echo pin 
-}
+void setup() { 
+  // Driving setup 
+  pinMode(AIN1,OUTPUT);  
+  pinMode(BIN1,OUTPUT);  
+  pinMode(PWMA,OUTPUT);  
+  pinMode(PWMB,OUTPUT);  
+  pinMode(STBY,OUTPUT); 
+  digitalWrite(STBY,HIGH); 
+  stopCar(); 
+ 
+  // Scanner setup 
+  myservo.attach(servoPin); // Attach the servo to the pin 
+  myservo.write(90);  // Default servo position 
+  pinMode(trigPin, OUTPUT); // Attach ultrasonic trigger pin 
+  pinMode(echoPin, INPUT); // Attach ultrasonic echo pin  
+} 
 ```
 
 ### Car Motion Module
 
-You have done this module in part 1 so make sure that you have functions for forward motion, backward motion, left motion, right motion and stopping. 
+You have done this module in part 1 so make sure that you have **functions for forward motion**, **backward motion**, **left motion**, **right motion** and **stopping**. 
 
 ### Ultrasonic Module
 
-We have learnt how to use the ultrasonic sensor in labsson 9, starting with calibration and ending with smoothening. Now turn the code that you wrote for that labsson into a function, where the function should `return` the sensor reading to the main loop function. The **calibrated sensor reading will be good enough for turning around obstacles**. The skeleton of this function is something like following:
+We have learnt how to use the ultrasonic sensor in labsson 9, starting with calibration and ending with smoothening. **Now turn the code that you wrote for that labsson into a function**, where the function should `return` the sensor reading to the main loop function. The **calibrated sensor reading will be **good enough** for turning around obstacles**. The skeleton of this function is something like following:
 
 ```cpp
 float Ultrasonic() {
 
 //include your calculations for calibrated distance here 
 
-  return distance;
+  return calibrated_distance;
 }
 ```
 
 ### Servo Scanning Module
 
-The car is equipped with an ultrasonic sensor attached to a servo motor. We need to use these utilities for **decision making**. The car should keep moving forward till an obstacle appears within the sensor's range (the sensor is initially looking forward). If an obstacle is detected, the car should stop and the servo motor performs a complete 180 degrees scan of the area. The direction with the **furthest obstacle** should be the optimal direction to turn to. Each direction is marked with an angle, and therefore the function should return the optimal angle associated with the optimal direction. One thing to keep in mind is that, if multiple directions have close readings, the function should consider the direction closest to the current forward direction to avoid wasting energy and time on turning around.
+The car is equipped with an **ultrasonic sensor attached to a servo motor**. We need to use these utilities for **decision making** (**in part 1, you made decisions and now it's time for the robot to be able to make decisions**). **The car should keep moving forward till an obstacle appears within the sensor's range (the sensor is initially looking forward)**. If an **obstacle is detected**, the **car should stop** and the **servo motor performs a complete 180 degrees scan of the area**. The direction with the **furthest obstacle** should be the **optimal direction** to turn to. Each direction is marked with an angle, and therefore the function should return the optimal angle associated with the optimal direction. One thing to keep in mind is that, if multiple directions have close readings, the function should consider the direction closest to the current forward direction to avoid wasting energy and time on turning around.
 
-I wrote the code below for this part but this code is super slow and not optimal. You can use this code but you are supposed to make it faster and more optimal. 
+**I again wrote a quick code below for this part but this code is super slow and not optimal**. **Get inspiration from this code and make it faster and more optimal**: 
 
 ```cpp
-int ServoScan() {
-  // Return the servo to zero position
-  myservo.write(0); delay(200);
-
-  // Map the area till you find a direction with the furthest obstacle ahead
-  int angle; int optimal_angle = 0; float optimal_dist = 0;
-  for (angle = 0; angle <= 180; angle += 1) {
-    // Rotate
-    myservo.write(angle); // Send the new angular command
-    delay(rotation_delay); // Adjust the delay for the desired speed
-
-    // Scan the direction and declare new distance as optimal if met with least obstacles
-    float dist = Ultrasonic(); // Capture a new distance reading
-    if (dist > optimal_dist || (dist==optimal_dist && abs(angle-90)<abs(optimal_angle-90))){
-        optimal_dist = dist; // The new discovered distance is optimal distance
-        optimal_angle = angle; 
-    }
-  }
-  myservo.write(90);  // Back to default servo position
-  return optimal_angle;
+int ServoScan() { 
+  // Return the servo to zero position 
+  myservo.write(0); delay(10); 
+ 
+  // Map the area till you find a direction with the furthest obstacle ahead 
+  // the step size here is 10. play around with it to find an optimal step size
+  int angle; int optimal_angle = 0; float optimal_dist = 0; 
+  for (angle = 0; angle <= 180; angle += 10) { 
+    // Rotate 
+    myservo.write(angle); // Send the new angular command 
+    delay(rotation_delay); // Adjust the delay for the desired speed 
+ 
+    // Scan the direction and declare new distance as optimal if met with least obstacles 
+    float dist = Ultrasonic(); // Capture a new distance reading 
+    if (dist > optimal_dist || (dist==optimal_dist && abs(angle-90)<abs(optimal_angle-90))){ 
+        optimal_dist = dist; // The new discovered distance is optimal distance 
+        optimal_angle = angle;  
+    } 
+  } 
+  myservo.write(90);  // Back to default servo position 
+  return optimal_angle; 
 }
 ```
 
 ### Main Module
 
-The main module is the `void loop` function. As explained before, the car would continuously monitor the ultrasonic sensor's output. If the output indicates an obstacle, the car would stop, **call** the `ServoScan` function and turn around to achieve the optimal angle. Following the turning around period, the car would move forward again. The following is an skeleton code to start with. Note that you should change this code and make it more optimal. The numbers for distance, angle, and speed should also change based on your calibration:
+The main module is the `void loop` function. As explained before, the car would continuously monitor the ultrasonic sensor's output. If the output indicates an obstacle, the car would stop, **call** the `ServoScan` function and turn around to achieve the optimal angle. Following the turning around period, the car would move forward again. The following is an skeleton code to start with. Note that you should change this code and make it more optimal. The **numbers for distance, angle, and speed should also change based on your calibration (they are random numbers)**:
 
 ```cpp
-void loop() {
-  // Mission code (runs continuously)
-  float dist = Ultrasonic();
-
-  // Check the distance and behave accordingly
-  if (dist > max_dist) {
-    // No obstacles detected
-    forward(25, 10); // Keep moving forward at 10 cm/sec.
-  } else {
-    stopCar(); // Stop till a decision is made
-    int steering_angle = ServoScan(); // Scan the area and get optimal steering angle
-    if (steering_angle <= 90){
-      rightTurn(abs(steering_angle-90), 250); // rotate to the desired steering angle at 250 deg/sec.
-    } else {
-      leftTurn(abs(steering_angle-90), 250);
-    }
-    stopCar();
-    delay(100); // stop 0.1 seconds before moving forward again
-  }
+void loop() { 
+  // Mission code (runs continuously) 
+  float dist = Ultrasonic(); 
+ 
+  // Check the distance and behave accordingly 
+  if (dist > max_dist) { 
+    // No obstacles detected 
+    forward(25, 10); // Keep moving forward at 10 cm/sec. 
+  } else { 
+    stopCar(); // Stop till a decision is made 
+    int steering_angle = ServoScan(); // Scan the area and get optimal steering angle 
+    if (steering_angle <= 90){ 
+      rightTurn(abs(steering_angle-90), 250); // rotate to the desired steering angle at 250 deg/sec. 
+    } else { 
+      leftTurn(abs(steering_angle-90), 250); 
+    } 
+    stopCar(); 
+    delay(10); // stop 0.1 seconds before moving forward again 
+  } 
 }
 ```
 
