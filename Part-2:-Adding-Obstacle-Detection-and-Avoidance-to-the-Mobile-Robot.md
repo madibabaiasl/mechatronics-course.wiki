@@ -137,7 +137,7 @@ void setup() {
 
 ### Car Motion Module
 
-You have done this module in part 1 so make sure that you have **functions for forward motion**, **backward motion**, **left motion**, **right motion** and **stopping**. 
+You have done this module in part 1 so make sure that you have **functions for forward motion**, **backward motion**, **left motion**, **right motion** and **stopping**. Check the "some important tips" at the end of this guide to make necessary changes to these functions based on possible challenges. 
 
 ### Ultrasonic Module
 
