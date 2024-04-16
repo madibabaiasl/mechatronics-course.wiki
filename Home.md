@@ -19,3 +19,5 @@ Welcome to the mechatronics systems design course wiki! Click on the lesson from
 
 ## <a href="">Module 3: Wheeled Mobile Robot Project</a>
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Part-1:-Basic-Motion-Control-of-the-Wheeled-Mobile-Robot-%E2%80%90-Forward,-Backward,-Turning,-and-Stopping">Part 1: Basic Motion Control of the Wheeled Mobile Robot ‐ Forward, Backward, Turning, and Stopping</a>
+
+### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Part-2:-Adding-Obstacle-Detection-and-Avoidance-to-the-Mobile-Robot">Part 2: Adding Obstacle Detection and Avoidance to the Mobile Robot</a>
