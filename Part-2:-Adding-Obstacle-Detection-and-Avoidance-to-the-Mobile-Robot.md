@@ -1,16 +1,23 @@
-In [part 1 of the project](https://github.com/madibabaiasl/mechatronics-course/wiki/Part-1:-Basic-Motion-Control-of-the-Wheeled-Mobile-Robot-%E2%80%90-Forward,-Backward,-Turning,-and-Stopping), you understood the basic motion control of your wheeled mobile robot and you have calibrated it for precise distance, turn angle, and variable linear and rotational speeds. In [labsson 9](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-9:-Ultrasonic-Sensors-%E2%80%90-Principle-of-Operation,-Calibration,-and-Noise-Removal), you learned about ultrasonic sensors and you calibrated and denoised your own ultrasonic sensor. 
+In [part 1 of the project](https://github.com/madibabaiasl/mechatronics-course/wiki/Part-1:-Basic-Motion-Control-of-the-Wheeled-Mobile-Robot-%E2%80%90-Forward,-Backward,-Turning,-and-Stopping), you understood the **basic motion control** of your wheeled mobile robot and you have **calibrated** it for **precise distance, turn angle, and variable linear and rotational speeds**. In [labsson 9](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-9:-Ultrasonic-Sensors-%E2%80%90-Principle-of-Operation,-Calibration,-and-Noise-Removal), you learned about **ultrasonic sensors** and you **calibrated** and **denoised** your own ultrasonic sensor. 
 
-In this part, you will use your knowledge of ultrasonics sensors and the basic motion control of the robot to give the **obstacle detection** and **avoidance** ability to your mobile robot. We will use a **servo motor** to sweep the ultrasonics sensor, so let's start by learning about servo motors. 
+In this part, you will use your **knowledge of ultrasonics sensors** and the **basic motion control of the robot** to give the **obstacle detection** and **avoidance** ability to your mobile robot. We will use a **servo motor** to turn/sweep the ultrasonics sensor, so let's start by learning about servo motors first. 
 
 ## Introduction to servo motors
 
-So far, we have used brushed DC motors, but there's a class of commercial DC motors called servo motors that have their own control circuit built-in. We are going to introduce that part now.
+So far, we have used **brushed DC motors**, but there's a class of **commercial DC motors called servo motors** that have their own **control circuit built-in**. We are going to introduce that part now.
 
-### Servo Motor Theory
+### Theory behind Servo Motors
 
-A servo motor is a rotary or linear actuator that allows for **precise control** of angular or linear position, velocity, and acceleration. Servo motors are widely used in robotics, automation, and model-making due to their ability to provide accurate and repeatable motion.
+A **servo motor** is a rotary or linear actuator that allows for **precise control** of angular or linear position, velocity, and acceleration. Servo motors are widely used in robotics, automation, and model-making due to their ability to provide accurate and repeatable motion.
 
 **Servo motors** typically consist of a **DC motor**, a **gear train**, and a **feedback control system**. The feedback system includes a **potentiometer** or an **encoder** that provides **position feedback** to the **motor controller**, allowing it to adjust the motor's rotation to achieve the desired position.
+
+<figure>
+<p align="center">
+<img width="783" alt="small_servo_motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/aae38a48-c35c-4e76-8de9-8cf6ea4183e6">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 ### How Servo Motors Interpret the Signal
 
