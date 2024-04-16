@@ -36,9 +36,9 @@ Servo motors interpret control signals in the form of **PWM (Pulse Width Modulat
 
 ### Using Servo Motors with Arduino
 
-Using servo motors with Arduino is pretty straightforward, all you need to do is **include the IDE's built-in servo library**, attach a specific **PWM pin to the servo's signal wire** and **write the desired angle to the motor**. This can be done as follows:
+Using **small servo motors** with Arduino is pretty straightforward (Arduino can provide the current requirement of a small servo motor), all you need to do is **include the IDE's built-in servo library**, attach a specific **PWM pin to the servo's signal wire** and **write the desired angle to the motor**. This can be done as follows:
 
-- First wire your servo motor to Arduino. Make sure to connect the signal wire to a PWM pin, and two others to GND and 5v. 
+- First **wire** your servo motor to Arduino. Make sure to connect the **signal wire to a PWM pin**, and two others to GND and 5v pins of the Arduino. 
 - Then upload the following code to your Arduino board and explain what happens:
 
 ```cpp
