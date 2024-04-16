@@ -209,7 +209,10 @@ void loop() {
   } 
 }
 ```
+## Guidelines for the part 2 report
 
-
-
-
+- Submit your **code** and a **good video** of your robot actively moving through an obstacle course avoiding them. You can submit one video per group but each group member should be able to answer questions when being asked.
+- I will ask questions from each group member about different parts of the project and they should be able to explain how things work. 
+- No need for a written report. 
+  
+Good luck!
