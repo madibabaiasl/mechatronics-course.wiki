@@ -323,7 +323,7 @@ y
 
 The resulting point $`(x',y')`$ represents the **rotated coordinates** of the original point $`(x,y)`$ after applying the rotation. 
 
-Write the following **image transformation code** to your VS code and view the output:
+Write the following **image transformation code** to your VS code and view the output (**make sure to do one function at a time to see how they work and try to change the translation and rotation amounts**):
 
 ```python
 import cv2 as cv
@@ -368,5 +368,29 @@ cv.imshow('Rotated Rotated', rotated_rotated)
 cv.waitKey(0)
 cv.destroyAllWindows()
 ```
+### Masking
+
+One of the basic operations frequently used in OpenCV is to use a **mask image** to **cover some parts of an original image** while showing some other parts. This is called **masking**, because a mask basically covers some parts of the face while showing others. This operation can simply be done using **logic operations** such as `AND` and `OR`. Write the following code into your code editor and see how it functions:
+
+```python
+import cv2 as cv
+import numpy as np
+
+img = cv.imread('Lena.png')
+cv.imshow('Lena', img) # original image
+
+# Create a white circle in a blank image
+blank = np.zeros(img.shape[:2], dtype='uint8') # new blank image (same size as original )
+cv.imshow('Blank Image', blank)
+circle = cv.circle(blank.copy(), (img.shape[1]//2 + 45,img.shape[0]//2), 100, 255, -1)
+
+# Use masking API to show only the character's face (using the blank image mask)
+masked = cv.bitwise_and(img,img,mask=circle)
+cv.imshow('Lena_Masked', masked)
+
+cv.waitKey(0)
+cv.destroyAllWindows()
+```
+
 
 
