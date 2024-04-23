@@ -92,7 +92,7 @@ cv.imshow('Lena', img) # Show the image in window, given the image variable that
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
-This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had an image called 'Lena.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
+This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had a classic image in computer vision called 'Lena.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
 
 Now in order to see the size of the `img` variable in the code above do the following:
 - First, install NumPy in your Python environment: `pip3 install numpy`
@@ -101,7 +101,7 @@ Now in order to see the size of the `img` variable in the code above do the foll
 
 By printing the array shape, you will see that it has **3 numbers**. The first number indicates the **height of the image in pixels**. The second number indicates the **width of the image in pixels**, and the third number indicates the **number of color channels in the image** (you can even verify this by seeing the properties of the image on your computer). If you used a color image, this number should be 3 and it means that the image is composed of **three channels** (Blue, Green, and Red components). 
 
-The figure below shows the **3D array structure of a color image** as it would be stored and processed by OpenCV. Each number corresponds to  the intensity of the channel. In an actual digital image, these **values would be in the range of 0 to 255 for an 8-bit image**. 
+The figure below shows a **3x3 region from an image**, showing the individual color channels for each pixel. The 3x3 grids in red, green, and blue each represent the intensity values for the respective color channel of each pixel in that region. In a full-color image, each pixel has a combination of red, green, and blue intensities, typically ranging from **0 to 255 in an 8-bit image**. 
 
 <figure>
 <p align="center">
