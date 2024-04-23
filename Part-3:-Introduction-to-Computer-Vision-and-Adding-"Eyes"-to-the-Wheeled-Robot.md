@@ -79,7 +79,10 @@ After that, create a **folder** to store the python scripts that you are going t
 
 ### Reading images using openCV
 
-Let us create our first script in Visual Studio. **Create a new .py file** (make sure to use .py after the name for VS code to recognize it as a Python file). You can **save it** under the name 'read_img.py' in the 'CV basics' folder that you created earlier. **Place an image file** **(jpg/png)** in the CV basics folder. We are going to **read that image into the IDE**. As we said before, any image is stored in a digital format. Copy the following code into your IDE:
+- **Create a folder** on an appropriate folder on your computer and call it for example 'CV basics' (you can choose whatever name you like). 
+- Open Visual Studio Code, **choose the folder that you created**, and **Create a new .py file** (make sure to use .py after the name for VS code to recognize it as a Python file). 
+- You can **save it** under the name 'read_img.py' in the 'CV basics' folder that you created earlier. 
+- **Place an image file** **(jpg/png)** in the CV basics folder. We are going to **read that image into the IDE**. As we said before, any image is stored in a digital format. Copy the following code into your IDE:
 
 ```python
 import cv2 as cv
@@ -89,4 +92,5 @@ cv.imshow('Lena', img) # Show the image in window, given the image variable that
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
+This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had an image called 'Lena.png' stored in my basics folder, you can change the name given your own photo) and **convert it to a three dimensional array containing 8-bit integers**. This is because the RGB format of the image includes **three color values per pixel**. The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**. You can investigate the 3D array of the variable 'img' to see how different pixels have locations within the image plane (defined by the first two array indices, let's call them $u$ and $v$) and color values (defined by the three bit integers contained in the array for the red, green and blue components. 
 
