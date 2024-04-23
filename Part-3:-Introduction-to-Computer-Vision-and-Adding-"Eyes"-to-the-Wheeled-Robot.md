@@ -34,7 +34,7 @@ Apart from image formation, there's another term called **image sensing**. In th
 
 <figure>
 <p align="center">
-<img width="469" alt="image_sensing_digitization" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/8050134b-b2b4-4820-a384-645da0321fae">
+<img width="563" alt="image_sensing_digitization" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/8050134b-b2b4-4820-a384-645da0321fae">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
