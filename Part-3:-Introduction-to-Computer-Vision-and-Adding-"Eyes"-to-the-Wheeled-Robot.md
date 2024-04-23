@@ -137,7 +137,7 @@ What this code does is that it implements a rescaling function called `rescale()
 
 ### Drawing shapes and writing text
 
-In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I'm using the picture of a the classic image of a model called 'Lena' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. **The following code pieces will do these for you. Make sure to run the parts independently to see what each part actually does.**
+In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I used a classic picture 'Lena' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. **The following code pieces will do these for you. Make sure to run the parts independently to see what each part actually does.**
 
 ```python
 import cv2 as cv
