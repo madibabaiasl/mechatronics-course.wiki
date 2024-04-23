@@ -182,4 +182,23 @@ This formula is based on the **luminance formula**, which takes into account the
 
 **Blurring function:**
 
-Another common function is the **blurring function** which relies on a **gaussian kernel**. Gaussian blur, a fundamental image processing technique, operates by **convolving an image with a Gaussian kernel**, an arrangement of numbers derived from the **Gaussian distribution**. Understanding the Gaussian distribution is crucial; it characterizes the **spread of intensity values in an image**. Its parameters, the mean $`(\mu)`$ and standard deviation $\(\sigma\)$, signify the distribution's center and spread, respectively.
+Another common function is the **blurring function** which relies on a **gaussian kernel**. Gaussian blur, a fundamental image processing technique, operates by **convolving an image with a Gaussian kernel**, an arrangement of numbers derived from the **Gaussian distribution**. Understanding the Gaussian distribution is crucial; it characterizes the **spread of intensity values in an image**. Its parameters, the mean $`(\mu)`$ and standard deviation $`(\sigma)`$, signify the distribution's center and spread, respectively.
+
+To **create the Gaussian kernel**, one generates a matrix of values based on the Gaussian function. The kernel's size, typically odd and square (e.g., 3x3, 5x5), determines the **extent of blur**, with larger sizes producing more pronounced effects. Notably, the kernel's values adhere to the Gaussian distribution, peaking at the center and diminishing symmetrically towards the edges.
+
+Convolving the Gaussian kernel with the input image involves **sliding** the kernel across the image's pixels and computing weighted sums within the kernel's neighborhood. The Gaussian kernel assigns higher weights to pixels closer to its center, reflecting the distribution's bell-shaped curve. Consequently, each output pixel is calculated as a weighted average of its neighbors, resulting in a blurred rendition of the original image.
+
+The standard deviation, $`(\sigma)`$, significantly influences the **blur's intensity**. A larger $`(\sigma)`$ leads to wider spreads of intensity values in the Gaussian kernel, causing more aggressive smoothing. Conversely, a smaller $`(\sigma)`$ yields narrower spreads and less blur. Thus, adjusting the standard deviation enables fine-tuning of the blurring effect based on the desired level of image smoothing.
+
+In essence, **Gaussian blur** **using kernels** harnesses the **Gaussian distribution's properties** to achieve noise reduction and detail smoothing in images. By modulating the Gaussian kernel's standard deviation, one can tailor the blur's intensity to suit specific image processing requirements.
+
+<figure>
+<p align="center">
+<img width="366" alt="gaussian_kernel" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/95638a35-c615-4cc9-80fb-e7b5f3ae5ac9">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+
+
