@@ -133,5 +133,41 @@ cv.imshow('Lena_rescaled', rescale(img))
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
+What this code does is that it implements a rescaling function called `rescale()`. This function takes a **copy of the image**, **counts the number of rows and columns**, then **multiplies that number by the scale** (set to 0.5 by default). The new size is **rounded to an integer**, because all image sizes have to be integer. A tuple is a container which contains the **new dimensions (width, height)**. OpenCV's built-in function `resize()` to **resize the image given the new dimensions** was used. Then the interpolation argument `INTER_AREA` for resizing is used. For more information about this API, you can refer to OpenCV's documentation. 
+
+### Drawing shapes and writing text
+
+In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I'm using the picture of a the classic image of a model called 'Lena' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. Copy the following code to your editor and tweak the function arguments to suit the character in your own photo (mine was Lena):
+
+```python
+import cv2 as cv
+import copy
+
+# Let's read the image again
+img = cv.imread('Lena.png')
+cv.imshow('Lena', img) # Show the original image
+
+# 1. Let's change the color for a range of pixels (a rectangle on a character's face)
+# Note: Here, I'm covering the character's face by manually selecting face pixels
+img_face_mask = copy.deepcopy(img) # Make a deep copy of the original image
+img_face_mask[200:400, 200:350] = 0,255,0 # Change a range of pixels to green value
+cv.imshow('Lena_Face_Mask', img_face_mask) # Show the image with the green face rectangular mask
+
+# 2. Let's instead draw a bounding box on Lena's face
+# Note: Here, we will use openCV's rectangle drawing utility
+image_face_bound = copy.deepcopy(img) # Make a deep copy of the original image
+cv.rectangle(image_face_bound, (200,200), (350, 400), (0,255,0), thickness=3)
+        # Draw a rectangle around the character's face with a thickness of three pixels
+cv.imshow('Lena_Face_Bounded', image_face_bound) # Show the image with the bounding box
+
+# 3. Finally, let's write some text. For example, a label for the character's face
+# Note: We use putText openCV API to achieve that (check the documentation)
+cv.putText(image_face_bound, 'Face', (225,225), cv.FONT_HERSHEY_TRIPLEX, 1.0, (0,255,0), 2)
+cv.imshow('Lena_Face_Bounded_Text', image_face_bound)
+  
+cv.waitKey(0)
+cv.destroyAllWindows() # Close all show windows
+```
+
 
 
