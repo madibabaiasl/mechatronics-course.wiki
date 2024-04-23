@@ -281,7 +281,7 @@ $`T = \begin{pmatrix}
 0 & 0 & 1
 \end{pmatrix}`$
 
-Where $`(t_x)`$ and $`(t_y)`$ are the **translation** amounts along the x and y axes, respectively. To apply the **translation matrix** to a point $`(x, y)`$, we use **matrix multiplication**:
+Where $`(t_x)`$ and $`(t_y)`$ are the **translation** amounts along the x and y axes, respectively. To apply the **translation matrix** to a point $`(x,y)`$, we use **matrix multiplication**:
 
 $`\begin{pmatrix}
 x' \\
@@ -297,11 +297,76 @@ y\\
 1
 \end{pmatrix}`$
 
-The resulting point $`(x', y')`$ represents the **translated coordinates of the original point** $`(x, y)`$ after applying the translation.
+The resulting point $`(x',y')`$ represents the **translated coordinates of the original point** $`(x,y)`$ after applying the translation.
 
 **2D Rotation Matrix**:
 
 A **2D rotation matrix** is used to **rotate a point or object around the origin in a 2D coordinate system**. It is represented as a 2x2 matrix, where the elements of the matrix correspond to the **cosine and sine of the rotation angle**. The rotation matrix is typically denoted as:
 
+$`R = \begin{pmatrix}
+cos\theta & -sin\theta \\
+sin\theta & cos\theta
+\end{pmatrix}
+
+Where $`(\theta)`$ is the **rotation angle in radians**. To apply the rotation matrix to a point $`(x,y)`$, we use **matrix multiplication**:
+
+$`\begin{pmatrix}
+x' \\
+y'
+\end{pmatrix} = \begin{pmatrix}
+cos\theta & -sin\theta \\
+sin\theta & cos\theta
+\end{pmatrix} \begin{pmatrix}
+x \\
+y
+\end{pmatrix}`$
+
+The resulting point $`(x',y')`$ represents the **rotated coordinates** of the original point $`(x,y)`$ after applying the rotation. 
+
+Write the following **image transformation code** to your VS code and view the output:
+
+```python
+import cv2 as cv
+import numpy as np # This library is used for matrix operations
+
+img = cv.imread('Lena.png')
+cv.imshow('Lena ', img) # original image
+
+# Translation function
+def translate(img, x, y):
+    transMat = np.float32([[1,0,x],[0,1,y]]) # translation matrix as a numpy array of floats
+    dimensions = (img.shape[1], img.shape[0]) # output image dimensions
+    return cv.warpAffine(img, transMat, dimensions) # Affine transformation function applied translation 
+
+# -x --> Left
+# -y --> Up
+# x --> Right
+# y --> Down
+
+translated = translate(img, -100, 100)
+cv.imshow('Translated', translated)
+
+# Rotation function
+def rotate(img, angle, rotPoint=None):
+    (height,width) = img.shape[:2]
+
+    if rotPoint is None:
+        # If no rotation point is specified, rotate about the center of the image
+        rotPoint = (width//2,height//2)
+    
+    rotMat = cv.getRotationMatrix2D(rotPoint, angle, 1.0) # rotation matrix based on rotation point, angle and scale
+    dimensions = (width,height)
+
+    return cv.warpAffine(img, rotMat, dimensions) # Affine transformation API applied rotation on the image, given the rotation matrix
+
+rotated = rotate(img, -45)
+cv.imshow('Rotated', rotated)
+
+rotated_rotated = rotate(img, -90)
+cv.imshow('Rotated Rotated', rotated_rotated)
+
+cv.waitKey(0)
+cv.destroyAllWindows()
+```
 
 
