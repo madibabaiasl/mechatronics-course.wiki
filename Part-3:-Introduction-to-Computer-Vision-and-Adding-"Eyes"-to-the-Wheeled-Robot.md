@@ -13,3 +13,12 @@ The goal of **computer vision** is to **create machines that can see**. Computer
 </p>
 </figure>
 
+The pinhole camera model is great, but the problem is since only **one light ray** passes to the other side, the energy contained within this single light ray is small. If one is to place a photosensitive material on the image plane, it would take a long time to record a clear image of the scene on the material, since the photosensitive material's chemical reaction is proportional to light intensity. The common solution proposed to this problem is to use **lenses** that could manipulate light in way that could make **multiple light rays** travel from the same point in the physical scene and hit the same point on the image plane. **A lens performs the same projection as a pinhole, but with more light**.
+
+<figure>
+<p align="center">
+<img width="391" alt="image_formation_with_lens" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/c75a1c74-f263-43c5-83f0-1af664ac6b22">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
