@@ -216,8 +216,20 @@ The image below depicts a **flowchart of the Canny edge detection algorithm** th
 </p>
 </figure>
 
+After **extracting features like edges**, we need to make the edges a bit **more clear and continuous**. We also need to **remove weak edges**. This can be done using **dilation and erosion**. Dilation and erosion are fundamental morphological operations in image processing used for **manipulating the shape and structure of objects** within an image. When applied to edge detection, dilation and erosion can enhance or refine the detected edges based on their structural characteristics.
 
+**Erosion**:
 
+Erosion is a morphological operation that **shrinks** or **thins** the boundaries of **foreground objects** in an image. When applied to edge detection, erosion can help to refine and sharpen the detected edges by removing small, spurious edges and smoothing out irregularities. This is achieved by sliding a **mask** (also known as a **kernel**) over the image and replacing each pixel with the minimum pixel value within the neighborhood defined by the kernel. As a result, pixels near the edges of objects are eroded away, causing the edges to retreat inwards and become thinner. Erosion is particularly useful for **cleaning up noisy edges** and eliminating small protrusions or irregularities that may have been introduced during the edge detection process.
 
+**Dilation**:
 
+Dilation, on the other hand, is a morphological operation that **expands** or **thickens** the **boundaries of foreground objects** in an image. When applied to edge detection, dilation can help to **enhance and strengthen the detected edges** by filling in gaps and extending the edges to connect disjointed segments. This is achieved by sliding a kernel over the image and replacing each pixel with the **maximum** pixel value within the neighborhood defined by the kernel. As a result, pixels near the edges of objects are dilated or expanded, causing the edges to grow outwards and become thicker. Dilation is particularly useful for **closing small gaps between edge segments**, connecting broken edges, and making the edges more continuous and robust.
 
+**Combining Erosion and Dilation**:
+
+In practice, erosion and dilation are often **used together** in sequence, a process known as **opening and closing**, to achieve specific effects on the edges. **Opening**, which consists of an **erosion followed by a dilation**, can help to **remove small objects** and **smooth out the edges**, while preserving the overall shape and structure of **larger objects**. **Closing**, which consists of a **dilation followed by an erosion**, can help to **fill in gaps** and **connect broken edges**, while preserving the overall size and shape of the objects. By carefully adjusting the size and shape of the kernel, as well as the number of iterations, erosion and dilation can be effectively tailored to **enhance the quality** and **robustness** of the **detected edges in an image**.
+
+***
+
+Now we need to apply all of these operations in OpenCV using one-line commands. Copy the following code into your VS code:
