@@ -57,7 +57,7 @@ Apart from image formation, there's another term called **image sensing**. In th
 </p>
 </figure>
 
-## Introduction to openCV
+## Introduction to OpenCV
 
 OpenCV, short for **Open Source Computer Vision Library**, is an **open-source computer vision and machine learning software library**. It's designed to provide a **common infrastructure for computer vision applications** and to accelerate the development of **vision-based projects**. OpenCV offers the following utilities:
 
@@ -69,6 +69,8 @@ OpenCV, short for **Open Source Computer Vision Library**, is an **open-source c
 
 - **Machine Learning and Deep Learning Integration:** OpenCV **integrates with popular machine learning and deep learning libraries** such as **TensorFlow**, **PyTorch**, and **scikit-learn**, enabling users to **combine traditional computer vision techniques** with **modern machine learning approaches**.
 
+### Installing OpenCV
 
+You have already installed Visual Studio Code 
 
 
