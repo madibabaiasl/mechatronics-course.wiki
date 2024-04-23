@@ -103,7 +103,7 @@ By printing the array shape, you will see that it has **3 numbers**. The first n
 
 <figure>
 <p align="center">
-<img width="550" alt="three_color_channels" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/32083863-d88a-47ab-990c-488c94d0437b">
+<img width="366" alt="three_color_channels" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/32083863-d88a-47ab-990c-488c94d0437b">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
