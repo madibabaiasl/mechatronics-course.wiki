@@ -22,3 +22,8 @@ The pinhole camera model is great, but the problem is since only **one light ray
 </p>
 </figure>
 
+In the lens case, we refer to the **focal length (f) as the ability of the lens to bend the light ray and focus it at a particular distance from the lens center** and it can be defined using the following mathematical equation:
+
+$`\frac{1}{f} = \frac{1}{i} + \frac{1}{o}`$
+
+where, $`i`$ is the distance between the center of the lens and the image plane, and $`o`$ is the distance between the lens center and the physical plane containing the original point.
