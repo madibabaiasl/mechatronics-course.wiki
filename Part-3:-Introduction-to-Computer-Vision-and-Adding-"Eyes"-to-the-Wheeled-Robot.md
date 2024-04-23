@@ -137,7 +137,7 @@ What this code does is that it implements a rescaling function called `rescale()
 
 ### Drawing shapes and writing text
 
-In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I'm using the picture of a the classic image of a model called 'Lena' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. Copy the following code to your editor and tweak the function arguments to suit the character in your own photo (mine was Lena):
+In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I'm using the picture of a the classic image of a model called 'Lena' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. **The following code pieces will do these for you. Make sure to run the parts independently to see what each part actually does.**
 
 ```python
 import cv2 as cv
@@ -168,6 +168,7 @@ cv.imshow('Lena_Face_Bounded_Text', image_face_bound)
 cv.waitKey(0)
 cv.destroyAllWindows() # Close all show windows
 ```
+In this code, we start by importing OpenCV library for Python and another library called 'copy'. The copy library will be used to obtain deep copies of a variable that could be manipulated without changing the value of the original variable. First, we start by reading and showing the original image. Next, we manipulate the **values of a range of pixels** that forms a rectangle and change them to green (change the color if your like by changing the RGB values). In this code, I again used the image of a classic model called Lena, and I manually defined the indices and dimensions of that rectangle to cover her face (**from pixel number 199 to pixel number 399 (height), and pixel number 199 to pixel number 349 (width)**). Feel free to find the proper array indices for your own image of choice. I then displayed the face-covered image. Then I decided to draw a bounding box over the same region of thickness 3 pixels, instead of covering the whole face (This is what is done automatically in face detection scripts, but here I did it manually). Finally, I used the `puText()` API to write a label on a specific region in the image included within the bounding box. The index (225,225) defines where the first letter of the text should show up. You can check the documentation of the used API's here: https://www.geeksforgeeks.org/python-opencv-cv2-rectangle-method/ and here: https://www.geeksforgeeks.org/python-opencv-cv2-puttext-method/. 
 
 
 
