@@ -8,7 +8,7 @@ The goal of **computer vision** is to **create machines that can see**. Computer
 
 <figure>
 <p align="center">
-<img width="261" alt="pinhole_model" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/dd36a8c6-4e79-4881-b9f3-2d36cb3449b5">
+<img width="391" alt="pinhole_model" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/dd36a8c6-4e79-4881-b9f3-2d36cb3449b5">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
