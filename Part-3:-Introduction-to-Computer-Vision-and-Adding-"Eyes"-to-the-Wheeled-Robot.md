@@ -92,5 +92,23 @@ cv.imshow('Lena', img) # Show the image in window, given the image variable that
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
-This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had an image called 'Lena.png' stored in my basics folder, you can change the name given your own photo) and **convert it to a three dimensional array containing 8-bit integers**. This is because the RGB format of the image includes **three color values per pixel**. The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**. You can investigate the 3D array of the variable 'img' to see how different pixels have locations within the image plane (defined by the first two array indices, let's call them $u$ and $v$) and color values (defined by the three bit integers contained in the array for the red, green and blue components. 
+This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had an image called 'Lena.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
+
+Now in order to see the size of the `img` variable in the code above do the following:
+- First, install NumPy in your Python environment: `pip3 install numpy`
+- Import it to the above program: `import numpy as np`
+- You can use the `.shape` attribute to get the dimensions of the matrix. For example for the `img` matrix: `print(img.shape)` 
+
+By printing the array shape, you will see that it has **3 numbers**. The first number indicates the **height of the image in pixels**. The second number indicates the **width of the image in pixels**, and the third number indicates the **number of color channels in the image** (you can even verify this by seeing the properties of the image on your computer). If you used a color image, this number should be 3 and it means that the image is composed of **three channels** (Blue, Green, and Red components): 
+
+<figure>
+<p align="center">
+<img width="550" alt="three_color_channels" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/32083863-d88a-47ab-990c-488c94d0437b">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+
+
 
