@@ -233,3 +233,35 @@ In practice, erosion and dilation are often **used together** in sequence, a pro
 ***
 
 Now we need to apply all of these operations in OpenCV using one-line commands. Copy the following code into your VS code:
+
+```python
+import cv2 as cv
+
+# Read in an image
+img = cv.imread('Lena.png')
+cv.imshow('Lena', img)
+
+# Converting from BGR to grayscale
+gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY)
+cv.imshow('Lena_Gray', gray)
+
+# Blur 
+# Kernel size is 7*7, increasing size increases blurring
+blur = cv.GaussianBlur(img, (7,7), cv.BORDER_DEFAULT)
+cv.imshow('Lena_Blur', blur)
+
+# Edge Cascade (documentation: https://docs.opencv.org/4.x/dd/d1a/group__imgproc__feature.html#ga04723e007ed888ddf11d9ba04e2232de)
+canny = cv.Canny(blur, 125, 175)
+cv.imshow('Lena_Canny Edges', canny)
+
+# Dilating the image (kernel size = 7*7, number of iterations = 3)
+dilated = cv.dilate(canny, (7,7), iterations=3)
+cv.imshow('Lena_Edges_Dilated', dilated)
+
+# Eroding (kernel size = 7*7, number of iterations = 3)
+eroded = cv.erode(dilated, (7,7), iterations=3)
+cv.imshow('Lena_Edges_Dilated_Eroded', eroded)
+
+cv.waitKey(0)
+cv.destroyAllWindows() # Close all show windows
+```
