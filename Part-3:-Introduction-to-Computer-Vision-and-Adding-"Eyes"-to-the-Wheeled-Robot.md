@@ -77,7 +77,7 @@ The standard Python libraries are pre-installed in your Python environment, but 
 
 After that, create a **folder** to store the python scripts that you are going to test in this part, call it something like 'CV basics' or anything you want. You can place this folder in any directory you like as well.
 
-### Reading images using openCV
+### Reading images using OpenCV
 
 - **Create a folder** on an appropriate folder on your computer and call it for example 'CV basics' (you can choose whatever name you like). 
 - Open Visual Studio Code, **choose the folder that you created**, and **Create a new .py file** (make sure to use .py after the name for VS code to recognize it as a Python file). 
@@ -107,7 +107,7 @@ The figure below shows a **3x3 region from an image**, showing the individual co
 </p>
 </figure>
 
-### Resizing and scaling using openCV
+### Resizing and scaling using OpenCV
 
 Sometimes in image processing, we would like to change the **size of the photo or compress it**. This is usually done in **machine learning applications**, when certain features are required and those features are kind of 'big picture' features that do not require wasting time on a high-resolution image. **Reducing the size of the photo can help reduce computation time**. This also applied to many other applications. Let's resize the photo from our last exercise. Copy the following code into your code editor and run.
 
@@ -154,14 +154,14 @@ img_face_mask[200:400, 200:350] = 0,255,0 # Change a range of pixels to green va
 cv.imshow('Lena_Face_Mask', img_face_mask) # Show the image with the green face rectangular mask
 
 # 2. Let's instead draw a bounding box on Lena's face
-# Note: Here, we will use openCV's rectangle drawing utility
+# Note: Here, we will use OpenCV's rectangle drawing utility
 image_face_bound = copy.deepcopy(img) # Make a deep copy of the original image
 cv.rectangle(image_face_bound, (200,200), (350, 400), (0,255,0), thickness=3)
         # Draw a rectangle around the character's face with a thickness of three pixels
 cv.imshow('Lena_Face_Bounded', image_face_bound) # Show the image with the bounding box
 
 # 3. Finally, let's write some text. For example, a label for the character's face
-# Note: We use putText openCV API to achieve that (check the documentation)
+# Note: We use putText OpenCV API to achieve that (check the documentation)
 cv.putText(image_face_bound, 'Face', (225,225), cv.FONT_HERSHEY_TRIPLEX, 1.0, (0,255,0), 2)
 cv.imshow('Lena_Face_Bounded_Text', image_face_bound)
   
