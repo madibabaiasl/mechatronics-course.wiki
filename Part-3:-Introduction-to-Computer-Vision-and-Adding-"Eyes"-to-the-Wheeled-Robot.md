@@ -73,6 +73,8 @@ OpenCV, short for **Open Source Computer Vision Library**, is an **open-source c
 
 You have already **installed Python** (you can check the current version by typing this command in your terminal: `python3 --version`) and **Visual Studio Code**, which is a versatile editor that can be used for programming in various languages including **Python**. The next step here is to set up OpenCV. 
 
-The standard Python libraries are pre-installed in your Python environment, but OpenCV is not one of those libraries. Copy the command `pip install opencv-contrib-python` into your command prompt (or terminal on MAC) and hit 'Enter'. Now OpenCV should be part of your Python environment.
+The standard Python libraries are pre-installed in your Python environment, but OpenCV is not one of those libraries. Copy the command `pip3 install opencv-contrib-python` into your command prompt (or terminal on MAC) and hit 'Enter'. Now OpenCV should be part of your Python environment. 
+
+After that, create a **folder** to store the python scripts that you are going to test in this part, call it something like 'CV basics' or anything you want. You can place this folder in any directory you like as well.
 
 
