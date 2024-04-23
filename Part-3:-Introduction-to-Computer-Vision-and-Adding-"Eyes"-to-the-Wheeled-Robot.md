@@ -207,5 +207,17 @@ Sometimes, we need to **extract strong features from an image**. A **feature** r
 
 The **Canny edge detector**, developed by John F. Canny in 1986, is an **image processing technique widely used for edge detection** due to its effectiveness and robustness. It comprises several key steps, starting with **Gaussian smoothing** to reduce noise and preserve significant edges. This involves convolving the image with a Gaussian kernel, which is a matrix of numbers derived from the Gaussian distribution. Following Gaussian smoothing, the algorithm computes the **gradient magnitude and direction at each pixel**. The **gradient magnitude** represents the **rate of intensity change** in the image, while the **gradient direction** indicates the **direction of the most rapid change**. This information is crucial for **identifying edges**. Remember that the **gradient is a vectorized derivative that contains the magnitude of the rate of change as well as its strongest direction**. **Non-maximum suppression** is then applied to **thin out the edges** and retain only **local maxima**. At each pixel, the **gradient direction** determines the **direction perpendicular to the edge**. The pixel is compared with its neighbors in this direction, and if it is not the maximum, it is suppressed. Next, **double thresholding** is used to **classify pixels into strong edges, weak edges, and non-edges**. Pixels with **gradient magnitudes above a high threshold** are considered **strong edges**, while those **below a low threshold** are classified as **non-edges**. Pixels **between the thresholds** are considered **weak edges**. Finally, **edge tracking by hysteresis** links weak edges to strong ones and suppresses noise. Starting from strong edge pixels, neighboring weak edge pixels are recursively traced along the edge direction. If a weak edge pixel is connected to a strong edge pixel, it is classified as a strong edge. Otherwise, it is classified as a non-edge. This process completes **edge contours** and suppresses isolated weak edges caused by noise.
 
+The image below depicts a **flowchart of the Canny edge detection algorithm** that outlines its **five key steps**: **applying a Gaussian filter**, **calculating gradients in the x and y directions**, **computing the intensity gradient** and **edge direction**, **performing non-maximal suppression**, and finally **applying hysteresis thresholding**.
+
+<figure>
+<p align="center">
+<img width="366" alt="flowchart of the Canny edge detection" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/2be9f07c-bc15-410b-a3f5-535849d4a65e">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+
+
 
 
