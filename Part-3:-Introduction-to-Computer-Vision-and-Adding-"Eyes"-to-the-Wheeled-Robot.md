@@ -192,6 +192,8 @@ The standard deviation, $`(\sigma)`$, significantly influences the **blur's inte
 
 In essence, **Gaussian blur** **using kernels** harnesses the **Gaussian distribution's properties** to achieve noise reduction and detail smoothing in images. By modulating the Gaussian kernel's standard deviation, one can tailor the blur's intensity to suit specific image processing requirements.
 
+The figure below shows the concept. You see that there's a 3x3 grid representing a small section of an image, with the central pixel highlighted. In the center, there's another 3x3 grid that represents the **convolution kernel that we sometimes call a filter or mask**. On the right, there's a single highlighted cell which shows the **new value** for the **central pixel** after **applying the convolution operation**. **The operation involves multiplying each element of the kernel with the corresponding pixel value from the image and then summing all these products together to produce a single output pixel value. **
+
 <figure>
 <p align="center">
 <img width="366" alt="gaussian_kernel" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/95638a35-c615-4cc9-80fb-e7b5f3ae5ac9">
