@@ -94,10 +94,7 @@ cv.destroyAllWindows() # Close all show windows
 ```
 This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had a classic image in computer vision called 'Lena.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
 
-Now in order to see the size of the `img` variable in the code above do the following:
-- First, install NumPy in your Python environment: `pip3 install numpy`
-- Import it to the above program: `import numpy as np`
-- You can use the `.shape` attribute to get the dimensions of the matrix. For example for the `img` matrix: `print(img.shape)` 
+Now in order to see the size of the `img` variable in the code above do the following: You can use the `.shape` attribute to get the dimensions of the matrix. For example for the `img` matrix: `print(img.shape)` 
 
 By printing the array shape, you will see that it has **3 numbers**. The first number indicates the **height of the image in pixels**. The second number indicates the **width of the image in pixels**, and the third number indicates the **number of color channels in the image** (you can even verify this by seeing the properties of the image on your computer). If you used a color image, this number should be 3 and it means that the image is composed of **three channels** (Blue, Green, and Red components). 
 
