@@ -17,7 +17,7 @@ The pinhole camera model is great, but the problem is since only **one light ray
 
 <figure>
 <p align="center">
-<img width="391" alt="image_formation_with_lens" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/c75a1c74-f263-43c5-83f0-1af664ac6b22">
+<img width="469" alt="image_formation_with_lens" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/c75a1c74-f263-43c5-83f0-1af664ac6b22">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
