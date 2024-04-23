@@ -27,3 +27,17 @@ In the lens case, we refer to the **focal length (f) as the ability of the lens 
 $`\frac{1}{f} = \frac{1}{i} + \frac{1}{o}`$
 
 where, $`i`$ is the distance between the center of the lens and the image plane, and $`o`$ is the distance between the lens center and the physical plane containing the original point.
+
+### Image sensing
+
+Apart from image formation, there's another term called **image sensing**. In the old days, photographers used photosensitive materials which respond to incoming light rays through a chemical reaction. This was merely an **analog process** that **could not be computerized**. Nowadays, we have **digital cameras** that **divide the image plane into small square-like areas called 'pixels'**. This means that the image can now be described as an **'array' of pixels** (very small squares with particular locations on the image plane) and each square represents both the **intensity** of the incoming light and its **wavelength/colors**. A **numerical value** can now be assigned to every pixel in terms of **intensity**, giving a chance for **computers to comprehend the image**. 
+
+<figure>
+<p align="center">
+<img width="469" alt="image_sensing_digitization" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/8050134b-b2b4-4820-a384-645da0321fae">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
+
