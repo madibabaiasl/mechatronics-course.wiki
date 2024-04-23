@@ -402,6 +402,46 @@ $`\nabla^2 f(x, y) = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\pa
 
 This operation measures the **rate of change of intensity within the image**. High positive values indicate regions of rapid increase in intensity (e.g., edges), while high negative values indicate regions of rapid decrease.
 
-- **Edge Detection**: By calculating the Laplacian of an image, areas with significant intensity variations (i.e., edges) are highlighted. Edge pixels typically have large positive or negative Laplacian values, making them easy to detect.
+- **Edge Detection**: By calculating the Laplacian of an image, areas with significant intensity variations (i.e., edges) are highlighted. Edge pixels typically have **large positive** or **negative** Laplacian values, making them easy to detect.
+
+- **Image Enhancement**: In addition to edge detection, the Laplacian operator can be used for image enhancement tasks such as **sharpening**. By **adding the Laplacian of the image to the original image**, details and edges are emphasized, leading to a sharpened appearance.
+
+- **Implementation**: In practice, the Laplacian operator is applied using **convolution** with a **Laplacian kernel**, such as the 3x3 or 5x5 **Laplacian filter**. This kernel approximates the Laplacian operator by sampling the **second derivative** at discrete points in the image. For example, a simple 3x3 Laplacian kernel is:
+
+$`\begin{pmatrix}
+0 & 1 & 0\\
+1 & -4 & 1\\
+0 & 1 & 0
+\end{pmatrix}`$
+
+This kernel calculates the Laplacian at each pixel by taking a weighted sum of its neighbors, with the center pixel having a negative weight to emphasize the central pixel's importance. **Write the following code** to the code editor to perform **image sharpening** (again make sure to write it one function at a time to understand what it does):
+
+```python
+import cv2 as cv
+import numpy as np
+
+img = cv.imread('Lena.png')
+cv.imshow('Lena', img) # Original image
+
+gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY)
+cv.imshow('Lena_Gray', gray) # Gray scale image
+
+# Apply Gaussian blur to reduce noise
+blurred = cv.GaussianBlur(gray, (3, 3), 0)
+
+# Laplacian
+lap = np.uint8(np.absolute(cv.Laplacian(blurred, cv.CV_64F)))
+cv.imshow('Laplacian', lap)
+
+# Add the Laplacian image to the original image to perform image sharpening
+sharpened = cv.addWeighted(gray, 1.0, lap, -1.0, 0)
+
+# Display the original and sharpened images
+cv.imshow('Original Image', gray)
+cv.imshow('Sharpened Image', sharpened)
+cv.waitKey(0)
+cv.destroyAllWindows()
+```
+After this short introduction to machine vision, let's get down to business with our own wheeled mobile robot. 
 
 
