@@ -269,3 +269,39 @@ cv.destroyAllWindows() # Close all show windows
 
 ### Image transformations
 
+Sometimes, we need to change the **view of the image using homogeneous transformations** such as **translation and rotation**. A **transformation matrix** is a mathematical concept used to **rotate/translate different objects** with respect to some frame and is heavily used in **robotics**.
+
+**2D Translation Matrix**:
+
+A **2D translation matrix** is used **to shift or move a point or object in a 2D coordinate system**. It is represented as a **3x3 matrix**, where the first two columns correspond to the x and y axes, and the third column represents the translation amounts in the x and y directions. The translation matrix is typically denoted as:
+
+$`T = \begin{pmatrix}
+1 & 0 & t_x \\
+0 & 1 & t_y \\
+0 & 0 & 1
+\end{pmatrix}`$
+
+Where $`(t_x)`$ and $`(t_y)`$ are the **translation** amounts along the x and y axes, respectively. To apply the **translation matrix** to a point $`(x, y)`$, we use **matrix multiplication**:
+
+$`\begin{pmatrix}
+x' \\
+y'\\
+1
+\end{pmatrix} = \begin{pmatrix}
+1 & 0 & t_x \\
+0 & 1 & t_y \\
+0 & 0 & 1
+\end{pmatrix}\begin{pmatrix}
+x \\
+y\\
+1
+\end{pmatrix}`$
+
+The resulting point $`(x', y')`$ represents the **translated coordinates of the original point** $`(x, y)`$ after applying the translation.
+
+**2D Rotation Matrix**:
+
+A **2D rotation matrix** is used to **rotate a point or object around the origin in a 2D coordinate system**. It is represented as a 2x2 matrix, where the elements of the matrix correspond to the **cosine and sine of the rotation angle**. The rotation matrix is typically denoted as:
+
+
+
