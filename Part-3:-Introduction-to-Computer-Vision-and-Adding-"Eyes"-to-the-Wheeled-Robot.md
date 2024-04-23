@@ -99,7 +99,9 @@ Now in order to see the size of the `img` variable in the code above do the foll
 - Import it to the above program: `import numpy as np`
 - You can use the `.shape` attribute to get the dimensions of the matrix. For example for the `img` matrix: `print(img.shape)` 
 
-By printing the array shape, you will see that it has **3 numbers**. The first number indicates the **height of the image in pixels**. The second number indicates the **width of the image in pixels**, and the third number indicates the **number of color channels in the image** (you can even verify this by seeing the properties of the image on your computer). If you used a color image, this number should be 3 and it means that the image is composed of **three channels** (Blue, Green, and Red components): 
+By printing the array shape, you will see that it has **3 numbers**. The first number indicates the **height of the image in pixels**. The second number indicates the **width of the image in pixels**, and the third number indicates the **number of color channels in the image** (you can even verify this by seeing the properties of the image on your computer). If you used a color image, this number should be 3 and it means that the image is composed of **three channels** (Blue, Green, and Red components). 
+
+The figure below shows the **3D array structure of a color image** as it would be stored and processed by OpenCV. Each number corresponds to  the intensity of the channel. In an actual digital image, these **values would be in the range of 0 to 255 for an 8-bit image**. 
 
 <figure>
 <p align="center">
