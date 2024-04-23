@@ -110,7 +110,31 @@ The figure below shows a **3x3 region from an image**, showing the individual co
 </p>
 </figure>
 
+### Resizing and scaling using openCV
 
+Sometimes in image processing, we would like to change the **size of the photo or compress it**. This is usually done in **machine learning applications**, when certain features are required and those features are kind of 'big picture' features that do not require wasting time on a high-resolution image. **Reducing the size of the photo can help reduce computation time**. This also applied to many other applications. Let's resize the photo from our last exercise. Copy the following code into your code editor and run.
 
+```python
+import cv2 as cv
+
+def rescale(image, scale = 0.5):
+    # Compute the new width of the image (no. of columns)
+    width = int(image.shape[1] * scale)
+    
+    # Compute the new height of the image (no. of rows)
+    height = int(image.shape[0] * scale)
+    
+    # Create a tuple for the new set of dimensions
+    dimensions = (width, height)
+    
+    # Return a resized version of the image, given the new dimensions
+    return cv.resize(image, dimensions, interpolation = cv.INTER_AREA)
+
+img = cv.imread('Lena.png') # Read the image from png format to an array of 8-bit integers 
+cv.imshow('Lena', img) # Show the image in window, given the image variable that has been stored
+cv.imshow('Lena_rescaled', rescale(img))
+cv.waitKey(0) # Keep showing the image till a key is pressed
+cv.destroyAllWindows() # Close all show windows
+```
 
 
