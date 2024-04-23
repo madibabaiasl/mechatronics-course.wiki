@@ -444,4 +444,35 @@ cv.destroyAllWindows()
 ```
 After this short introduction to machine vision, let's get down to business with our own wheeled mobile robot. 
 
+## Face Detection Using Your Wheeled Robot's Camera
+
+In this section, we are going to write some code to **interface with the robot's camera** and **get successive frames** for processing on our PC. Write the following code to your code editor:
+
+```python
+import cv2 as cv
+import numpy as np
+from urllib.request import urlopen
+
+#Capture image from camera
+cmd_no = 0 # Frame number
+
+def capture():
+    global cmd_no # Variable declared as global to be accessed inside function
+    cmd_no += 1 # Increment the frame number
+    print(str(cmd_no) + ': capture image')
+    cam = urlopen('http://192.168.4.1/capture') # Connect to the camera WIFI network
+    img = cam.read() # Read the current camera frame
+    img = np.asarray(bytearray(img), dtype = 'uint8') # Convert the image numerical values to 8-bit integers
+    img = cv.imdecode(img, cv.IMREAD_UNCHANGED)
+    cv.imshow('Camera', img) # Show the image
+    cv.waitKey(1)
+    return img
+
+# Infinite capturing till the user stops the program
+while 1:
+    # Capture image
+    img = capture()
+    
+    # Do some processing on the image (up to you!)
+```
 
