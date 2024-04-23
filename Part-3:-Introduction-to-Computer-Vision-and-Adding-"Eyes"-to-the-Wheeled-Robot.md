@@ -52,7 +52,7 @@ Apart from image formation, there's another term called **image sensing**. In th
 
 <figure>
 <p align="center">
-<img width="791" alt="RGB color model" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/08c8deb7-d85d-44ac-a753-e538881ec271">
+<img width="659" alt="RGB color model" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/08c8deb7-d85d-44ac-a753-e538881ec271">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
