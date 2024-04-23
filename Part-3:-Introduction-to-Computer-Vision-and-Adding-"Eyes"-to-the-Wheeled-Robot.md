@@ -39,5 +39,13 @@ Apart from image formation, there's another term called **image sensing**. In th
 </p>
 </figure>
 
+**Image digitization** involves the **conversion of analog images** into **digital format** so they can be **stored and manipulated by computers**. This process relies on dividing the continuous variation in brightness and color of an image into pixels. **Each pixel is assigned a numerical value** representing its **brightness or color intensity**. The **resolution** of a digital image is determined by the **number of pixels** it contains, often expressed as **width × height** (e.g., 1920 × 1080 pixels for Full HD). This resolution determines the level of detail and clarity of the digital image.
+
+<figure>
+<p align="center">
+<img width="563" alt="digital-image" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/221619f8-cab1-455a-ade8-efe16868614f">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 
