@@ -172,6 +172,8 @@ In this code, we start by importing OpenCV library for Python and another librar
 
 ### Basic functionalities in OpenCV
 
+**Conversion from the BGR color representation to the grayscale representation**
+
 Now, let's introduce some of the very basic API's that are almost used in every OpenCV script. I will first explain the theory behind these operations, then write a code to achieve them. The most famous function is the **conversion from the BGR color representation to the grayscale representation**. This is done when we're not interested in the image colors, but mostly interested in other geometric features like **edges**. The **BGR color space** is a common representation of color images in computer vision and image processing, especially in libraries like OpenCV. In BGR, each pixel is represented by three color channels: Blue (B), Green (G), and Red (R). Converting from BGR to grayscale involves reducing the color information of each pixel to a **single intensity value**. This is typically achieved by combining the color channels in a weighted average, where the weights are chosen to reflect the human perception of brightness. The resulting intensity value represents the brightness of the pixel. One common method for **converting from BGR to grayscale** is to use the following formula:
 
 $`Gray=0.299Red+0.587Green+0.114Blue`$
