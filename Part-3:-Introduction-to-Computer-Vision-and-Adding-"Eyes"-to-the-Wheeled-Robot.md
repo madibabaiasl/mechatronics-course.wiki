@@ -77,4 +77,16 @@ The standard Python libraries are pre-installed in your Python environment, but 
 
 After that, create a **folder** to store the python scripts that you are going to test in this part, call it something like 'CV basics' or anything you want. You can place this folder in any directory you like as well.
 
+### Reading images using openCV
+
+Let us create our first script in Visual Studio. **Create a new .py file** (make sure to use .py after the name for VS code to recognize it as a Python file). You can **save it** under the name 'read_img.py' in the 'CV basics' folder that you created earlier. **Place an image file** **(jpg/png)** in the CV basics folder. We are going to **read that image into the IDE**. As we said before, any image is stored in a digital format. Copy the following code into your IDE:
+
+```python
+import cv2 as cv
+
+img = cv.imread('Lena.png') # Read the image from png format to an array of 8-bit integers 
+cv.imshow('Lena', img) # Show the image in window, given the image variable that has been stored
+cv.waitKey(0) # Keep showing the image till a key is pressed
+cv.destroyAllWindows() # Close all show windows
+```
 
