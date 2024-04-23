@@ -1,0 +1,3 @@
+## Introduction to computer vision 
+
+The goal of **computer vision** is to **create machines that can see**. Computer vision engineering aims to develop **mathematical models** that can **explain and emulate** how **sight/vision works**. These **mathematical models** can be used to **enable computers to process images**. An **image** is a **static view of the world at a particular instant of time**. Therefore, **images need to be converted to a mathematical format**, as well. In this section, we will go through the very basics of computer vision before applying some of these concepts ourselves.
