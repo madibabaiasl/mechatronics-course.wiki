@@ -232,7 +232,7 @@ In practice, erosion and dilation are often **used together** in sequence, a pro
 
 ***
 
-Now we need to apply all of these operations in OpenCV using one-line commands. Copy the following code into your VS code:
+Now we need to apply all of these operations in OpenCV using one-line commands. Write the following code in your VS code (remember to do it one function at a time to see what each function is doing):
 
 ```python
 import cv2 as cv
