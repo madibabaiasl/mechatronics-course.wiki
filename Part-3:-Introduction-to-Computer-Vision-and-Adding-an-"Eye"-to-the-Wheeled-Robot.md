@@ -448,7 +448,7 @@ After this short introduction to machine vision, let's get down to business with
 
 In this section, we are going to write some code to **interface with the robot's camera** and **get successive frames** for processing on our PC. 
 
-- **First, make sure that you connect to your robot's WiFi network**. This can typically be done by finding the network name (SSID) specific to your robot in the WiFi settings of your computer. 
+- **First, make sure that you connect to your robot's WiFi network**. This can typically be done by finding the network name (SSID) specific to your robot in the WiFi settings of your computer. Your wheeled robot is equipped with an **ESP32 WiFi module** for remote control and data communication. 
 
 - Then, write the following code to your code editor and play around with it like adding some image processing that you have learned earlier in this lesson. Also, pay attention to the IP used to connect to the camera's wifi network. 
 
