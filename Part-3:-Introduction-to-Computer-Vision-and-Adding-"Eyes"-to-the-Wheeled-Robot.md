@@ -450,7 +450,39 @@ In this section, we are going to write some code to **interface with the robot's
 
 - **First, make sure that you connect to your robot's WiFi network**. This can typically be done by finding the network name (SSID) specific to your robot in the WiFi settings of your computer. 
 
-- Then, write the following code to your code editor and play around with it like adding some image processing that you have learned earlier in this lesson:
+- Then, write the following code to your code editor and play around with it like adding some image processing that you have learned earlier in this lesson. Also, pay attention to the IP used to connect to the camera's wifi network. 
+
+```python
+import cv2 as cv
+import numpy as np
+from urllib.request import urlopen
+
+# Capture image from camera
+cmd_no = 0 # Frame number
+
+def capture():
+    global cmd_no # Variable declared as global to be accessed inside function
+    cmd_no += 1 # Increment the frame number
+    print(str(cmd_no) + ': capture image')
+    cam = urlopen('http://192.168.4.1/capture') # Connect to the camera WIFI network
+    img = cam.read() # Read the current camera frame
+    img = np.asarray(bytearray(img), dtype = 'uint8') # Convert the image numerical values to 8-bit integers
+    img = cv.imdecode(img, cv.IMREAD_UNCHANGED)
+    cv.imshow('Camera', img) # Show the image
+    cv.waitKey(1)
+    return img
+
+# Infinite capturing till the user stops the program (usually Ctrl + C)
+while 1:
+    # Capture image
+    img = capture()
+    
+    # Do some processing on the image (up to you!)
+```
+
+The provided code aims at **establishing a Wifi connection with the robot's camera**. The code's core is the `capture` function, which **converts the image to the 8-bit standard `numpy` array format and displays the frames one by one**. The code infinitely captures frames till you terminate the program (usually using Crtl + C). The while loop leaves some space for extra processing on the image. **Feel free to add any of the previous (or even new) OpenCV codes to process the image for decision making in your project**. 
+
+I will shortly show you one OpenCV example using the robot's camera for **face detection**. **First you need to download the 'haar_face.xml' file from [HERE](https://drive.google.com/file/d/1Vg-7ErLFAvOXiNMI1i8M57PKraZef15-/view?usp=sharing) and put in your directory**. This xml file contains the **weights** for the **face classifier** that we're going to use for this exercise. Now, write the following code to your editor and stand in front of the camera with your face clear.
 
 ```python
 import cv2 as cv
@@ -468,14 +500,30 @@ def capture():
     img = cam.read() # Read the current camera frame
     img = np.asarray(bytearray(img), dtype = 'uint8') # Convert the image numerical values to 8-bit integers
     img = cv.imdecode(img, cv.IMREAD_UNCHANGED)
-    cv.imshow('Camera', img) # Show the image
-    cv.waitKey(1)
     return img
 #%%
 # Infinite capturing till the user stops the program
+haar_cascade = cv.CascadeClassifier('haar_face.xml') # Load face classifier 
 while 1:
     # Capture image
     img = capture()
     
     # Do some processing on the image (up to you!)
+    gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY) # Convert to gray scale
+    faces_rect = haar_cascade.detectMultiScale(gray, scaleFactor=1.1, minNeighbors=1) # Detect faces using loaded classifier
+
+    print(f'Number of faces found = {len(faces_rect)}') # Print the number of faces detected in the current frame
+
+    for (x,y,w,h) in faces_rect:
+        cv.rectangle(img, (x,y), (x+w,y+h), (0,255,0), thickness=2) # Draw a bounding box around detected faces
+
+    cv.imshow('Detected Faces', img) # Show the image with the detected face
+    cv.waitKey(1)
 ```
+
+In this code, I used the processing region that we left blank earlier to add our face detection code. I started by **converting the image to grayscale**, then I used **the loaded classifier whose weights have been imported** from the previously mentioned .xml file to **detect faces** in each and every frame captured by the camera. I then displayed the **total number of detected faces** and use a for loop to draw a bounding box around each face detected in the frame.
+
+
+
+
+
