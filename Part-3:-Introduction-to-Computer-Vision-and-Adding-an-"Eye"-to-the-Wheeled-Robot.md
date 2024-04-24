@@ -535,6 +535,6 @@ To facilitate **communication between the computer vision system and your robot*
 ## Guidelines for the part 3 report
 
 - Screenshots for the machine vision part (put them in order in text editor with suitable titles for each figure), and a video of the face detection part is the submission for this part. 
-- The network connection between the computer and Arduino is not required for this project due to time limitations but if you ended up doing that even with Serial communication and could control the robot movement based on the vision input, you can get extra credit for that.  
+- The network connection between the computer and Arduino is not required for this project due to time limitations but if you ended up doing that even with Serial communication and could control the robot movement based on the vision input, you can get **extra credit** for that.  
   
 Good luck!
