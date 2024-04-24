@@ -489,7 +489,7 @@ import cv2 as cv
 import numpy as np
 from urllib.request import urlopen
 
-#%% Capture image from camera
+# Capture image from camera
 cmd_no = 0 # Frame number
 
 def capture():
@@ -501,7 +501,7 @@ def capture():
     img = np.asarray(bytearray(img), dtype = 'uint8') # Convert the image numerical values to 8-bit integers
     img = cv.imdecode(img, cv.IMREAD_UNCHANGED)
     return img
-#%%
+
 # Infinite capturing till the user stops the program
 haar_cascade = cv.CascadeClassifier('haar_face.xml') # Load face classifier 
 while 1:
