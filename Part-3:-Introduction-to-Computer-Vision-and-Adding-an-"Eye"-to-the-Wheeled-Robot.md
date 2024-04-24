@@ -523,7 +523,18 @@ while 1:
 
 In this code, I used the processing region that we left blank earlier to add our face detection code. I started by **converting the image to grayscale**, then I used **the loaded classifier whose weights have been imported** from the previously mentioned .xml file to **detect faces** in each and every frame captured by the camera. I then displayed the **total number of detected faces** and use a for loop to draw a bounding box around each face detected in the frame.
 
+## Suggestions for Ongoing Project
+
+After successfully implementing face detection using the robot's camera, the next natural step is to **integrate this vision capability with robot control**. For this, there should be **a communication link established between the vision processing system on Python and the robot's control mechanism implemented on Arduino**. This can be achieved **using methods like WiFi, Bluetooth, or serial communication**, allowing the robot to receive and execute commands based on the visual data it receives. 
+
+**Note:** Due to **limited processing power and memory capacity on Arduino boards**, we **had to process images on a computer**. The Arduino platform, while excellent for basic control tasks and interfacing with sensors and motors, lacks the necessary capabilities to **handle complex image processing tasks such as face detection**. Therefore, **image processing is performed on a more powerful computer, and the results are communicated back to the Arduino** to make decisions and control the robot accordingly. 
+
+To facilitate **communication between the computer vision system and your robot**, you can use various **communication protocols** such as **Bluetooth, Serial Communication, or WiFi.** Each method has its advantages depending on the application's requirements in terms of range, data throughput, and ease of setup.
 
 
+## Guidelines for the part 3 report
 
-
+- Screenshots for the machine vision part (put them in order in text editor with suitable titles for each figure), and a video of the face detection part is the submission for this part. 
+- The network connection between the computer and Arduino is not required for this project due to time limitations but if you ended up doing that even with Serial communication and could control the robot movement based on the vision input, you can get extra credit for that.  
+  
+Good luck!
