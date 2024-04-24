@@ -306,7 +306,7 @@ A **2D rotation matrix** is used to **rotate a point or object around the origin
 $`R = \begin{pmatrix}
 cos\theta & -sin\theta \\
 sin\theta & cos\theta
-\end{pmatrix}
+\end{pmatrix}`$
 
 Where $`(\theta)`$ is the **rotation angle in radians**. To apply the rotation matrix to a point $`(x,y)`$, we use **matrix multiplication**:
 
