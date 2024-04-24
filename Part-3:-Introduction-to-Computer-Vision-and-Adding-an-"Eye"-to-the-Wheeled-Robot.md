@@ -531,6 +531,7 @@ After successfully implementing face detection using the robot's camera, the nex
 
 To facilitate **communication between the computer vision system and your robot**, you can use various **communication protocols** such as **Bluetooth, Serial Communication, or WiFi.** Each method has its advantages depending on the application's requirements in terms of range, data throughput, and ease of setup.
 
+For the future, you can also experiment with **object detection and color tracking** to further enhance the robot's capabilities. By implementing object detection, the robot can recognize and interact with a variety of items **beyond just human faces**, such as pets, vehicles, or specific objects relevant to its environment. Additionally, color tracking allows the robot to follow or react to objects based on their color. 
 
 ## Guidelines for the part 3 report
 
