@@ -540,7 +540,7 @@ For the future, you can also experiment with **object detection and color tracki
 
 <figure>
 <p align="center">
-<img width="550" alt="python_to_arduino" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/900e05b4-2b40-4248-bf3a-e55ed68a360b">
+<img width="366" alt="python_to_arduino" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/900e05b4-2b40-4248-bf3a-e55ed68a360b">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
