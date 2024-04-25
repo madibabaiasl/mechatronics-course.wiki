@@ -111,6 +111,8 @@ The figure below shows a **3x3 region from an image**, showing the individual co
 </p>
 </figure>
 
+***
+
 ### Resizing and scaling using OpenCV
 
 Sometimes in image processing, we would like to change the **size of the photo or compress it**. This is usually done in **machine learning applications**, when certain features are required and those features are kind of 'big picture' features that do not require wasting time on a high-resolution image. **Reducing the size of the photo can help reduce computation time**. This also applied to many other applications. Let's resize the photo from our last exercise. Copy the following code into your code editor and run.
