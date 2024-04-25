@@ -215,6 +215,8 @@ The figure below shows the concept. You see that there's a 3x3 grid representing
 </p>
 </figure>
 
+***
+
 **Image Features Extraction:**
 
 Sometimes, we need to **extract strong features from an image**. A **feature** represents something special, such as a **sharp edge** or a **specific color**. We are mostly interested in **edges** because they **represent the boundaries** between different objects and can help us **separate objects** in the image. 
