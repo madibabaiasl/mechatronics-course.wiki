@@ -69,6 +69,8 @@ OpenCV, short for **Open Source Computer Vision Library**, is an **open-source c
 
 - **Machine Learning and Deep Learning Integration:** OpenCV **integrates with popular machine learning and deep learning libraries** such as **TensorFlow**, **PyTorch**, and **scikit-learn**, enabling users to **combine traditional computer vision techniques** with **modern machine learning approaches**.
 
+***
+
 ### Installing OpenCV
 
 You have already **installed Python** (you can check the current version by typing this command in your terminal: `python3 --version`) and **Visual Studio Code**, which is a versatile editor that can be used for programming in various languages including **Python**. The next step here is to set up OpenCV. 
