@@ -415,6 +415,8 @@ cv.waitKey(0)
 cv.destroyAllWindows()
 ```
 
+***
+
 ### More on edge detection
 
 The **Laplacian operator**, often denoted as $`(\nabla^2)`$, is a **differential operator** used in image processing for edge detection and image enhancement. It calculates the **second derivative** of an image to highlight **regions of rapid intensity change**, which typically correspond to **edges**. Here's a brief overview of the theory behind the Laplacian operator in image processing:
