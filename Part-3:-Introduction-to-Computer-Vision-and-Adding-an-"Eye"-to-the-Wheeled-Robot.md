@@ -79,6 +79,8 @@ The standard Python libraries are pre-installed in your Python environment, but 
 
 After that, create a **folder** to store the python scripts that you are going to test in this part, call it something like 'CV basics' or anything you want. You can place this folder in any directory you like as well.
 
+***
+
 ### Reading images using OpenCV
 
 - **Create a folder** on an appropriate folder on your computer and call it for example 'CV basics' (you can choose whatever name you like). 
