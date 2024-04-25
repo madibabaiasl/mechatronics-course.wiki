@@ -22,4 +22,4 @@ Welcome to the mechatronics systems design course wiki! Click on the lesson from
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Part-2:-Adding-Obstacle-Detection-and-Avoidance-to-the-Mobile-Robot">Part 2: Adding Obstacle Detection and Avoidance to the Mobile Robot</a>
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Part-3:-Introduction-to-Computer-Vision-and-Adding-an-%22Eye%22-to-the-Wheeled-Robot">Part 3: Introduction to Computer Vision and Adding an "Eye" to the Wheeled Robot</a>
 
-## <a href="">Module 4: PID Control</a>
+## <a href="">Module 4: Closed Loop Control: an Introduction to PID Control with a Case Study</a>
