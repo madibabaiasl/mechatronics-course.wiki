@@ -141,6 +141,8 @@ cv.destroyAllWindows() # Close all show windows
 ```
 What this code does is that it implements a rescaling function called `rescale()`. This function takes a **copy of the image**, **counts the number of rows and columns**, then **multiplies that number by the scale** (set to 0.5 by default). The new size is **rounded to an integer**, because all image sizes have to be integer. A tuple is a container which contains the **new dimensions (width, height)**. OpenCV's built-in function `resize()` to **resize the image given the new dimensions** was used. Then the interpolation argument `INTER_AREA` for resizing is used. For more information about this API, you can refer to OpenCV's documentation. 
 
+***
+
 ### Drawing shapes and writing text
 
 In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I used a classic picture 'Lena' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. **The following code pieces will do these for you. Make sure to run the parts independently to see what each part actually does.**
