@@ -317,6 +317,8 @@ y\\
 
 The resulting point $`(x',y')`$ represents the **translated coordinates of the original point** $`(x,y)`$ after applying the translation.
 
+***
+
 **2D Rotation Matrix**:
 
 A **2D rotation matrix** is used to **rotate a point or object around the origin in a 2D coordinate system**. It is represented as a 2x2 matrix, where the elements of the matrix correspond to the **cosine and sine of the rotation angle**. The rotation matrix is typically denoted as:
