@@ -192,6 +192,8 @@ $`Gray=0.299Red+0.587Green+0.114Blue`$
 
 This formula is based on the **luminance formula**, which takes into account the **different sensitivities of the human eye to different colors**. The coefficients 0.299, 0.587, and 0.114 represent the **perceived brightness** of the red, green, and blue components, respectively. **Alternatively**, OpenCV provides a more efficient method for converting from BGR to grayscale using the `cv2.cvtColor()` function with the conversion code `cv2.COLOR_BGR2GRAY`. This function **internally performs the weighted average calculation** and handles any necessary data conversions.
 
+***
+
 **Blurring function:**
 
 Another common function is the **blurring function** which relies on a **gaussian kernel**. Gaussian blur, a fundamental image processing technique, operates by **convolving an image with a Gaussian kernel**, an arrangement of numbers derived from the **Gaussian distribution**. Understanding the Gaussian distribution is crucial; it characterizes the **spread of intensity values in an image**. Its parameters, the mean $`(\mu)`$ and standard deviation $`(\sigma)`$, signify the distribution's center and spread, respectively.
