@@ -287,6 +287,8 @@ cv.destroyAllWindows() # Close all show windows
 
 Sometimes, we need to change the **view of the image using homogeneous transformations** such as **translation and rotation**. A **transformation matrix** is a mathematical concept used to **rotate/translate different objects** with respect to some frame and is heavily used in **robotics**.
 
+***
+
 **2D Translation Matrix**:
 
 A **2D translation matrix** is used **to shift or move a point or object in a 2D coordinate system**. It is represented as a **3x3 matrix**, where the first two columns correspond to the x and y axes, and the third column represents the translation amounts in the x and y directions. The translation matrix is typically denoted as:
