@@ -388,6 +388,9 @@ cv.imshow('Rotated Rotated', rotated_rotated)
 cv.waitKey(0)
 cv.destroyAllWindows()
 ```
+
+***
+
 ### Masking
 
 One of the basic operations frequently used in OpenCV is to use a **mask image** to **cover some parts of an original image** while showing some other parts. This is called **masking**, because a mask basically covers some parts of the face while showing others. This operation can simply be done using **logic operations** such as `AND` and `OR`. Write the following code into your code editor and see how it functions:
