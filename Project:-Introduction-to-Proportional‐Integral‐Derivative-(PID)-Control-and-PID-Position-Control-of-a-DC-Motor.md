@@ -136,10 +136,13 @@ Here are the components and functionalities of a **Hall Effect encoder**:
 
 ![magnetic_disk_hall_effect_sensor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/01a7d9cc-e027-4484-ae09-f30774832fa5)
 
+- **Hall Effect Sensors:** These sensors **detect the magnetic field changes** as the magnetic poles on the disk pass by them. Hall sensors are semiconductor devices that generate a voltage when exposed to a magnetic field, thus sensing the presence and polarity of a magnetic field (you can see this sensor in front of the magnetic disk in the video above).
 
+- **Signal Conditioning Electronics:** The output from Hall sensors is usually a **small voltage** that varies with **magnetic field** strength and direction. Signal conditioning electronics amplify, filter, and convert this analog signal into digital pulses that can be easily interpreted by a microcontroller or other digital system.
 
+- **Output Signals:** Hall Effect encoders provide **two output signals**, typically known as **channels A and B** (like optical encoders). These signals are **phase-shifted**, usually by 90 degrees, to allow determination of both **the speed and direction of rotation**. The direction can be discerned by observing the order in which the signals change (similar to optical encoders again).
 
-### Incremental Encoders with Arduino
+### Incremental Encoder with Arduino
 
 Hardware Required:
 - Arduino Uno
@@ -164,7 +167,6 @@ Now, **complete the following** code making sure that you pay attention to the *
 
 ```cpp
 #include <stdint.h>
-
 //---------------------------------------------
 // Define the pins for encoder channels
 const int encoderPinA = 
@@ -172,7 +174,6 @@ const int encoderPinB =
 //Note: The const keyword makes sure that the value will not be changed 
 //within the current program, otherwise an error would be produced
 //---------------------------------------------
-
 // Define variables to store encoder counts and angular position
 volatile int encoderCount = 0; // Thew key-word volatile is used because we are going to change the value of this variable 
 //in an interrupt service routine whose code is somehow stored faraway in the program memory, this way we won’t 
