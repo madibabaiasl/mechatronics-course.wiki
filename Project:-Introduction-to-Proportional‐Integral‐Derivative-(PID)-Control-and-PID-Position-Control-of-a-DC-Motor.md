@@ -14,7 +14,7 @@ When you send **a control command** (like a **PWM signal**) to a plant/system (l
 
 <figure>
 <p align="center">
-<img width="958" alt="open_loop_control" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/caa704c7-593d-4b10-a189-921a7ac667ee">
+<img width="479" alt="open_loop_control" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/caa704c7-593d-4b10-a189-921a7ac667ee">
 </p>
 </figure>
 
