@@ -90,4 +90,17 @@ Here, you simply wrote a couple of lines of code to implement a PID controller. 
 </p>
 </figure>
 
+So, up to now you could implement the PID controller in a digital format. Now, let's continue to complete the project by implementing a PID **position** controller to control the position of a DC motor. 
+
+## PID Position Control of a DC Motor
+
+Based on what we have learned thus far about PID control, the closed loop control to control the position of a DC motor will be like the following:
+
+<figure>
+<p align="center">
+<img width="600" alt="PID_position_control_dc_motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/9e9452e1-5008-4439-8edf-564409b0fd07">
+</p>
+</figure>
+
+
 
