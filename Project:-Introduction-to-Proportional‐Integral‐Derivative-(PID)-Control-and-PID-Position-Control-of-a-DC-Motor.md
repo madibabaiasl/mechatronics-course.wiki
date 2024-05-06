@@ -22,5 +22,11 @@ You can map the required **PWM signal** to the **desired rotational speed throug
 
 The **easiest way** to create such a controller is to make use of the **error signal** (the difference between the **desired setpoint** and the **actual output** **measured by the speed sensor**) to tweak the control action and hence obtain an automatically updated performance.
 
+<figure>
+<p align="center">
+<img width="600" alt="closed_loop_control" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/e3f3eeb3-1e52-4c37-8cfc-52fcb9e4fb6d">
+</p>
+</figure>
+
 
 
