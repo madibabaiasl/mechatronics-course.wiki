@@ -131,5 +131,26 @@ The motor that you have for this part has an encoder on it and that's why there 
 </p>
 </figure>
 
+### Incremental Encoders with Arduino
+
+Hardware Required:
+- Arduino Uno
+- Incremental encoder with A and B channels attached to a DC motor
+- Breadboard
+- Jumper wires 
+- 9-12 V power supply (check your motor’s nominal voltage for this)
+
+Wiring Instructions:
+- Connect the A and B channels of the encoder to **digital pins** on the Arduino board.
+- Connect the encoder’s power wire to the 5V pin on Arduino.
+- Connect the common ground of the encoder to the ground (GND) pin of the Arduino.
+- Connect the power wires of the motor to the 9-12 v power supply, but wait until you have uploaded the code to the Arduino board.
+
+<figure>
+<p align="center">
+<img width="315" alt="encoder_wires" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/41b907ed-e874-4db0-a96a-0227a47c64cb">
+</p>
+</figure>
+
 
 
