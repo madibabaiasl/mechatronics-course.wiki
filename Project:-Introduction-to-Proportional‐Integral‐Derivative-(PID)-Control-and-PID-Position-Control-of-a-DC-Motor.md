@@ -60,45 +60,32 @@ Where k is the **index of the current discrete time instant** (in discrete form,
 Let's now **implement a PID function** based on the above numerical form. **Complete** the **missing information** from the code below: 
 
 ```cpp
-
 // Global variables
 float kp = // proportional gain
 float ki = // integral gain
 float kd = // derivative gain
-//don't worry about the gain values for now
+// do not worry about the values of kp, ki, and kd for now
 float prevError = 0.0; // previous error
 float integral = 0.0; // summation of all errors "integral term"
-unsigned long lastTime = 0; // Time when the last PID calculation was executed
 
 // Function to compute PID control signal
 float computePID(float setpoint, float pos) {
-    unsigned long now = micros(); // Current time in microseconds
-    float deltaT = (now - lastTime) / 1000000.0; // Calculate deltaT in seconds. This will give you the sampling time T_s
-    if (lastTime == 0) {
-        deltaT = 0; // On the first call, there's no previous time, so set deltaT to 0
-    }
-    
-    float error = // Calculate the error
+    float error = 
 
     // Proportional term
     float proportional = 
 
-    // Integral term, scale error accumulation with deltaT
-    // note how I calculated the sampling time T_s
-    integral += error * deltaT; // this is equal to integral = integral + error * deltaT;
-    float integralTerm = ki * integral;
+    // Integral term
+    integral += error; // note that this is equal to integral = integral + error; 
+    float integralTerm = 
 
-    // Derivative term, guard against division by zero
-    float derivative = 0;
-    if (deltaT > 0) {
-        derivative = kd * (error - prevError) / deltaT;
-    }
-    prevError = error; // Update the previous error
+    // Derivative term
+    float derivative = 
+    prevError = error; // update the previous error
 
     // Compute control signal
     float u = 
 
-    lastTime = now; // Update the last execution time
     return u;
 }
 ``` 
