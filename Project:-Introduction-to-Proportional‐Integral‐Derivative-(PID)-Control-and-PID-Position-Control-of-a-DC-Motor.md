@@ -171,23 +171,23 @@ Now, **complete the following** code making sure that you pay attention to the *
 // Define the pins for encoder channels
 const int encoderPinA = 
 const int encoderPinB = 
-//Note: The const keyword makes sure that the value will not be changed 
-//within the current program, otherwise an error would be produced
+// Note: The const keyword makes sure that the value will not be changed 
+// within the current program, otherwise an error would be produced
 //------------------------------------------------------------------------------------------
 // Define variables to store encoder counts and angular position
 volatile int encoderCount = 0; // Thew key-word volatile is used because we are going to change the value of this variable 
-//in an interrupt service routine whose code is somehow stored faraway in the program memory, this way we won’t 
-//experience issues when we change the value of the variable from within a far interrupt service routine 
-//(hence the word volatile, which means subject to sudden unexpected change in a faraway region in the program memory)
+// in an interrupt service routine whose code is somehow stored faraway in the program memory, this way we won’t 
+// experience issues when we change the value of the variable from within a far interrupt service routine 
+// (hence the word volatile, which means subject to sudden unexpected change in a faraway region in the program memory)
 volatile float angularPosition = 0.0; // in degrees
 int CPR =  // Counts per revolution (see instructions after the code to calculate this)
 //------------------------------------------------------------------------------------------
-//Function prototypes
+// Function prototypes
 void handleEncoder(); // The ISR function is a function whose code is stored somewhere far from the main loop and setup functions 
-//in the program memory. We deal with this function in a special way, and it is triggered by an interrupt. 
-//An interrupt is an event that interrupts the main code and goes to the faraway code known as ISR (Interrupt Service Routine), 
-//executes it then returns back to the main void loop function. 
-//The interrupt in this case is the positive edge of the encoder A channel pulse.
+// in the program memory. We deal with this function in a special way, and it is triggered by an interrupt. 
+// An interrupt is an event that interrupts the main code and goes to the faraway code known as ISR (Interrupt Service Routine), 
+// executes it then returns back to the main void loop function. 
+// The interrupt in this case is the positive edge of the encoder A channel pulse.
 //------------------------------------------------------------------------------------------
 void setup() {
   // Initialize serial communication
@@ -219,18 +219,18 @@ void handleEncoder() {
   int stateA = 
   int stateB = 
 
- // Determine direction of rotation based on the state change (if both pins have the same status, then the direction is clockwise. 
+// Determine direction of rotation based on the state change (if both pins have the same status, then the direction is clockwise. 
 // Else, if the pins have different states, then we are rotating anti-clockwise)
   int direction = (stateA == stateB) ? 1 : -1; // this is a one-line if statement, used to replace lengthy if statements 
 // if we have only one condition with two possible outcomes. In this case the output is ‘1’ if true and ‘-1’ if false.
 
-  // Update encoder count and angular position
+// Update encoder count and angular position
   encoderCount += direction; // if the direction is +1 “CW”, increase the number of counts, 
 // else if the direction variable is equal to -1 “CCW”, reduce the number of counts. 
 // This is equivalent to “encoderCount = encoderCount + direction;”
   angularPosition = encoderCount * 360.0 /CPR; //make sure that you understand this equation
 
-  // Ensure the angular position stays within 0-360 degrees range, as the counts could go to infinity as the motor rotates. 
+// Ensure the angular position stays within 0-360 degrees range, as the counts could go to infinity as the motor rotates. 
 // We need to limit the angle to 360, so we reset the reading to zero after each complete cycle.
   angularPosition = fmod(angularPosition, 360.0);
 }
