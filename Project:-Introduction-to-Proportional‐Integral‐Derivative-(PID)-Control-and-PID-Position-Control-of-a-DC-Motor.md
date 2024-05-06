@@ -238,7 +238,7 @@ void handleEncoder() {
 
 Now, upload the code to Arduino, and since you have not connected the motor power yet, you will notice that the angular count is zero as the motor did not start to rotate. **Connect the motor's power wires**, then **notice how the angular reading changes on the serial monitor**. **Start from zero** and at **specific angles like 90, 180, and 360** **disconnect the power** from the motor and see if your expectation is the same as the number you see on Serial Monitor.
 
-**A guide for Counts/pulses per revolution (CPR) of the sensor and how to find the `angulaPosition` variable in the above code: **
+**A guide for Counts/pulses per revolution (CPR) of the sensor and how to find the `angulaPosition` variable in the above code:**
 
 CPR represents the **total number of discrete digital signals (or counts)** that an encoder outputs in one full 360-degree rotation of the motor shaft. **Higher CPR means higher resolution**, allowing for more precise control and feedback. You can find the CPR of the sensor for the motor you have at the following link: https://www.amazon.com/gp/product/B07GNGQ24C/. Make sure to account for the gear ration when calculating CPR. 
 
