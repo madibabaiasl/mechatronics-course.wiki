@@ -34,3 +34,7 @@ The controller in this case is called a **feedback controller**. It takes the **
 - **Integrating the error and multiplying by a constant (Integral):** Integrating the error results in a knowledge of the system’s past, since the integration of all past errors informs the controller of how the system behaved in the past to adjust the control action accordingly.
 - **Calculating the derivative of the error and multiplying by a constant (derivative):** computing the derivative is equivalent to computing the slope of the curve, which kind of tells the future of the system. The derivative describes the rate of change, which could be used to **predict the future behavior of the error**.
 - **Combining the knowledge of the present, future and past:** by adding the outcome from all three operations, the control action is produced. The time-domain PID control law can be written down as follows:
+
+$`u(t) = k_p e(t) + k_i \int e(t) dt + k_d \frac{de(t)}{dt}`$
+
+
