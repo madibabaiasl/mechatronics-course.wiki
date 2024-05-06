@@ -8,6 +8,8 @@ The script for the above video can be found [HERE](https://github.com/madibabaia
 
 In previous labssons, we used **open-loop** methods to **control a DC motor**. An **open-loop system** is a system in which **we send a command and rely on the system to execute that command without checking how accurate the actual output is**. Some systems do not behave very well if they are left to behave on their own based on a control signal. This is why we sometimes resort to more complex schemes that check the **system’s actual output** and **compare it against the desired signal**, following which, they send some corrective control signals to regulate the output. **PID control**, which stands for **Proportional-Integral-Derivative control**, is a widely used feedback control algorithm in engineering and **automation**. It is designed to **regulate a system's output to a desired setpoint** by continuously adjusting a control input based on the difference between the setpoint and the measured output. PID is most widely used for a class of systems known as **linear systems** (systems whose mathematical models resemble a **linear differential equation**), one of which is the **DC motor** that we have dealt with before. Even though DC motors might have some really **small non-linearities** related to **gear-box backlash and friction**, they are considered as **“almost” linear systems**. 
 
+***
+
 ### Intuition behind the PID controller
 
 When you send **a control command** (like a **PWM signal**) to a plant/system (like **a DC motor**), we can represent the process using block diagrams, as shown in the figure below.
