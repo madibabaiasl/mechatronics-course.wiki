@@ -106,7 +106,7 @@ Here, you simply wrote a couple of lines of code to implement a PID controller. 
 
 <figure>
 <p align="center">
-<img width="600" alt="digital_pid_vs_analog_pid" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7df5d784-9f2d-4243-83a9-2992892a21ac">
+<img width="600" alt="digital_pid_vs_analog_pid" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/94b45afc-9351-46d7-9240-83e5b82eba6b">
 </p>
 </figure>
 
