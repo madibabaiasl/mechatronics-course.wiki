@@ -264,6 +264,6 @@ To find the angular position (`angulaPosition` variable in the above code) of th
 </p>
 </figure>
 
-
+**Note: Make sure to show that your serial monitor is showing exactly the motor's position in your submission.**
 
 
