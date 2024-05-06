@@ -180,7 +180,7 @@ volatile int encoderCount = 0; // The keyword volatile is used because we are go
 // experience issues when we change the value of the variable from within a far interrupt service routine 
 // (hence the word volatile, which means subject to sudden unexpected change in a faraway region in the program memory)
 volatile float angularPosition = 0.0; // in degrees
-int CPR =  // Counts per revolution (see instructions after the code to calculate this)
+int CPR =  // Counts/pulses per revolution (see instructions after the code to calculate this)
 //------------------------------------------------------------------------------------------
 // Function prototypes
 void handleEncoder(); // The ISR function is a function whose code is stored somewhere far from the main loop and setup functions 
@@ -236,4 +236,20 @@ void handleEncoder() {
 }
 ```
 
-Now, upload the code to Arduino, and since you have not connected the motor power yet, you will notice that the angular count is zero as the motor did not start to rotate. **Connect the motor's power wires**, then **notice how the angular reading changes on the serial monitor**. **Start from zero** and at **specific angles like 90, 180, and 360** **disconnect the power** from the motor and see if your expectation is the same as the number you see on Serial Monitor. 
+Now, upload the code to Arduino, and since you have not connected the motor power yet, you will notice that the angular count is zero as the motor did not start to rotate. **Connect the motor's power wires**, then **notice how the angular reading changes on the serial monitor**. **Start from zero** and at **specific angles like 90, 180, and 360** **disconnect the power** from the motor and see if your expectation is the same as the number you see on Serial Monitor.
+
+**A guide for Counts/pulses per revolution (CPR) of the sensor and how to find the `angulaPosition` variable in the above code: **
+
+CPR represents the **total number of discrete digital signals (or counts)** that an encoder outputs in one full 360-degree rotation of the motor shaft. **Higher CPR means higher resolution**, allowing for more precise control and feedback. You can find the CPR of the sensor for the motor you have at the following link: https://www.amazon.com/gp/product/B07GNGQ24C/. Make sure to account for the gear ration when calculating CPR. 
+
+To find the angular position (`angulaPosition` variable in the above code) of the motor, take into consideration that when the `encoderCount` is zero, the `angulaPosition` should be zero, and when your `encoderCount` equals CPR, it means that the motor shaft rotated in full 360 deg. Thus as we saw before, you should find the line equation that expresses `angulaPosition` in terms of `encoderCount`:
+
+<figure>
+<p align="center">
+<img width="374" alt="encodercount_angularposition" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/ab1df16b-a7f3-49eb-8183-24220c9307b6">
+</p>
+</figure>
+
+
+
+
