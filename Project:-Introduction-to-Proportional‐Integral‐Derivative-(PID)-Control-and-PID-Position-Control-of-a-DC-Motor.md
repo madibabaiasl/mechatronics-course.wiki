@@ -134,7 +134,7 @@ The motor that you have for this part has a **Hall Effect encoder** (which is a 
 Here are the components and functionalities of a **Hall Effect encoder**:
 - **Magnetic Disk:** Instead of **a disk with slots** as found in **optical encoders**, a Hall Effect encoder typically uses a disk with **magnetic poles** (north and south) arranged around its circumference. This disk is attached to the motor's rotating shaft. I opened our motor and you can see the magnetic disk in the video below:
 
-![incremental_encoder_absolute_encoder](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/e8901afd-f04b-4ece-afba-b55369127e14)
+![magnetic_disk_hall_effect_sensor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/01a7d9cc-e027-4484-ae09-f30774832fa5)
 
 
 
