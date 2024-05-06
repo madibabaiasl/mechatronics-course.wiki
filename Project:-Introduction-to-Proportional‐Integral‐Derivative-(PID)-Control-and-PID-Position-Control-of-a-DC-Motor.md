@@ -28,5 +28,9 @@ The **easiest way** to create such a controller is to make use of the **error si
 </p>
 </figure>
 
+The controller in this case is called a **feedback controller**. It takes the **error signal** instead of a direct input from the user and computes the regulatory control action. PID is a member of the closed-loop feedback controllers’ family. PID executes the following operations on the error signal to produce a control signal to the process/plant:
 
-
+- **Multiplying the error by a constant (proportional):** multiplying the error by a constant (called **gain**) considers the current error when computing the control signal.
+- **Integrating the error and multiplying by a constant (Integral):** Integrating the error results in a knowledge of the system’s past, since the integration of all past errors informs the controller of how the system behaved in the past to adjust the control action accordingly.
+- **Calculating the derivative of the error and multiplying by a constant (derivative):** computing the derivative is equivalent to computing the slope of the curve, which kind of tells the future of the system. The derivative describes the rate of change, which could be used to **predict the future behavior of the error**.
+- **Combining the knowledge of the present, future and past:** by adding the outcome from all three operations, the control action is produced. The time-domain PID control law can be written down as follows:
