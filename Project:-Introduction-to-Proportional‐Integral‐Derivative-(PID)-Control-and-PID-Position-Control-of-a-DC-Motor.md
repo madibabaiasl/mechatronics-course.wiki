@@ -136,7 +136,7 @@ The motor that you have for this part has a **Hall Effect encoder** (which is a 
 
 <figure>
 <p align="center">
-<img width="374" alt="dc_motor_with_encoder" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/3ad57732-d59b-4cc6-aba0-730a89766603">
+<img width="374" alt="dc_motor_with_encoder" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/b5012dc2-156c-41b7-94d6-a3f1c09d6426">
 </p>
 </figure>
 
