@@ -49,3 +49,37 @@ $`u[k] = k_p e[k] + k_i T_s \sum\limits_{i=0}^{k}e[i] + \frac{k_d}{T_s} (e[k] - 
 
 Where k is the **index of the current discrete time instant** (in discrete form, we use integer indices instead of seconds) and $`T_s`$ is the **controller’s sampling time**. The sampling time is the amount of time between two successive control actions computation. **You are going to use the numerical form in the code (note how integral and derivative can be implemented numerically).**
 
+### Writing Down a C++ PID function
+
+Let's now **implement a PID function** based on the above numerical form. **Complete** the **missing information** from the code below: 
+
+```cpp
+// Global variables
+float kp = 10.0; // proportional gain
+float ki = 5.0; // integral gain
+float kd = 3.0; // derivative gain
+float prevError = 0.0; // previous error
+float integral = 0.0; // summation of all errors "integral term"
+
+// Function to compute PID control signal
+float computePID(float setpoint, float pos) {
+    float error = 
+
+    // Proportional term
+    float proportional = 
+
+    // Integral term
+    integral += error;
+    float integralTerm = ki * integral;
+
+    // Derivative term
+    float derivative = kd * (error - prevError);
+    prevError = error; // update the previous error
+
+    // Compute control signal
+    float u = 
+
+    return u;
+}
+``` 
+
