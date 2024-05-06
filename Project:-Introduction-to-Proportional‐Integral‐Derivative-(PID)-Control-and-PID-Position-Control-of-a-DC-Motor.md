@@ -236,3 +236,4 @@ void handleEncoder() {
 }
 ```
 
+Now, upload the code to Arduino, and since you have not connected the motor power yet, you will notice that the angular count is zero as the motor did not start to rotate. **Connect the motor's power wires**, then **notice how the angular reading changes on the serial monitor**.
