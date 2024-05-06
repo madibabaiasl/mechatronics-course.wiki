@@ -240,7 +240,7 @@ Now, upload the code to Arduino, and since you have not connected the motor powe
 
 **A guide for Counts/pulses per revolution (CPR) of the sensor and how to find the `angulaPosition` variable in the above code:**
 
-CPR represents the **total number of discrete digital signals (or counts)** that an encoder outputs in one full 360-degree rotation of the motor shaft. **Higher CPR means higher resolution**, allowing for more precise control and feedback. You can find the CPR of the sensor for the motor you have at the following link: https://www.amazon.com/gp/product/B07GNGQ24C/. Make sure to account for the gear ration when calculating CPR. 
+CPR represents the **total number of discrete digital signals (or counts)** that an encoder outputs in one full 360-degree rotation of the motor shaft. **Higher CPR means higher resolution**, allowing for more precise control and feedback. You can find the CPR of the sensor for the motor you have at the following link: https://www.amazon.com/gp/product/B07GNGQ24C/. Make sure to account for the gear ratio when calculating CPR. 
 
 To find the angular position (`angulaPosition` variable in the above code) of the motor, take into consideration that when the `encoderCount` is zero, the `angulaPosition` should be zero, and when your `encoderCount` equals CPR, it means that the motor shaft rotated in full 360 deg. Thus as we saw before, you should find the line equation that expresses `angulaPosition` in terms of `encoderCount`:
 
