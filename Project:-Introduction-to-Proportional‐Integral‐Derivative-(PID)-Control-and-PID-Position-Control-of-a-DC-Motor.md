@@ -20,6 +20,7 @@ When you send **a control command** (like a **PWM signal**) to a plant/system (l
 
 You can map the required **PWM signal** to the **desired rotational speed through trial and error**, but this method would assume **perfect control over environmental disturbances**. For example, if the motor is **suddenly loaded** (e.g., **carrying a weight** or is **being stalled by some external loading condition**), the **system's mathematical model changes** and therefore would require a **new tuning trial** (you would most likely need to **increase the PWM value** to **cope with the increasing load**). Of course, this is **not a reliable procedure** for industrial motors. **Motors need to cope with external disturbances on their own by monitoring the feedback from a speed sensor to regulate the output**.
 
+The **easiest way** to create such a controller is to make use of the **error signal** (the difference between the **desired setpoint** and the **actual output** **measured by the speed sensor**) to tweak the control action and hence obtain an automatically updated performance.
 
 
 
