@@ -23,3 +23,4 @@ Welcome to the mechatronics systems design course wiki! Click on the lesson from
 ### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Part-3:-Introduction-to-Computer-Vision-and-Adding-an-%22Eye%22-to-the-Wheeled-Robot">Part 3: Introduction to Computer Vision and Adding an "Eye" to the Wheeled Robot</a>
 
 ## <a href="">Module 4: Closed Loop Control: An Introduction to PID Control with a Case Study</a>
+### <a href="https://github.com/madibabaiasl/mechatronics-course/wiki/Project:-Introduction-to-Proportional%E2%80%90Integral%E2%80%90Derivative-(PID)-Control-and-PID-Position-Control-of-a-DC-Motor">Project: Introduction to Proportional‐Integral‐Derivative (PID) Control and PID Position Control of a DC Motor</a>
