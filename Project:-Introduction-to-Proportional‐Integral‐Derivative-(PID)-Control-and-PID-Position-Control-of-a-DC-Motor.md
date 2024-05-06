@@ -108,6 +108,8 @@ You **have already implemented the PID part** (easy-peasy right?), and now need 
 
 **Incremental encoders** are sensors used to **measure** the **rotational position**, **speed**, and **direction** of rotating machinery. Unlike **absolute encoders** that provide the **exact position of a shaft within a full rotation**, incremental encoders generate **pulses** or **counts** that indicate **changes in position relative to a reference point**. They are commonly used in applications such as motor control, robotics, and industrial automation.
 
+https://github.com/madibabaiasl/mechatronics-course/assets/118206851/9331337d-2b06-4f16-9e5d-cba69b0e2736
+
 The components of incremental encoders could be listed as follows:
 - **Encoder Disk:** The encoder disk is a **rotating disk** with evenly spaced **slots** or **marks** around its circumference. As the shaft rotates, the slots pass through a light source and a photodetector, generating electrical pulses.
 - **Light Source and Photodetector:** Incremental encoders typically use an optical mechanism consisting of a light-emitting diode (LED) as the **light source** and a **photodetector** (such as a phototransistor or photodiode) to detect changes in light intensity caused by the passing slots on the encoder disk.
