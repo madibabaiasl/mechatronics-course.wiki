@@ -41,4 +41,8 @@ Where, $`e`$ is the **error signal** as a function of time, $`k_p`$, $`k_i`$ and
 
 By **tuning** these **individual gains** (i.e., changing their values for the considered system), the **desired performance** can be obtained even in the presence of external disturbances, provided that the system is **linear** (PID works for some non-linear systems, as well).
 
+### Numerical form of the PID controller
 
+Even though the PID control law resembles a continuous integral-differential equation, it is **possible** to implement the **control law on a computing device using numerical techniques** by **discretizing** the associated function. I will show the numerical version of the control law without delving into the associated math:
+
+$`u[k] = k_p e[k] + k_i T_s \sum_{i=0}^{k}e[i] + \frac{k_d}{T_s} (e[k] - e[k-1])`$
