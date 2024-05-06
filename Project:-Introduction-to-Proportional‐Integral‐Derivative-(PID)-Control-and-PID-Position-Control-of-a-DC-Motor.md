@@ -43,6 +43,8 @@ Where, $`e`$ is the **error signal** as a function of time, $`k_p`$, $`k_i`$ and
 
 By **tuning** these **individual gains** (i.e., changing their values for the considered system), the **desired performance** can be obtained even in the presence of external disturbances, provided that the system is **linear** (PID works for some non-linear systems, as well).
 
+***
+
 ### Numerical form of the PID controller
 
 Even though the PID control law resembles a continuous integral-differential equation, it is **possible** to implement the **control law on a computing device using numerical techniques** by **discretizing** the associated function. I will show the numerical version of the control law without delving into the associated math:
@@ -50,6 +52,8 @@ Even though the PID control law resembles a continuous integral-differential equ
 $`u[k] = k_p e[k] + k_i T_s \sum\limits_{i=0}^{k}e[i] + \frac{k_d}{T_s} (e[k] - e[k-1])`$
 
 Where k is the **index of the current discrete time instant** (in discrete form, we use integer indices instead of seconds) and $`T_s`$ is the **controller’s sampling time**. The sampling time is the amount of time between two successive control actions computation. **You are going to use the numerical form in the code (note how integral and derivative can be implemented numerically).**
+
+***
 
 ### Writing Down a C++ PID function
 
@@ -120,6 +124,8 @@ Based on what we have learned thus far about PID control, the closed loop contro
 
 You **have already implemented the PID part** (easy-peasy right?), and now need to get feedback from the DC motor's output to be able to compare it to the set point and feed the difference (error) to the PID controller. We saw that in order to get feedback, we need an element like a **sensor** to **measure the output** and since **we want to control the position**, we need a sensor that can measure the position of the motor's shaft for us and that's why we need **encoders**.  
 
+***
+
 ### Encoders
 
 **Incremental encoders** are sensors used to **measure** the **rotational position**, **speed**, and **direction** of rotating machinery. Unlike **absolute encoders** that provide the **exact position of a shaft within a full rotation**, incremental encoders generate **pulses** or **counts** that indicate **changes in position relative to a reference point**. They are commonly used in applications such as motor control, robotics, and industrial automation.
@@ -157,6 +163,8 @@ Here are the components and functionalities of a **Hall Effect encoder**:
 - **Signal Conditioning Electronics:** The output from Hall sensors is usually a **small voltage** that varies with **magnetic field** strength and direction. Signal conditioning electronics amplify, filter, and convert this analog signal into digital pulses that can be easily interpreted by a microcontroller or other digital system.
 
 - **Output Signals:** Hall Effect encoders provide **two output signals**, typically known as **channels A and B** (like optical encoders). These signals are **phase-shifted**, usually by 90 degrees, to allow determination of both **the speed and direction of rotation**. The direction can be discerned by observing the order in which the signals change (similar to optical encoders again).
+
+***
 
 ### Incremental Encoder with Arduino
 
