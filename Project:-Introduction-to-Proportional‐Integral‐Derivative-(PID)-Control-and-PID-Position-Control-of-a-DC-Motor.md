@@ -117,7 +117,7 @@ The components of incremental encoders could be listed as follows:
 
 <figure>
 <p align="center">
-<img width="300" alt="encoder_motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/5cb6535b-d933-4a67-af99-1c1d6abc311d">
+<img width="450" alt="encoder_motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/5cb6535b-d933-4a67-af99-1c1d6abc311d">
 </p>
 </figure>
 
