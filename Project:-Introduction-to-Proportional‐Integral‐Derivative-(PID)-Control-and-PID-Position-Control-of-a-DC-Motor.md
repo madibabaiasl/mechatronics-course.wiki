@@ -45,4 +45,4 @@ By **tuning** these **individual gains** (i.e., changing their values for the co
 
 Even though the PID control law resembles a continuous integral-differential equation, it is **possible** to implement the **control law on a computing device using numerical techniques** by **discretizing** the associated function. I will show the numerical version of the control law without delving into the associated math:
 
-$`u[k] = k_p e[k] + k_i T_s \sum_{i=0}^{k}e[i] + \frac{k_d}{T_s} (e[k] - e[k-1])`$
+$`u[k] = k_p e[k] + k_i T_s \sum\limits_{i=0}^{k}e[i] + \frac{k_d}{T_s} (e[k] - e[k-1])`$
