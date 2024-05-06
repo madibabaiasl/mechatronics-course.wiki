@@ -168,14 +168,14 @@ Now, **complete the following** code making sure that you pay attention to the *
 ```cpp
 #include <stdint.h>
 //------------------------------------------------------------------------------------------
-// Define the pins for encoder channels
+// Define the digital pins for encoder channels
 const int encoderPinA = 
 const int encoderPinB = 
 // Note: The const keyword makes sure that the value will not be changed 
 // within the current program, otherwise an error would be produced
 //------------------------------------------------------------------------------------------
 // Define variables to store encoder counts and angular position
-volatile int encoderCount = 0; // Thew key-word volatile is used because we are going to change the value of this variable 
+volatile int encoderCount = 0; // The keyword volatile is used because we are going to change the value of this variable 
 // in an interrupt service routine whose code is somehow stored faraway in the program memory, this way we won’t 
 // experience issues when we change the value of the variable from within a far interrupt service routine 
 // (hence the word volatile, which means subject to sudden unexpected change in a faraway region in the program memory)
@@ -199,8 +199,8 @@ void setup() {
   // Enable internal pull-up resistors for encoder pins (for reasons we learned in the labsson about push-buttons)
 
 
-  // Attach interrupt to encoder pin A (interrupt on CHANGE, which means a change in the status of the pin from low to high)
-  attachInterrupt(digitalPinToInterrupt(encoderPinA), handleEncoder, CHANGE);
+  // Attach interrupt to encoder pin A (interrupt on RISING, which means a change in the status of the pin from low to high)
+  attachInterrupt(digitalPinToInterrupt(encoderPinA), handleEncoder, RISING);
 }
 //------------------------------------------------------------------------------------------
 void loop() {
@@ -210,7 +210,7 @@ void loop() {
   Serial.println(angularPosition);
   
   // Delay for stability (adjust as needed)
-  delay(1000);
+  delay(10);
 }
 //------------------------------------------------------------------------------------------
 // Interrupt Service Routine (ISR) for handling encoder signals
@@ -228,7 +228,7 @@ void handleEncoder() {
   encoderCount += direction; // if the direction is +1 “CW”, increase the number of counts, 
 // else if the direction variable is equal to -1 “CCW”, reduce the number of counts. 
 // This is equivalent to “encoderCount = encoderCount + direction;”
-  angularPosition = encoderCount * 360.0 /CPR; //make sure that you understand this equation
+  angularPosition = //express angularPosition in terms of encoderCount and CPR
 
 // Ensure the angular position stays within 0-360 degrees range, as the counts could go to infinity as the motor rotates. 
 // We need to limit the angle to 360, so we reset the reading to zero after each complete cycle.
@@ -236,4 +236,4 @@ void handleEncoder() {
 }
 ```
 
-Now, upload the code to Arduino, and since you have not connected the motor power yet, you will notice that the angular count is zero as the motor did not start to rotate. **Connect the motor's power wires**, then **notice how the angular reading changes on the serial monitor**.
+Now, upload the code to Arduino, and since you have not connected the motor power yet, you will notice that the angular count is zero as the motor did not start to rotate. **Connect the motor's power wires**, then **notice how the angular reading changes on the serial monitor**. **Start from zero** and at **specific angles like 90, 180, and 360** **disconnect the power** from the motor and see if your expectation is the same as the number you see on Serial Monitor. 
