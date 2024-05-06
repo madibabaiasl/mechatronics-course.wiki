@@ -37,4 +37,8 @@ The controller in this case is called a **feedback controller**. It takes the **
 
 $`u(t) = k_p e(t) + k_i \int e(t) dt + k_d \frac{de(t)}{dt}`$
 
+Where, $`e`$ is the **error signal** as a function of time, $`k_p`$, $`k_i`$ and $`k_d`$ are the **proportional**, **integral** and **derivative** gains, respectively.
+
+By **tuning** these **individual gains** (i.e., changing their values for the considered system), the **desired performance** can be obtained even in the presence of external disturbances, provided that the system is **linear** (PID works for some non-linear systems, as well).
+
 
