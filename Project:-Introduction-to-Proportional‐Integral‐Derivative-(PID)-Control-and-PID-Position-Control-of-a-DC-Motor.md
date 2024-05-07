@@ -320,3 +320,37 @@ if (pwr > 255) {
 
 The code, if applied directly, will most likely **not yield satisfactory results** (**although the numbers that I gave you at least will not make the system unstable to oscillate**). You might have a very noisy response or a very lazy response. This is because you haven’t ‘tuned’ your **PID gains**. This can be done using the **Ziegler-Nichols method**. The **Ziegler-Nichols method** is a widely used heuristic approach for tuning proportional-integral-derivative (PID) controllers. It offers a systematic procedure for determining initial PID controller parameters based on the **transient response characteristics of a system**. 
 
+The Ziegler-Nichols method involves step-by-step procedures to determine the proportional, integral, and derivative parameters of a PID controller through **experimentation**. The key idea is to identify the ultimate gain and ultimate period of the system's response to a **step** input. 
+
+Let's implement this method on our DC motor that you wrote the code for. 
+
+- Step 1: Set the $`k_d`$, and $`k_i`$ gains to zero
+- Step 2: Increase the **proportional gain** to the point where you see a **stable oscillation**. Call this gain $`k_u`$. 
+- Step 3: Using the Python Code from Labsson 9, gather the data for `currT`, `targetDeg`, and `posDeg`. Make sure to print these values in the following format to be compatible with the Python code:
+
+```cpp
+Serial.print(currT);
+Serial.print(","); 
+Serial.print(targetDeg);
+Serial.print(",");
+Serial.println(posDeg);
+``` 
+
+- Step 4: Measure the period of oscillation $`T_u`$. To give an idea of how to do this, I have visualized an output for you:
+
+<figure>
+<p align="center">
+<img width="396" alt="dc_motor_oscillation_kp_40" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/eeac33bf-f2b4-483f-a475-af26242051c2">
+</p>
+</figure>
+
+
+
+
+
+
+
+
+
+
+
