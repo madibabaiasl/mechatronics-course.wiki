@@ -234,7 +234,8 @@ float eintegral = 0; // Integral of error
 **Note:** We use an **interrupt** to **immediately** respond to changes detected by `encoderPinA`, **ensuring that every pulse from the encoder is captured in real-time**. This helps accurately measure the motor's position without missing any changes, even while other parts of the program are running.
 
 - Write some functions after the `void loop()` function for better organization:
-  - Write a function `void readEncoder()` to update the encoder position whenever the encoder sends a pulse. For this first read `encoderPinB` to determine the direction of the encoder ticks. If it is positive, increment the `tickCount`, and otherwise decrement it.
+  - Use the `calculatePID()` function from earlier to calculate the control signal.
+  - Write a function `void readEncoder()` to update the encoder position whenever the encoder sends a pulse. For this first read `encoderPinB` to determine the direction of the encoder ticks. If it is positive, increment the `tickCount`, and otherwise decrement it. 
   - Write a function `void setMotor(int dir, int pwmVal, int pwm, int dir1, int dir2)` to set motor speed and direction:
 
 ```cpp
@@ -254,129 +255,12 @@ void setMotor(int dir, int pwmVal, int pwm, int dir1, int dir2){
   }  
 }
 ``` 
+
 **This function will control the motor's speed and direction based on the PID output.** Note that the **control command that PID generates** can be used as the **PWM signal to control the speed of the motor**. If the **control command (PID output) is positive**, **the motor will rotate in one direction**, and **if it is negative, it will rotate in the opposite direction**. **The absolute value of the PID output is used to determine the speed of the motor, while the sign of the output determines the direction.** This method ensures that the motor adjusts its position towards the target efficiently, using real-time feedback from the encoder.
 
-
+- In the `void loop()` function
 
 
 
 
  
-
-
-
-
-
-
-
-
-
-
-
-
-
-### junk after this
-### Incremental Encoder with Arduino
-
-Hardware Required:
-- Arduino Uno
-- Incremental encoder with A and B channels attached to a DC motor
-- Breadboard
-- Jumper wires 
-- Power supply (check your motor’s nominal voltage for this)
-
-Wiring Instructions:
-- Connect the A and B channels of the encoder to **digital pins** on the Arduino board.
-- Connect the encoder’s power wire to the 5V pin on Arduino.
-- Connect the common ground of the encoder to the ground (GND) pin of the Arduino.
-- Connect the power wires of the motor to the **power supply**, but wait until you have uploaded the code to the Arduino board.
-
-
-
-Now, **complete the following** code making sure that you pay attention to the **comments in the code**:
-
-```cpp
-#include <stdint.h>
-//------------------------------------------------------------------------------------------
-// Define the digital pins for encoder channels
-const int encoderPinA = 
-const int encoderPinB = 
-// Note: The const keyword makes sure that the value will not be changed 
-// within the current program, otherwise an error would be produced
-//------------------------------------------------------------------------------------------
-// Define variables to store encoder counts and angular position
-volatile int encoderCount = 0; // The keyword volatile is used because we are going to change the value of this variable 
-// in an interrupt service routine whose code is somehow stored faraway in the program memory, this way we won’t 
-// experience issues when we change the value of the variable from within a far interrupt service routine 
-// (hence the word volatile, which means subject to sudden unexpected change in a faraway region in the program memory)
-volatile float angularPosition = 0.0; // in degrees
-int CPR =  // Counts/pulses per revolution (see instructions after the code to calculate this)
-//------------------------------------------------------------------------------------------
-// Function prototypes
-void handleEncoder(); // The ISR function is a function whose code is stored somewhere far from the main loop and setup functions 
-// in the program memory. We deal with this function in a special way, and it is triggered by an interrupt. 
-// An interrupt is an event that interrupts the main code and goes to the faraway code known as ISR (Interrupt Service Routine), 
-// executes it then returns back to the main void loop function. 
-// The interrupt in this case is the positive edge of the encoder A channel pulse.
-//------------------------------------------------------------------------------------------
-void setup() {
-  // Initialize serial communication
-  
-
-  // Configure encoder pins as inputs (because you will be reading from them)
-
-
-  // Enable internal pull-up resistors for encoder pins (for reasons we learned in the labsson about push-buttons)
-
-
-  // Attach interrupt to encoder pin A (interrupt on RISING, which means a change in the status of the pin from low to high)
-  attachInterrupt(digitalPinToInterrupt(encoderPinA), handleEncoder, RISING);
-}
-//------------------------------------------------------------------------------------------
-void loop() {
-  // Main program loop (executed until interrupted by an interrupt)
-  // Print current angular position
-  Serial.print("Angular Position: ");
-  Serial.println(angularPosition);
-  
-  // Delay for stability (adjust as needed)
-  delay(10);
-}
-//------------------------------------------------------------------------------------------
-// Interrupt Service Routine (ISR) for handling encoder signals
-void handleEncoder() {
-  // Read the current state of encoder pins
-  int stateA = 
-  int stateB = 
-
-// Determine direction of rotation based on the state change (if both pins have the same status, then the direction is clockwise. 
-// Else, if the pins have different states, then we are rotating anti-clockwise)
-  int direction = (stateA == stateB) ? 1 : -1; // this is a one-line if statement, used to replace lengthy if statements 
-// if we have only one condition with two possible outcomes. In this case the output is ‘1’ if true and ‘-1’ if false.
-
-// Update encoder count and angular position
-  encoderCount += direction; // if the direction is +1 “CW”, increase the number of counts, 
-// else if the direction variable is equal to -1 “CCW”, reduce the number of counts. 
-// This is equivalent to “encoderCount = encoderCount + direction;”
-  angularPosition = //express angularPosition in terms of encoderCount and CPR
-
-// Ensure the angular position stays within 0-360 degrees range, as the counts could go to infinity as the motor rotates. 
-// We need to limit the angle to 360, so we reset the reading to zero after each complete cycle.
-  angularPosition = fmod(angularPosition, 360.0);
-}
-```
-
-Now, upload the code to Arduino, and since you have not connected the motor power yet, you will notice that the angular count is zero as the motor did not start to rotate. **Connect the motor's power wires**, then **notice how the angular reading changes on the serial monitor**. **Start from zero** and at **specific angles like 90, 180, and 360** **disconnect the power** from the motor and see if your expectation is the same as the number you see on Serial Monitor. You can adjust the speed of the motor by adjusting the input voltage if it runs too fast at nominal voltage. 
-
-**A guide for Counts/pulses per revolution (CPR) of the sensor and how to find the `angulaPosition` variable in the above code:**
-
-
-
-<figure>
-<p align="center">
-<img width="374" alt="encodercount_angularposition" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1b3f8c62-9092-48bf-851b-95eb1d5ac82b">
-</p>
-</figure>
-
-**Note: Make sure to show that your serial monitor is showing exactly the motor's position in your submission.**
-
