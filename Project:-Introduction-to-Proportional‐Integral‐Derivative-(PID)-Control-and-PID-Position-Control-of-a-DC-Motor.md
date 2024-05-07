@@ -1,6 +1,6 @@
 ## Introduction to PID Control
 
-For a short motivation behind the PID control, watch the video below:
+For a short motivation behind the PID control, watch the video below first (part of the lesson and only two minutes):
 
 https://youtu.be/iVkGo-4RGdI
 
