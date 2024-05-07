@@ -357,6 +357,7 @@ Serial.println(posDeg);
 
 **TODO:** These values are the tuned values and you should enter in the motor DC PID control code. After doing so, again visualize the position vs time using the Python code and see if the system response (DC motor position) is near the setpoint (desired position or target position). 
 
+**TODO:** What you have done above is called **regulation** in control theory. We also have a **tracking controller** where the output should be able to track the desired input. To see the power of the PID controller that you designed, change the `targetDeg` from a constant number to a **sinusoidal function over time**. This will allow you to observe how well the controller adapts to a changing setpoint.
 
 ## Effect of Each Control Mode on the DC Motor Output
 
