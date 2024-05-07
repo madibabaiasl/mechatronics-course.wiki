@@ -83,7 +83,8 @@ float computePID(float setpoint, float pos) {
     float proportional = 
 
     // Integral term, scale error accumulation with deltaT
-    integral += error * deltaT;
+    integral += error * deltaT; // this is equal to integral = integral + error * deltaT; which is the numerical
+    // version of integral
     float integralTerm = 
 
     // Derivative term, guard against division by zero
