@@ -336,13 +336,23 @@ Serial.print(",");
 Serial.println(posDeg);
 ``` 
 
-- Step 4: Measure the period of oscillation $`T_u`$. To give an idea of how to do this, I have visualized an output for you:
+- Step 4: Measure the period of oscillation $`T_u`$. To give you an idea of how to do this, I have visualized an output for you:
 
 <figure>
 <p align="center">
 <img width="396" alt="dc_motor_oscillation_kp_40" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/eeac33bf-f2b4-483f-a475-af26242051c2">
 </p>
 </figure>
+
+
+- Step 5: Now use the Ziegler-Nichols table below to determine the final $`k_p`$, $`k_i`$, and $`k_d`$:
+
+<figure>
+<p align="center">
+<img width="396" alt="Ziegler_Nichols_table" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/f60ead34-c009-421f-b4c6-3ba6a564afa8">
+</p>
+</figure>
+
 
 
 
