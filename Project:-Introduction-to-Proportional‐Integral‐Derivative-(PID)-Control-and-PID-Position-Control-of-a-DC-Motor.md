@@ -60,46 +60,32 @@ Where k is the **index of the current discrete time instant** (in discrete form,
 Let's now **implement a PID function** based on the above numerical form. **Complete** the **missing information** from the code below: 
 
 ```cpp
-// Global variables
-float kp =  // proportional gain
-float ki = // integral gain
-float kd = // derivative gain
-// for now do not worry about the gain values
-float prevError = 0.0; // previous error
-float integral = 0.0; // summation of all errors "integral term"
-unsigned long lastTime = 0; // Time when the last PID calculation was executed
-
 // Function to compute PID control signal
-float computePID(float setpoint, float pos) {
-    unsigned long now = micros(); // Current time in microseconds
-    float deltaT = (now - lastTime) / 1000000.0; // Calculate deltaT in seconds. 
-    // This will give you the sampling time T_s
-    if (lastTime == 0) {
-        deltaT = 0; // On the first call, there's no previous time, so set deltaT to 0
-    }
-    
-    float error = // Calculate the error
+float calculatePID(float setpoint, float currentPos, float prevError, float integral, float deltaT) {
+    // PID constants 
+    // do not worry about the values for now
+    float kp = 2.0;
+    float ki = 0.025;
+    float kd = 0.0;
 
-    // Proportional term
-    float proportional = 
+    // Calculate error
+    float error = 
 
-    // Integral term, scale error accumulation with deltaT
-    integral += error * deltaT; // this is equal to integral = integral + error * deltaT; which is the numerical
-    // version of integral
-    float integralTerm = 
+    // Calculate derivative of error
+    // note how derivative term is implemented in numerical form
+    float derivative = (error - prevError) / deltaT;
 
-    // Derivative term, guard against division by zero
-    float derivative = 0;
-    if (deltaT > 0) {
-        derivative = kd * (error - prevError) / deltaT;
-    }
-    prevError = error; // Update the previous error
+    // Update integral of error
+    // note how the integral term is implemented in numerical form
+    integral = integral + error * deltaT;
 
-    // Compute control signal
-    float u = 
+    // Calculate control signal
+    float controlSignal = 
 
-    lastTime = now; // Update the last execution time
-    return u;
+    // Update previous error
+    prevError = error;
+
+    return controlSignal;
 }
 ``` 
 Here, you simply wrote a couple of lines of code to implement a PID controller. Before, digital control, you had to create an analog signal like below to implement this:
@@ -245,15 +231,37 @@ float eintegral = 0; // Integral of error
   - Initialize prevT to the current time in microseconds: `prevT = micros();`
   - Attach an **interrupt** to `encoderPinA` that triggers on the `RISING` signal to call the `readEncoder()` function that will read `encoderPinB` to determine the direction: `attachInterrupt(digitalPinToInterrupt(encoderPinA), readEncoder, RISING);` 
 
-  **Note:** We use an interrupt to immediately respond to changes detected by encoderPinA, ensuring that every pulse from the encoder is captured 
- in real-time. This helps accurately measure the motor's position without missing any changes, even while other parts of the program are 
- running.
+**Note:** We use an **interrupt** to **immediately** respond to changes detected by `encoderPinA`, **ensuring that every pulse from the encoder is captured in real-time**. This helps accurately measure the motor's position without missing any changes, even while other parts of the program are running.
+
+- Write some functions after the `void loop()` function for better organization:
+  - Write a function `void readEncoder()` to update the encoder position whenever the encoder sends a pulse. For this first read `encoderPinB` to determine the direction of the encoder ticks. If it is positive, increment the `tickCount`, and otherwise decrement it.
+  - Write a function `void setMotor(int dir, int pwmVal, int pwm, int dir1, int dir2)` to set motor speed and direction:
+
+```cpp
+void setMotor(int dir, int pwmVal, int pwm, int dir1, int dir2){
+  analogWrite(pwm, pwmVal);
+  // CW rotation
+  if (dir == 1) {
+    digitalWrite(dir1, HIGH);
+    digitalWrite(dir2, LOW);
+  // CCW rotation
+  } else if (dir == -1) {
+    digitalWrite(dir1, LOW);
+    digitalWrite(dir2, HIGH);
+  } else {
+    digitalWrite(dir1, LOW);
+    digitalWrite(dir2, LOW);
+  }  
+}
+``` 
+**This function will control the motor's speed and direction based on the PID output.** Note that the **control command that PID generates** can be used as the **PWM signal to control the speed of the motor**. If the **control command (PID output) is positive**, **the motor will rotate in one direction**, and **if it is negative, it will rotate in the opposite direction**. **The absolute value of the PID output is used to determine the speed of the motor, while the sign of the output determines the direction.** This method ensures that the motor adjusts its position towards the target efficiently, using real-time feedback from the encoder.
 
 
 
 
 
 
+ 
 
 
 
