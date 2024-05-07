@@ -349,9 +349,11 @@ Serial.println(posDeg);
 
 <figure>
 <p align="center">
-<img width="396" alt="Ziegler_Nichols_table" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/f60ead34-c009-421f-b4c6-3ba6a564afa8">
+<img width="475" alt="Ziegler_Nichols_table" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/f60ead34-c009-421f-b4c6-3ba6a564afa8">
 </p>
 </figure>
+
+**TODO:** These values are the tuned values and you should enter in the motor DC PID control code. After doing so, again visualize the position vs time using the Python code and see if the system response (DC motor position) is near the setpoint (desired position or target position). 
 
 
 
