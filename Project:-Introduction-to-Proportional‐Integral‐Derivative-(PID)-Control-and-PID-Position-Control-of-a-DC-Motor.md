@@ -213,7 +213,7 @@ volatile int tickCount = 0; // Encoder tick count
 
 - Set up constants for the **encoder's properties** like **pulses per revolution** (`encoderPPR`) and gear ratio (`gearRatio`). These values can be found from the datasheet of the motor at this link: https://www.amazon.com/gp/product/B07GNGQ24C/
 
-The multiplication of pulses per revolution and the gear ratio gives the resolution of the encoder. Thus, degrees per encoder tick can be calculated as (declare and in):
+The multiplication of pulses per revolution and the gear ratio gives the resolution of the encoder. Thus, degrees per encoder tick can be calculated as:
 
 ```cpp
 const float degPerTick = 360.0 / (encoderPPR * gearRatio); // Degrees per encoder tick
