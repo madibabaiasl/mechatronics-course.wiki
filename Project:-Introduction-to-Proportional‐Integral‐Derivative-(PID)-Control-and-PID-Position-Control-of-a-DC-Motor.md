@@ -172,7 +172,9 @@ By now, you are familiar with [DC motors](https://github.com/madibabaiasl/mechat
 
 There are different methods to control these motors. The common are the speed and position control and you want to do the position control here. In order to accurately control the position of the dc motor, you saw that you need a **closed loop control system** and **PID** can be the sufficient control method here as the system is pretty much linear. 
 
-The overall process is to **measure the current position** using the motor **encoder** (as we saw earlier) and then **comparing it to the desired position** and if there is an **error**, the **PID control will issue a control signal that manipulates the output accordingly** to make it close to the set point. The Arduino uno will act as the controller (and you already wrote the PID control function) and will issue the control commands. 
+The overall process is to **measure the current position** using the motor **encoder** and then **comparing it to the desired position** and if there is an **error**, the **PID control will issue a control signal that manipulates the output accordingly** to make it close to the set point. The Arduino uno will act as the controller (and you already wrote the PID control function) and will issue the control commands. 
+
+***
 
 ### Hardware-software setup
 
@@ -183,6 +185,8 @@ The overall process is to **measure the current position** using the motor **enc
 - Jumper wires 
 - Motor driver (e.g., L298N)
 - Power supply according to the motor's nominal voltage
+
+***
 
 **Wiring Instructions:**
 - Connect the A and B channels of the encoder to digital pins on the Arduino board.
@@ -205,6 +209,53 @@ You should have a setup similar to this:
 <img width="630" alt="setup_dc_motor_pos_control" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/26d97a33-9b7c-497b-87b3-531d96b0232e">
 </p>
 </figure>
+
+***
+
+**Coding instructions:**
+
+- **Define Encoder Pins:** Declare and initialize variables for these pins that you used for the encoder (you can name them e.g., `encoderPinA` and `encoderPinB`).
+- **Define Motor Control Pins:** Declare and initialize the pins that you used for motor PWM and direction control (you can name them e.g., PWM, dir1, dir2).
+- Set up a variable for **tracking the encoder position** (`tickCount`):
+
+```cpp
+volatile int tickCount = 0; // Encoder tick count
+// volatile is a variable that can change at any time. 
+// this is required when using interrupts and make sure that it updates the values
+// instead of considering it constant 
+```
+
+- Set up constants for the **encoder's properties** like **pulses per revolution** (`encoderPPR`) and gear ratio (`gearRatio`). These values can be found from the datasheet of the motor at this link: https://www.amazon.com/gp/product/B07GNGQ24C/
+
+The multiplication of pulses per revolution and the gear ratio gives the resolution of the encoder. Thus, degrees per encoder tick can be calculated as (declare and in):
+
+```cpp
+const float degPerTick = 360.0 / (encoderPPR * gearRatio); // Degrees per encoder tick
+```
+- You will also need variables for the target position or set point (`targetDeg`) which is the desired position that you want your motor to reach and some variables that will be used to calculate the PID control later: 
+
+```cpp
+long prevT = 0; // Previous time in microseconds
+float eprev = 0; // Previous error
+float eintegral = 0; // Integral of error
+``` 
+- In the `void setup()`:
+  - Start serial communication to debug and monitor outputs.
+  - Set the pin modes for encoder pins (`encoderPinA`, `encoderPinB`) and motor pins (`PWM`, `dir1`, `dir2`). Note that encoder is a sensor and we will be **reading from those pins**. 
+  - Initialize prevT to the current time in microseconds: `prevT = micros();`
+  - Attach an **interrupt** to `encoderPinA` that triggers on the `RISING` signal to call the `readEncoder()` function that will read `encoderPinB` to determine the direction: `attachInterrupt(digitalPinToInterrupt(encoderPinA), readEncoder, RISING);` 
+
+  **Note:** We use an interrupt to immediately respond to changes detected by encoderPinA, ensuring that every pulse from the encoder is captured 
+ in real-time. This helps accurately measure the motor's position without missing any changes, even while other parts of the program are 
+ running.
+
+
+
+
+
+
+
+
 
 
 
@@ -311,9 +362,7 @@ Now, upload the code to Arduino, and since you have not connected the motor powe
 
 **A guide for Counts/pulses per revolution (CPR) of the sensor and how to find the `angulaPosition` variable in the above code:**
 
-CPR represents the **total number of discrete digital signals (or counts)** that an encoder outputs in one full 360-degree rotation of the motor shaft. **Higher CPR means higher resolution**, allowing for more precise control and feedback. You can find the CPR of the sensor for the motor you have at the following link: https://www.amazon.com/gp/product/B07GNGQ24C/. Make sure to account for the gear ratio when calculating CPR. 
 
-To find the angular position (`angulaPosition` variable in the above code) of the motor, take into consideration that when the `encoderCount` is zero, the `angulaPosition` should be zero, and when your `encoderCount` equals CPR, it means that the motor shaft rotated in full 360 deg. Thus as we saw before, you should find the line equation that expresses `angulaPosition` in terms of `encoderCount`:
 
 <figure>
 <p align="center">
