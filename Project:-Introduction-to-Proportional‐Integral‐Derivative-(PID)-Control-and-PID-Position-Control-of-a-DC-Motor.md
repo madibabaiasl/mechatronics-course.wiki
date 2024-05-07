@@ -316,5 +316,7 @@ if (pwr > 255) {
 
 `TODO`: Set a target position (`targetDeg`) to some degree say 90 deg, and use these values for the PID: $`k_p = 2.0`$, $`k_i = 0.025`$, and $`k_d = 0.0`$. Upload the code to Arduino and verify that your motor is able to reach and maintain the set target position accurately. Monitor the serial output to check the current position of the motor in degrees and see how closely it matches the target position. Adjust the PID parameters and see what happens. 
 
+## PID Parameters Tuning
 
+The code, if applied directly, will most likely **not yield satisfactory results** (**although the numbers that I gave you at least will not make the system unstable to oscillate**). You might have a very noisy response or a very lazy response. This is because you haven’t ‘tuned’ your **PID gains**. This can be done using the **Ziegler-Nichols method**. The **Ziegler-Nichols method** is a widely used heuristic approach for tuning proportional-integral-derivative (PID) controllers. It offers a systematic procedure for determining initial PID controller parameters based on the **transient response characteristics of a system**. 
 
