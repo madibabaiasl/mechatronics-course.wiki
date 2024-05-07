@@ -105,7 +105,7 @@ Based on what we have learned thus far about PID control, the closed loop contro
 
 <figure>
 <p align="center">
-<img width="600" alt="PID_position_control_dc_motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/9e9452e1-5008-4439-8edf-564409b0fd07">
+<img width="600" alt="PID_position_control_dc_motor" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/21fb1da5-f9bf-444b-b3e6-efd05ce945f8">
 </p>
 </figure>
 
