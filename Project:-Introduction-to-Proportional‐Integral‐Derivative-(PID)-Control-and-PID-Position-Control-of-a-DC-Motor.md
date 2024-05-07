@@ -237,6 +237,8 @@ In the `void setup()`:
 
 **Note:** We use an **interrupt** to **immediately** respond to changes detected by `encoderPinA`, **ensuring that every pulse from the encoder is captured in real-time**. This helps accurately measure the motor's position without missing any changes, even while other parts of the program are running.
 
+***
+
 Write some functions after the `void loop()` function for better organization:
 - Use the `calculatePID()` function from earlier to calculate the control signal.
 - Write a function `void readEncoder()` to update the encoder position whenever the encoder sends a pulse. For this first read `encoderPinB` to determine the direction of the encoder ticks. If it is positive, increment the `tickCount`, and otherwise decrement it. 
