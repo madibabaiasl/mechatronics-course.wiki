@@ -386,8 +386,11 @@ Adding the integral mode controller make the control system a bit **sluggish** a
 
 The **derivative control mode** will produce an output that is based on the **rate of change of the error**. Therefore if the **error changes at a faster rate**, then **this controller will produce more control action**. If the **error does not change**, **this term will be zero**. The adding of the derivative mode will provide more control action **sooner** than the **P or PI control** and can respond to **disturbance** better and will shorten the time that it takes to reach the set point. So by adding the derivative control mode, we will get a complete form of the PID control that we saw at the beginning of this project. So, note that the proportional and integral control modes are essential for most control loops but the derivative mode is only useful in some cases. 
 
+## Guidelines for the report
 
+Submit the following either via Canvas or email:
+- the complete code of the project
+- a video demonstration 
+- a written report showing the results for each part
 
-
-
-
+Good luck!
