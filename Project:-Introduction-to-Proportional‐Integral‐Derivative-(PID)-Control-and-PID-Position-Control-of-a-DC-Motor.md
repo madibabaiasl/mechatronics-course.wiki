@@ -269,7 +269,7 @@ prevT = currT;
 
 In the above code, you **capture the current time in microseconds**, compute the difference from the last recorded time (`prevT`), and convert this difference to **seconds** to get `deltaT`, which is the **sampling interval**. You then update `prevT` to the current time for the next iteration.
 
-  - Read the **current position from the encoder** and **convert it to degrees**. First, disable interrupts to ensure `tickCount` is read without interruption, then convert this count to degrees using the predetermined `degPerTick`. Re-enable interrupts after reading.
+   - Read the **current position from the encoder** and **convert it to degrees**. First, disable interrupts to ensure `tickCount` is read without interruption, then convert this count to degrees using the predetermined `degPerTick`. Re-enable interrupts after reading.
 
 ```cpp
 noInterrupts(); // Disable interrupts to ensure consistent reading
