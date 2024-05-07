@@ -336,7 +336,7 @@ Serial.print(",");
 Serial.println(posDeg);
 ``` 
 
-- Step 4: Measure the period of oscillation $`T_u`$. To give you an idea of how to do this, I have visualized an output for you:
+- Step 4: Measure the period of oscillation $`T_u`$. To give you an idea of how to do this, I have visualized an output for you (you see that the output is oscillating around the setpoint which is 90 deg in this case):
 
 <figure>
 <p align="center">
@@ -356,10 +356,35 @@ Serial.println(posDeg);
 **TODO:** These values are the tuned values and you should enter in the motor DC PID control code. After doing so, again visualize the position vs time using the Python code and see if the system response (DC motor position) is near the setpoint (desired position or target position). 
 
 
+## Effect of Each Control Mode on the DC Motor Output
 
+In this part you are going to study the effect of each **proportional**, **integral**, and **derivative** control modes on **system's output**. 
 
+The **proportional controller** changes the control output in **proportion** to the error. If the error increases, the control action increases proportionally and this means **more control action for large errors**:
 
+$`u = k_p e`$
 
+If the proportional controller gain is set **too high**, the system will begin **oscillating** and become **unstable**. If the proportional controller gain is set **too low**, then it will not respond adequately to **disturbances** or **set point changes**. Using proportional only control has the **drawback** of **offset** which is the **steady state error** that **cannot be eliminated by proportional control alone**. 
+
+**TODO**: Show these with your motor (visualize the target position and position vs time using the Python code). 
+
+***
+
+In order to **eliminate** the **steady state error**, you need to introduce a new control mode which is the **integral control mode** to the proportional controller. Then the new **PI controller** can be defined as:
+
+$`u = k_p e + k_i \int e(t) dt`$
+
+What the integral mode control does is to **increment or decrement the controller’s output over time** to **reduce the steady state error**. The **steady state error** is the difference between the **desired final output** and the **actual output** of the system after it has settled and is no longer changing. Note: PI controller is the most widely used controller in industry. 
+
+**TODO**: Design a PI controller for your DC motor control that makes the steady state error almost zero. 
+
+***
+
+You may have noticed a little **overshoot** in the response of the previous controller. Most control systems have this **overshoot** and in order to fix it we can add a derivative term.
+
+Adding the integral mode controller make the control system a bit **sluggish** and especially in **motion control systems** there **may** be a need to introduce another term which is the **derivative control mode**. It is **not really used in industry** but in applications that need **speed**, it can be helpful.
+
+The **derivative control mode** will produce an output that is based on the **rate of change of the error**. Therefore if the **error changes at a faster rate**, then **this controller will produce more control action**. If the **error does not change**, **this term will be zero**. The adding of the derivative mode will provide more control action **sooner** than the **P or PI control** and can respond to **disturbance** better and will shorten the time that it takes to reach the set point. So by adding the derivative control mode, we will get a complete form of the PID control that we saw at the beginning of this project. So, note that the proportional and integral control modes are essential for most control loops but the derivative mode is only useful in some cases. 
 
 
 
