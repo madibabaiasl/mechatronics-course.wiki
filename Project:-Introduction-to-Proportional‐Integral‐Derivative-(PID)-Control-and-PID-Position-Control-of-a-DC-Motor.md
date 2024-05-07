@@ -257,7 +257,7 @@ To find the angular position (`angulaPosition` variable in the above code) of th
 
 <figure>
 <p align="center">
-<img width="374" alt="encodercount_angularposition" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/ab1df16b-a7f3-49eb-8183-24220c9307b6">
+<img width="374" alt="encodercount_angularposition" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/1b3f8c62-9092-48bf-851b-95eb1d5ac82b">
 </p>
 </figure>
 
