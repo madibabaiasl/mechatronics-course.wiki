@@ -202,7 +202,7 @@ You should have a setup similar to this:
 
 <figure>
 <p align="center">
-<img width="315" alt="setup_dc_motor_pos_control" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/26d97a33-9b7c-497b-87b3-531d96b0232e">
+<img width="630" alt="setup_dc_motor_pos_control" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/26d97a33-9b7c-497b-87b3-531d96b0232e">
 </p>
 </figure>
 
