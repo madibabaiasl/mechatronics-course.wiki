@@ -224,7 +224,10 @@ const float degPerTick = 360.0 / (encoderPPR * gearRatio); // Degrees per encode
 long prevT = 0; // Previous time in microseconds
 float eprev = 0; // Previous error
 float eintegral = 0; // Integral of error
-``` 
+```
+
+***
+ 
 In the `void setup()`:
 
 - Start serial communication to debug and monitor outputs.
@@ -258,6 +261,8 @@ void setMotor(int dir, int pwmVal, int pwm, int dir1, int dir2){
 ``` 
 
 **This function will control the motor's speed and direction based on the PID output.** Note that the **control command that PID generates** can be used as the **PWM signal to control the speed of the motor**. If the **control command (PID output) is positive**, **the motor will rotate in one direction**, and **if it is negative, it will rotate in the opposite direction**. **The absolute value of the PID output is used to determine the speed of the motor, while the sign of the output determines the direction.** This method ensures that the motor adjusts its position towards the target efficiently, using real-time feedback from the encoder.
+
+***
 
 In the `void loop()` function: 
 - Calculate the time elapsed since the last loop iteration to determine the sampling time that we had in the numerical version ($`T_s`$):
@@ -305,5 +310,9 @@ if (pwr > 255) {
 
 - Send the **calculated power** and **direction** to the **motor** and **provide feedback through the serial monitor**. Use `setMotor` to apply the PWM and direction settings. Print the target and current positions to the serial monitor for debugging.
 
+***
 
- 
+`TODO`: Set a target position (`targetDeg`) to some degree say 90 deg, and use these values for the PID: $`kp = 2.0`$, $`ki = 0.025`$, and $`kd = 0.0`$. Upload the code to Arduino and verify that your motor is able to reach and maintain the set target position accurately. Monitor the serial output to check the current position of the motor in degrees and see how closely it matches the target position. Adjust the PID parameters and see what happens. 
+
+
+
