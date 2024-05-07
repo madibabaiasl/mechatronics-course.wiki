@@ -263,6 +263,26 @@ To find the angular position (`angulaPosition` variable in the above code) of th
 
 **Note: Make sure to show that your serial monitor is showing exactly the motor's position in your submission.**
 
-## Implementing a PID position controller using Arduino
+## Implementing a PID position Controller for a DC Motor Using Arduino
 
+By now, you are familiar with [DC motors](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-8:-DC-Motors,-Driving-and-Controlling-DC-Motors-Using-PWM-and-H%E2%80%90Bridge-Techniques,-Controlling-a-DC-Motor-Using-Potentiometer), and how to to use different drivers to start them. 
 
+There are different methods to control these motors. The common are the speed and position control and you want to do the position control here. In order to accurately control the position of the dc motor, you saw that you need a **closed loop control system** and **PID** can be the sufficient control method here as the system is pretty much linear. 
+
+The overall process is to **measure the current position** using the motor **encoder** (as we saw earlier) and then **comparing it to the desired position** and if there is an **error**, the **PID control will issue a control signal that manipulates the output accordingly** to make it close to the set point. The Arduino uno will act as the controller (and you already wrote the PID control function) and will issue the control commands. 
+
+### Hardware-software setup
+
+**Required Hardware:**
+- Arduino Uno
+- Incremental encoder with A and B channels attached to a DC motor
+- Breadboard
+- Jumper wires 
+- Motor driver (e.g., L298N)
+- Power supply according to the motor's nominal voltage
+
+**Wiring Instructions:**
+- Connect the A and B channels of the encoder to digital pins on the Arduino board.
+- Connect the encoder’s power wire to the 5V pin on Arduino.
+- Connect the common ground of the encoder to the ground (GND) pin of the Arduino.
+- Connect the dc motor 
