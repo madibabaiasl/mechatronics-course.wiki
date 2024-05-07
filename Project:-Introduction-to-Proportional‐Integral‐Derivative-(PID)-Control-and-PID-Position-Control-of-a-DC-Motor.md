@@ -258,9 +258,51 @@ void setMotor(int dir, int pwmVal, int pwm, int dir1, int dir2){
 
 **This function will control the motor's speed and direction based on the PID output.** Note that the **control command that PID generates** can be used as the **PWM signal to control the speed of the motor**. If the **control command (PID output) is positive**, **the motor will rotate in one direction**, and **if it is negative, it will rotate in the opposite direction**. **The absolute value of the PID output is used to determine the speed of the motor, while the sign of the output determines the direction.** This method ensures that the motor adjusts its position towards the target efficiently, using real-time feedback from the encoder.
 
-- In the `void loop()` function
+- In the `void loop()` function: 
+  - Calculate the time elapsed since the last loop iteration to determine the sampling time that we had in the numerical version ($`T_s`$):
 
+```cpp
+long currT = micros();
+float deltaT = ((float)(currT - prevT)) / 1.0e6; // Convert microseconds to seconds
+prevT = currT;
+``` 
 
+In the above code, you **capture the current time in microseconds**, compute the difference from the last recorded time (`prevT`), and convert this difference to **seconds** to get `deltaT`, which is the **sampling interval**. You then update `prevT` to the current time for the next iteration.
+
+  - Read the **current position from the encoder** and **convert it to degrees**. First, disable interrupts to ensure `tickCount` is read without interruption, then convert this count to degrees using the predetermined `degPerTick`. Re-enable interrupts after reading.
+
+```cpp
+noInterrupts(); // Disable interrupts to ensure consistent reading
+float posDeg = tickCount * degPerTick; // Calculate position in degrees. make sure to understand this equation. 
+interrupts(); // Re-enable interrupts
+``` 
+
+  - Use the PID control algorithm to compute the control signal. Call the `calculatePID` function with the current position, target position, previous error, integral of error, and sampling time. This function returns the control signal u.
+
+```cpp
+float u = calculatePID(targetDeg, posDeg, eprev, eintegral, deltaT);
+``` 
+
+  - Convert the PID output into motor control signals for power and direction. The **absolute value** of `u` determines the PWM signal strength (`float pwr = abs(u);`). If `u` is **negative**, the **motor direction is reversed**:
+
+```cpp
+ int dir;
+ if (u < 0) {
+    dir = -1; // Set direction to -1 if u is negative
+ }  else {
+    dir = 1; // Set direction to 1 if u is zero or positive
+ } // Direction based on sign of control signal 
+``` 
+
+**Ensure the PWM value does not exceed 255**:
+
+```cpp
+if (pwr > 255) {
+ pwr = 255;
+ } // Limit max PWM value to 255
+``` 
+
+ - Send the **calculated power** and **direction** to the **motor** and **provide feedback through the serial monitor**. Use `setMotor` to apply the PWM and direction settings. Print the target and current positions to the serial monitor for debugging.
 
 
  
