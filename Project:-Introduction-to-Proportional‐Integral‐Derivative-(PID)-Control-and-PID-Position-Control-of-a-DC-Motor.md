@@ -314,7 +314,7 @@ if (pwr > 255) {
 
 ***
 
-`TODO`: Set a target position (`targetDeg`) to some degree say 90 deg, and use these values for the PID: $`kp = 2.0`$, $`ki = 0.025`$, and $`kd = 0.0`$. Upload the code to Arduino and verify that your motor is able to reach and maintain the set target position accurately. Monitor the serial output to check the current position of the motor in degrees and see how closely it matches the target position. Adjust the PID parameters and see what happens. 
+`TODO`: Set a target position (`targetDeg`) to some degree say 90 deg, and use these values for the PID: $`k_p = 2.0`$, $`k_i = 0.025`$, and $`k_d = 0.0`$. Upload the code to Arduino and verify that your motor is able to reach and maintain the set target position accurately. Monitor the serial output to check the current position of the motor in degrees and see how closely it matches the target position. Adjust the PID parameters and see what happens. 
 
 
 
