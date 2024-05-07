@@ -72,7 +72,8 @@ unsigned long lastTime = 0; // Time when the last PID calculation was executed
 // Function to compute PID control signal
 float computePID(float setpoint, float pos) {
     unsigned long now = micros(); // Current time in microseconds
-    float deltaT = (now - lastTime) / 1000000.0; // Calculate deltaT in seconds. This will give you the sampling time T_s
+    float deltaT = (now - lastTime) / 1000000.0; // Calculate deltaT in seconds. 
+    // This will give you the sampling time T_s
     if (lastTime == 0) {
         deltaT = 0; // On the first call, there's no previous time, so set deltaT to 0
     }
