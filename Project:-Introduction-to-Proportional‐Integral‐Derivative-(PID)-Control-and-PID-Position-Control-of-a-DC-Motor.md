@@ -61,31 +61,42 @@ Let's now **implement a PID function** based on the above numerical form. **Comp
 
 ```cpp
 // Global variables
-float kp = // proportional gain
+float kp =  // proportional gain
 float ki = // integral gain
 float kd = // derivative gain
-// do not worry about the values of kp, ki, and kd for now
+// for now do not worry about the gain values
 float prevError = 0.0; // previous error
 float integral = 0.0; // summation of all errors "integral term"
+unsigned long lastTime = 0; // Time when the last PID calculation was executed
 
 // Function to compute PID control signal
 float computePID(float setpoint, float pos) {
-    float error = 
+    unsigned long now = micros(); // Current time in microseconds
+    float deltaT = (now - lastTime) / 1000000.0; // Calculate deltaT in seconds. This will give you the sampling time T_s
+    if (lastTime == 0) {
+        deltaT = 0; // On the first call, there's no previous time, so set deltaT to 0
+    }
+    
+    float error = // Calculate the error
 
     // Proportional term
     float proportional = 
 
-    // Integral term
-    integral += error; // note that this is equal to integral = integral + error; 
+    // Integral term, scale error accumulation with deltaT
+    integral += error * deltaT;
     float integralTerm = 
 
-    // Derivative term
-    float derivative = 
-    prevError = error; // update the previous error
+    // Derivative term, guard against division by zero
+    float derivative = 0;
+    if (deltaT > 0) {
+        derivative = kd * (error - prevError) / deltaT;
+    }
+    prevError = error; // Update the previous error
 
     // Compute control signal
     float u = 
 
+    lastTime = now; // Update the last execution time
     return u;
 }
 ``` 
