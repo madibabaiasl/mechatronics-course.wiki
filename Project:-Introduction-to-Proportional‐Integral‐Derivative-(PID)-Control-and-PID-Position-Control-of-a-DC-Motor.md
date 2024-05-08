@@ -312,7 +312,7 @@ if (pwr > 255) {
 
 - Send the **calculated power** and **direction** to the **motor** and **provide feedback through the serial monitor**. Use `setMotor` to apply the PWM and direction settings. Print the target and current positions to the serial monitor for debugging.
 
-**Note: When the position reaches near the desired position, the error becomes smaller, and thus the control command becomes smaller and thus the amount of power given to the motor through PWM decreases and the motor stops.  **
+**Note: When the position reaches near the desired position, the error becomes smaller, and thus the control command becomes smaller and thus the amount of power given to the motor through PWM decreases and the motor stops.**
 
 ***
 
