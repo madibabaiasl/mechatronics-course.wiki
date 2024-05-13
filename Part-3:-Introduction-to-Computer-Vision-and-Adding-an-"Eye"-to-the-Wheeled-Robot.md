@@ -91,12 +91,12 @@ After that, create a **folder** to store the python scripts that you are going t
 ```python
 import cv2 as cv
 
-img = cv.imread('Lena.png') # Read the image from png format to an array of 8-bit integers 
-cv.imshow('Lena', img) # Show the image in window, given the image variable that has been stored
+img = cv.imread('name.png') # Read the image from png format to an array of 8-bit integers 
+cv.imshow('name', img) # Show the image in window, given the image variable that has been stored
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
-This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had a classic image in computer vision called 'Lena.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
+This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had a classic image in computer vision called 'name.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
 
 Now in order to see the size of the `img` variable in the code above do the following: You can use the `.shape` attribute to get the dimensions of the matrix. For example for the `img` matrix: `print(img.shape)` 
 
@@ -133,9 +133,9 @@ def rescale(image, scale = 0.5):
     # Return a resized version of the image, given the new dimensions
     return cv.resize(image, dimensions, interpolation = cv.INTER_AREA)
 
-img = cv.imread('Lena.png') # Read the image from png format to an array of 8-bit integers 
-cv.imshow('Lena', img) # Show the image in window, given the image variable that has been stored
-cv.imshow('Lena_rescaled', rescale(img))
+img = cv.imread('name.png') # Read the image from png format to an array of 8-bit integers 
+cv.imshow('name', img) # Show the image in window, given the image variable that has been stored
+cv.imshow('name_rescaled', rescale(img))
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
@@ -145,38 +145,38 @@ What this code does is that it implements a rescaling function called `rescale()
 
 ### Drawing shapes and writing text
 
-In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I used a classic picture 'Lena' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. **The following code pieces will do these for you. Make sure to run the parts independently to see what each part actually does.**
+In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I used a classic picture 'name' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. **The following code pieces will do these for you. Make sure to run the parts independently to see what each part actually does.**
 
 ```python
 import cv2 as cv
 import copy
 
 # Let's read the image again
-img = cv.imread('Lena.png')
-cv.imshow('Lena', img) # Show the original image
+img = cv.imread('name.png')
+cv.imshow('name', img) # Show the original image
 
 # 1. Let's change the color for a range of pixels (a rectangle on a character's face)
 # Note: Here, I'm covering the character's face by manually selecting face pixels
 img_face_mask = copy.deepcopy(img) # Make a deep copy of the original image
 img_face_mask[200:400, 200:350] = 0,255,0 # Change a range of pixels to green value
-cv.imshow('Lena_Face_Mask', img_face_mask) # Show the image with the green face rectangular mask
+cv.imshow('name_Face_Mask', img_face_mask) # Show the image with the green face rectangular mask
 
-# 2. Let's instead draw a bounding box on Lena's face
+# 2. Let's instead draw a bounding box on name's face
 # Note: Here, we will use OpenCV's rectangle drawing utility
 image_face_bound = copy.deepcopy(img) # Make a deep copy of the original image
 cv.rectangle(image_face_bound, (200,200), (350, 400), (0,255,0), thickness=3)
         # Draw a rectangle around the character's face with a thickness of three pixels
-cv.imshow('Lena_Face_Bounded', image_face_bound) # Show the image with the bounding box
+cv.imshow('name_Face_Bounded', image_face_bound) # Show the image with the bounding box
 
 # 3. Finally, let's write some text. For example, a label for the character's face
 # Note: We use putText OpenCV API to achieve that (check the documentation)
 cv.putText(image_face_bound, 'Face', (225,225), cv.FONT_HERSHEY_TRIPLEX, 1.0, (0,255,0), 2)
-cv.imshow('Lena_Face_Bounded_Text', image_face_bound)
+cv.imshow('name_Face_Bounded_Text', image_face_bound)
   
 cv.waitKey(0)
 cv.destroyAllWindows() # Close all show windows
 ```
-In this code, we start by importing OpenCV library for Python and another library called 'copy'. The copy library will be used to obtain deep copies of a variable that could be manipulated without changing the value of the original variable. First, we start by reading and showing the original image. Next, we manipulate the **values of a range of pixels** that forms a rectangle and change them to green (change the color if your like by changing the RGB values). In this code, I again used the image of a classic model called Lena, and I manually defined the indices and dimensions of that rectangle to cover her face (**from pixel number 199 to pixel number 399 (height), and pixel number 199 to pixel number 349 (width)**). Feel free to find the proper array indices for your own image of choice. I then displayed the face-covered image. Then I decided to draw a bounding box over the same region of thickness 3 pixels, instead of covering the whole face (This is what is done automatically in face detection scripts, but here I did it manually). Finally, I used the `puText()` API to write a label on a specific region in the image included within the bounding box. The index (225,225) defines where the first letter of the text should show up. You can check the documentation of the used API's here: https://www.geeksforgeeks.org/python-opencv-cv2-rectangle-method/ and here: https://www.geeksforgeeks.org/python-opencv-cv2-puttext-method/. 
+In this code, we start by importing OpenCV library for Python and another library called 'copy'. The copy library will be used to obtain deep copies of a variable that could be manipulated without changing the value of the original variable. First, we start by reading and showing the original image. Next, we manipulate the **values of a range of pixels** that forms a rectangle and change them to green (change the color if your like by changing the RGB values). In this code, I again used the image named "name", and I manually defined the indices and dimensions of that rectangle to cover her face (**from pixel number 199 to pixel number 399 (height), and pixel number 199 to pixel number 349 (width)**). Feel free to find the proper array indices for your own image of choice. I then displayed the face-covered image. Then I decided to draw a bounding box over the same region of thickness 3 pixels, instead of covering the whole face (This is what is done automatically in face detection scripts, but here I did it manually). Finally, I used the `puText()` API to write a label on a specific region in the image included within the bounding box. The index (225,225) defines where the first letter of the text should show up. You can check the documentation of the used API's here: https://www.geeksforgeeks.org/python-opencv-cv2-rectangle-method/ and here: https://www.geeksforgeeks.org/python-opencv-cv2-puttext-method/. 
 
 ***
 
@@ -254,29 +254,29 @@ Now we need to apply all of these operations in OpenCV using one-line commands. 
 import cv2 as cv
 
 # Read in an image
-img = cv.imread('Lena.png')
-cv.imshow('Lena', img)
+img = cv.imread('name.png')
+cv.imshow('name', img)
 
 # Converting from BGR to grayscale
 gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY)
-cv.imshow('Lena_Gray', gray)
+cv.imshow('name_Gray', gray)
 
 # Blur 
 # Kernel size is 7*7, increasing size increases blurring
 blur = cv.GaussianBlur(img, (7,7), cv.BORDER_DEFAULT)
-cv.imshow('Lena_Blur', blur)
+cv.imshow('name_Blur', blur)
 
 # Edge Cascade (documentation: https://docs.opencv.org/4.x/dd/d1a/group__imgproc__feature.html#ga04723e007ed888ddf11d9ba04e2232de)
 canny = cv.Canny(blur, 125, 175)
-cv.imshow('Lena_Canny Edges', canny)
+cv.imshow('name_Canny Edges', canny)
 
 # Dilating the image (kernel size = 7*7, number of iterations = 3)
 dilated = cv.dilate(canny, (7,7), iterations=3)
-cv.imshow('Lena_Edges_Dilated', dilated)
+cv.imshow('name_Edges_Dilated', dilated)
 
 # Eroding (kernel size = 7*7, number of iterations = 3)
 eroded = cv.erode(dilated, (7,7), iterations=3)
-cv.imshow('Lena_Edges_Dilated_Eroded', eroded)
+cv.imshow('name_Edges_Dilated_Eroded', eroded)
 
 cv.waitKey(0)
 cv.destroyAllWindows() # Close all show windows
@@ -349,8 +349,8 @@ Write the following **image transformation code** to your VS code and view the o
 import cv2 as cv
 import numpy as np # This library is used for matrix operations
 
-img = cv.imread('Lena.png')
-cv.imshow('Lena ', img) # original image
+img = cv.imread('name.png')
+cv.imshow('name', img) # original image
 
 # Translation function
 def translate(img, x, y):
@@ -399,8 +399,8 @@ One of the basic operations frequently used in OpenCV is to use a **mask image**
 import cv2 as cv
 import numpy as np
 
-img = cv.imread('Lena.png')
-cv.imshow('Lena', img) # original image
+img = cv.imread('name.png')
+cv.imshow('name', img) # original image
 
 # Create a white circle in a blank image
 blank = np.zeros(img.shape[:2], dtype='uint8') # new blank image (same size as original )
@@ -409,7 +409,7 @@ circle = cv.circle(blank.copy(), (img.shape[1]//2 + 45,img.shape[0]//2), 100, 25
 
 # Use masking API to show only the character's face (using the blank image mask)
 masked = cv.bitwise_and(img,img,mask=circle)
-cv.imshow('Lena_Masked', masked)
+cv.imshow('name_Masked', masked)
 
 cv.waitKey(0)
 cv.destroyAllWindows()
@@ -445,11 +445,11 @@ This kernel calculates the Laplacian at each pixel by taking a weighted sum of i
 import cv2 as cv
 import numpy as np
 
-img = cv.imread('Lena.png')
-cv.imshow('Lena', img) # Original image
+img = cv.imread('name.png')
+cv.imshow('name', img) # Original image
 
 gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY)
-cv.imshow('Lena_Gray', gray) # Gray scale image
+cv.imshow('name_Gray', gray) # Gray scale image
 
 # Apply Gaussian blur to reduce noise
 blurred = cv.GaussianBlur(gray, (3, 3), 0)
