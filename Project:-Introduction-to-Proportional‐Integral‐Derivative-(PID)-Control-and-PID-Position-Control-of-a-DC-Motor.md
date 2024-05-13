@@ -200,7 +200,7 @@ You should have a setup similar to this:
 
 **Coding instructions:**
 
-- **Define Encoder Pins:** Declare and initialize variables for these pins that you used for the encoder (you can name them e.g., `encoderPinA` and `encoderPinB`).
+- **Define Encoder Pins:** Declare and initialize variables for these pins that you used for the encoder (you can name them e.g., `encoderPinA` and `encoderPinB`). Note that **Pins 2 and 3** are capable of handling hardware **interrupts**. These are referred to as **interrupt 0** and **interrupt 1**, respectively. Therefore, for encoder pins, you can use these pins. 
 - **Define Motor Control Pins:** Declare and initialize the pins that you used for motor PWM and direction control (you can name them e.g., PWM, dir1, dir2).
 - Set up a variable for **tracking the encoder position** (`tickCount`):
 
