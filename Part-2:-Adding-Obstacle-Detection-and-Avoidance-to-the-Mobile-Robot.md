@@ -2,6 +2,10 @@ In [part 1 of the project](https://github.com/madibabaiasl/mechatronics-course/w
 
 In this part, you will use your **knowledge of ultrasonics sensors** and the **basic motion control of the robot** to give the **obstacle detection** and **avoidance** ability to your mobile robot. We will use a **servo motor** to turn/sweep the ultrasonics sensor, so let's start by learning about servo motors first. 
 
+Some of cool implementations by students for this part:
+
+https://youtu.be/CbApaLCVATg
+
 ## Introduction to servo motors
 
 So far, we have used **brushed DC motors**, but there's a class of **commercial DC motors called servo motors** that have their own **control circuit built-in**. We are going to introduce that part now.
