@@ -84,8 +84,6 @@ While the **voltage** of the battery is **increased** by this series configurati
 
 - How does the **current draw** of a device affect the duration a battery will last, and what happens to the battery's depletion rate when the current draw is higher?
 
-- Search for AA, AAA, 9V, and Lithium-ion batteries online and find their specifications sheet. Now, read and note down their specifications, focusing specifically on their voltage and capacities (mAh or Ah).
-
 - Get one of your LEDs and try to light it up using one AAA battery. Can you do that? Why? Now take two AAA batteries and connect them in series. How about now? Read (or measure with a multimeter) the forward voltage requirement for the LED and answer based on that voltage. 
 
 - Based on what you have learned thus far, summarize **how to choose the best battery** for a specific application. What are the **two important factors** that you should consider when choosing a battery for your application?  
