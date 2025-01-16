@@ -187,7 +187,7 @@ Based on these:
 
 1. Calculate the **total power consumption** of the drone.
 2. Determine the **total energy** required for 20 minutes of flight. Express this in terms of Watt-hours. 
-3. Choose a battery that will provide the necessary energy while not exceeding the weight capacity of the drone. You may refer to a list of common battery capacities and weights online.
+3. Choose a battery that will provide the necessary energy while not exceeding the weight capacity of the drone. You may refer to a list of common battery capacities and weights online. Give justification why that battery is a suitable design choice.
 4. Calculate the **current draw** from the battery and verify if the chosen battery can safely provide this current.
 5. Include a safety margin in your calculations to ensure the drone's operational reliability.
 
