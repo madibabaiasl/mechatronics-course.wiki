@@ -196,27 +196,14 @@ Based on these:
 
 - The grading criteria are as follows:
   - an abstract summarizing what you have learned in this labsson (5 points) 
-  - each activity and questions according to respective points mentioned throughout the text (total = 85 points)
+  - each activity and question according to respective points mentioned throughout the text (total = 85 points)
   - a conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
   - references (disclose the use of AI is used) (5 points)
 
-
-- Keep it concise and to the point. 
-- If using **Google Docs**, you can have these headings and information (see the compiled PDF below for a sample):
-  - Labsson 1 Report, name
-  - An abstract (emphasize on things learned)
-  - Answers to questions (include photos)
-  - Conclusion, Challenges faced, and Solutions found
-  - References (include any reference that you have used)
-
-- If using **Latex**, here is the template to start with:
-
-Source file: 
-[template_mechatronics_report.zip](https://github.com/madibabaiasl/mechatronics-course/files/13956311/template_mechatronics_report.zip)
-
-Compiled PDF file:
-[template_mechatronics_report.pdf](https://github.com/madibabaiasl/mechatronics-course/files/13956315/template_mechatronics_report.pdf)
-
-Working with Latex is very easy (try it as a challenge). For those who want to try, what you need to do is first go to https://www.overleaf.com/ and sign up. Upload this zip file to a new project and start writing! Latex can be daunting at first but you will love it later. 
+- Some useful notes:
+  - Keep it concise and to the point.
+  - You can use any text editing software that you are comfortable with, like **Google Docs** or **Latex**. 
+  - make sure to provide photos of the activities done when needed
+  - include the labsson title and your name in the report 
 
 Good Luck!
