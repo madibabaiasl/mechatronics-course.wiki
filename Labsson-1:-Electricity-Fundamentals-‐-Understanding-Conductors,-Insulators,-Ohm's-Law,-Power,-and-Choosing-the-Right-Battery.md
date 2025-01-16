@@ -45,16 +45,16 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 
 ![voltage-current-resistor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/84d738e9-9fb8-4c66-9199-e99e0c08de2b)
 
-### Class activity: Voltage, Current, and Batteries 
-- How much is the voltage that pushes the electrons in an AA and AAA battery?
+### Class activity: Voltage, Current, and Batteries (34 points in total) 
+- How much is the voltage that pushes the electrons in an AA and AAA battery? (**2 points**)
 
-- Now get your multimeter (set it to **DC voltage** setting) and measure the voltage of both AA and AAA batteries. Are the numbers the same as your speculation? 
+- Now get your multimeter (set it to **DC voltage** setting) and measure the voltage of both AA and AAA batteries. Are the numbers the same as your speculation? (**2 points**)
 
-- AA batteries are larger than AAA batteries, so why are their voltages the same? 
+- AA batteries are larger than AAA batteries, so why are their voltages the same? (**3 points**)
 
-- Consider the human body's resistance to be $`10,000 \Omega`$, what is the current resulting from touching the ends of the AA or AAA battery? 
+- Consider the human body's resistance to be $`10,000 \Omega`$, what is the current resulting from touching the ends of the AA or AAA battery? (**3 points**) 
 
-- The human body can typically feel an electric current above 1 mA, and pain is felt at currents above 5 mA. However, the current needed for serious harm is much higher and usually requires voltages far above what standard batteries can provide. Based on this, discuss why it’s safe to touch the ends of the battery with your fingers.
+- The human body can typically feel an electric current above 1 mA, and pain is felt at currents above 5 mA. However, the current needed for serious harm is much higher and usually requires voltages far above what standard batteries can provide. Based on this, discuss why it’s safe to touch the ends of the battery with your fingers. (**3 points**)
 
 - 9 v batteries in your kits typically comprise six individual 1.5V cells connected in series. These cells are often similar to the AAAA size, smaller than AAA, and are enclosed within the 9V battery's casing. By connecting these cells **in series**, their individual voltages add up, resulting in a total output of 9 volts. 
 
@@ -65,11 +65,11 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 </p>
 </figure>
 
-While the **voltage** of the battery is **increased** by this series configuration, the **capacity** (the amount of charge the battery can store) remains **the same** as that of an individual cell. Hence, 9V batteries typically have a **lower capacity** than AA or AAA batteries. By this explanation, what application do you think $`9V`$ batteries are suitable for?  
+While the **voltage** of the battery is **increased** by this series configuration, the **capacity** (the amount of charge the battery can store) remains **the same** as that of an individual cell. Hence, 9V batteries typically have a **lower capacity** than AA or AAA batteries. By this explanation, what application do you think $`9V`$ batteries are suitable for? (**3 points**)  
 
-- A car battery is a 12 V battery (which is not a high voltage) but why **short-circuiting** the poles of the car battery can be **dangerous**? What do you conclude?
+- A car battery is a 12 V battery (which is not a high voltage) but why **short-circuiting** the poles of the car battery can be **dangerous**? What do you conclude? (**3 points**)
 
-- Another battery type commonly used is **Lithium-ion** batteries. Lithium-ion batteries typically have a **higher voltage per cell** compared to alkaline batteries. A single lithium-ion cell has a nominal voltage of about 3.7 volts. They can store more energy for their size or weight than most other types of batteries. Based on this information, where do you think they are most suitable to be used? Why are AA and AAA batteries not suitable for these applications? 
+- Another battery type commonly used is **Lithium-ion** batteries. Lithium-ion batteries typically have a **higher voltage per cell** compared to alkaline batteries. A single lithium-ion cell has a nominal voltage of about 3.7 volts. They can store more energy for their size or weight than most other types of batteries. Based on this information, where do you think they are most suitable to be used? Why are AA and AAA batteries not suitable for these applications? (**3 points**)
 
 <figure>
 <p align="center">
@@ -80,13 +80,13 @@ While the **voltage** of the battery is **increased** by this series configurati
 
 **Important safety tip:** Lithium-ion batteries should be charged correctly because improper charging can lead to various safety risks, including overheating, battery damage, and in extreme cases, fires or explosions. It's crucial to use the correct charger and follow the manufacturer's guidelines for charging lithium-ion batteries. Overcharging or using an incompatible charger can cause the battery to become unstable, potentially leading to thermal runaway where the battery overheats and can violently release its stored energy. Additionally, always charge lithium-ion batteries in a safe area away from flammable materials and regularly check for signs of damage or unusual behavior.
 
-- Compare the **capacity (mAh)** of alkaline batteries (AA and AAA) and Lithium-ion batteries. What does a capacity of 1200 mAh mean?  
+- Compare the **capacity (mAh)** of alkaline batteries (AA and AAA) and Lithium-ion batteries. What does a capacity of 1200 mAh mean? (**3 points**) 
 
-- How does the **current draw** of a device affect the duration a battery will last, and what happens to the battery's depletion rate when the current draw is higher?
+- How does the **current draw** of a device affect the duration a battery will last, and what happens to the battery's depletion rate when the current draw is higher? (**3 points**)
 
-- Get one of your LEDs and try to light it up using one AAA battery. Can you do that? Why? Now take two AAA batteries and connect them in series. How about now? Read (or measure with a multimeter) the forward voltage requirement for the LED and answer based on that voltage. 
+- Get one of your LEDs and try to light it up using one AAA battery. Can you do that? Why? Now take two AAA batteries and connect them in series. How about now? Read (or measure with a multimeter) the forward voltage requirement for the LED and answer based on that voltage. (**3 points**) 
 
-- Based on what you have learned thus far, summarize **how to choose the best battery** for a specific application. What are the **two important factors** that you should consider when choosing a battery for your application?  
+- Based on what you have learned thus far, summarize **how to choose the best battery** for a specific application. What are the **two important factors** that you should consider when choosing a battery for your application? (**3 points**) 
 
 **Important Safety Information for Batteries:** Store batteries in a secure location, ensuring that there are no exposed wires or metal objects that could accidentally short-circuit the battery poles. This can potentially cause a fire.
 
