@@ -194,6 +194,12 @@ Based on these:
 
 ## Instructions for the Labsson 1 Report
 
+The grading criteria are as follows:
+- an abstract summarizing what you have learned in this labsson 
+- each activity and questions according to respective points mentioned throughout the text 
+- a conclusion paragraph that talks about what challenges you had and how you solved those 
+- references (disclose the use of AI is used)
+
 - Keep it concise and to the point. 
 - If using **Google Docs**, you can have these headings and information (see the compiled PDF below for a sample):
   - Labsson 1 Report, name
