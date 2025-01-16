@@ -10,7 +10,7 @@ Note here that there is no such thing as a **perfect non-conductor** of electric
 
 What about **water**? Is water a conductor or an insulator? 
 
-### Class Activity: Conductivity of Water and Saltwater
+### Class Activity: Conductivity of Water and Saltwater (all points: 17, summary of what is done: 5 points)
 
 **Materials needed:** 
 - Safety goggles
@@ -26,10 +26,10 @@ What about **water**? Is water a conductor or an insulator?
 
 **Now measure Conductivity:**
 - Set the digital multimeter to measure resistance.
-- Record the resistance for distilled water.
-- Repeat the same process with the saltwater solution.
+- Record the resistance for distilled water (4 points).
+- Repeat the same process with the saltwater solution (4 points).
 
-What is the difference between pure water resistance and saltwater resistance? What do you conclude? 
+What is the difference between pure water resistance and saltwater resistance? What do you conclude? (4 points) 
 
 ## Voltage, Current, Resistance, Ohm's law, and Power
 
