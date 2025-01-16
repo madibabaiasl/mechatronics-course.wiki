@@ -26,8 +26,8 @@ What about **water**? Is water a conductor or an insulator?
 
 **Now measure Conductivity:**
 - Set the digital multimeter to measure resistance.
-- Record the resistance for distilled water (4 points).
-- Repeat the same process with the saltwater solution (4 points).
+- Record the resistance for distilled water (**4 points**).
+- Repeat the same process with the saltwater solution (**4 points**).
 
 What is the difference between pure water resistance and saltwater resistance? What do you conclude? (4 points) 
 
