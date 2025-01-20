@@ -18,7 +18,7 @@ Before we dive into the details, let's do a quick activity to study the effect o
 - First go to https://www.tinkercad.com/ and sign up and open up circuit simulation. 
 - Design a very simple circuit using a **breadboard**, a **fixed resistor**, a red **LED**, and a **power supply**. The electrical current should go **through the resistor**, then **through the LED**, and finally go back to the power supply. For now, take the value of the resistor to be $`1K\Omega`$ and the power supply should **supply 5 V** to the circuit. Notice the light of the LED. **Calculate the current** by hand using **Ohm's law** (**suppose that the red LED drops 1.89 V**) and **verify** it with the current that the power supply shows. 
 
-**Start of the note about breadboards:** 
+**Start of the note about breadboards** 
 
 For most breadboards, the layout and connection points are standardized to facilitate easy assembly and modification of circuits. The central area of the breadboard consists of **rows of holes**, divided into two sections by a central notch. Each row is typically a series of five connected holes, isolated from adjacent rows. These are called **terminal strips** and the connections are like this:
 
@@ -30,7 +30,7 @@ On either side of the terminal strips are usually one or two columns of holes, r
 
 ![bus strip connections breadboard](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/2a1af158-ab42-4931-85df-9cf18ac3d8c6)
 
-**End of the note about breadboards:** 
+**End of the note about breadboards** 
 
 - Now **change the resistor** to $`10K\Omega`$ and notice the difference in LED's light. Calculate the current and compare it to the one shown on the power supply. What do you conclude? 
 
