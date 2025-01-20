@@ -128,7 +128,7 @@ Note that a **schematic drawing** for a **fixed resistor** is as follows:
 </p>
 </figure>
 
-**Class activity:** Calculate the **resistance value** of some of the resistors in your kit using the **color code chart** and **verify** that using your **multimeter**. 
+<!--**Class activity:** Calculate the **resistance value** of some of the resistors in your kit using the **color code chart** and **verify** that using your **multimeter**.--> 
 
 ## Series and Parallel Resistors
 
