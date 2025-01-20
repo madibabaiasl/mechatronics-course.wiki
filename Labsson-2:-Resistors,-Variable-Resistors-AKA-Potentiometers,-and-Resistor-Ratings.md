@@ -193,7 +193,10 @@ The **total current** entering the parallel combination (total current drawn) is
 
 **Class Activity: Parallel resistors**
 
-- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in parallel in Tinkercad and read the resulting resistance using a multimeter (show this by calculation as well). Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.
+- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in parallel in Tinkercad and read the resulting resistance using a multimeter (show this by calculation as well). 
+
+<!---Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.---> 
+
 - Connect the resistors to a power supply of 5 V and **calculate and verify (using multimeter)** the **current** passing through the **combination** of two resistors. Now calculate and verify using multimeter the current passing through **each** resistor. What do you observe? 
 
 **Note about measuring the current using the multimeter**
