@@ -217,9 +217,9 @@ To measure the current, you need to **connect the multimeter in series with the 
 
 Resistors come with various ratings that determine their suitability for different applications. Here are the primary ratings to consider:
 
-1. **Resistance Value and Tolerance:** As we saw this at the start of this Labsson, the resistance value is measured in ohms ($`\Omega`$), and it indicates the **amount of resistance** a resistor provides to the **flow of current**, and the **tolerance** is expressed as a **percentage** (e.g., ±1%, ±5%) which indicates how much the actual resistance can **vary** from the stated value. A **smaller tolerance** means more **precision**.
+1. **Resistance Value and Tolerance.** As we saw this at the start of this Labsson, the resistance value is measured in ohms ($`\Omega`$), and it indicates the **amount of resistance** a resistor provides to the **flow of current**, and the **tolerance** is expressed as a **percentage** (e.g., ±1%, ±5%) which indicates how much the actual resistance can **vary** from the stated value. A **smaller tolerance** means more **precision**.
 
-2. **Power Rating:** Measured in watts (W), it specifies the **maximum power** the resistor can **dissipate without damage**. Common values are 1/8W, 1/4W, 1/2W, 1W, etc. Using a resistor with an **insufficient power rating** can lead to **overheating** and **failure**. Resistors directly convert the **power** they drop into **heat** so they need to be big enough to dissipate the heat without burning up. 1/4W resistors are the most common resistors and the resistors in our kit are of this type. 
+2. **Power Rating.** Measured in watts (W), it specifies the **maximum power** the resistor can **dissipate without damage**. Common values are 1/8W, 1/4W, 1/2W, 1W, etc. Using a resistor with an **insufficient power rating** can lead to **overheating** and **failure**. Resistors directly convert the **power** they drop into **heat** so they need to be big enough to dissipate the heat without burning up. 1/4W resistors are the most common resistors and the resistors in our kit are of this type. 
 
 **Example:** Suppose we have a 10 ohm resistor and we run 200 mA through it. 
 
