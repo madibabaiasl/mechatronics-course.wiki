@@ -203,9 +203,9 @@ The **total current** entering the parallel combination (total current drawn) is
 
 To measure the current, you need to **connect the multimeter in series with the circuit component**. This means you have to **open the circuit** and insert the multimeter such that the **current flows through the multimeter**.
 
-**Important Notes:** 
+**Important Notes for Real Multimeters:** 
 
-- For a real multimeter, be aware of the **current rating of the circuit** and **ensure** your multimeter can handle it. **Exceeding the current rating of the multimeter can lead to blowing a fuse or damaging the multimeter**. If unsure about the current, start with the **highest current setting** and **then move to lower settings** as needed.
+- Be aware of the **current rating of the circuit** and **ensure** your multimeter can handle it. **Exceeding the current rating of the multimeter can lead to blowing a fuse or damaging the multimeter**. If unsure about the current, start with the **highest current setting** and **then move to lower settings** as needed.
 - **Never try to measure current directly across a power source like a battery or a power supply**; this **will create a direct short** and could damage the multimeter or cause injury.
 -  Always **turn off the multimeter** after use to **conserve battery life** and prevent accidental damage to the multimeter or the circuit you're testing. 
 
