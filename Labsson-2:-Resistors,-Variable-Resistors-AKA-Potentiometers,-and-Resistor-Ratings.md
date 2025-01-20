@@ -68,8 +68,8 @@ Here's a guide to understanding the **color coding system** for 3, 4, and 5 band
 
 These are the **simplest** type, typically found in **older or less precise** applications. To read their value follow these steps:
 
-- The **first Two Bands** indicate the **first two digits of the resistance** value.
-- The **third Band** (Multiplier) indicates the **power of 10** which is the number that the two digits should be multiplied.
+- The **first two bands** indicate the **first two digits of the resistance** value.
+- The **third band** (multiplier) indicates the **power of 10** which is the number that the two digits should be multiplied.
 - They have **±20% tolerance**
 
 **Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance. 
@@ -86,8 +86,8 @@ These are the **simplest** type, typically found in **older or less precise** ap
 These are **more common** and include a **tolerance band**. To read their value, you can follow the following steps:
 
 - The **first two bands** represent the **first two digits** of the resistance value.
-- The **third band** (Multiplier) functions the same as in 3-band resistors.
-- The **fourth band** (Tolerance) indicates the **tolerance** of the resistor, which is the range within which the actual resistance value may vary. **Gold (±5%)** and **Silver (±10%)** are common tolerance colors.
+- The **third band** (multiplier) functions the same as in 3-band resistors.
+- The **fourth band** (tolerance) indicates the **tolerance** of the resistor, which is the range within which the actual resistance value may vary. **Gold (±5%)** and **Silver (±10%)** are common tolerance colors.
 
 **Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance. 
 
@@ -103,8 +103,8 @@ These are **more common** and include a **tolerance band**. To read their value,
 These offer **higher precision** with an additional digit for resistance value. This is how you can read their values:
 
 - The **first three bands** indicate the first **three digits** of the resistance value.
-- The **fourth band** (Multiplier) functions like the third band in 3 and 4-band resistors.
-- The **fifth band** (Tolerance) is the same as the fourth band in 4-band resistors, providing the **tolerance** value. The tolerance band here **can be any of the eligible colors** and **not just gold or silver**. For example, if the fifth band is brown, then the actual resistance is within ±1% of the value. You can extract the tolerance value for different colors from the color code chart below:
+- The **fourth band** (multiplier) functions like the third band in 3 and 4-band resistors.
+- The **fifth band** (tolerance) is the same as the fourth band in 4-band resistors, providing the **tolerance** value. The tolerance band here **can be any of the eligible colors** and **not just gold or silver**. For example, if the fifth band is brown, then the actual resistance is within ±1% of the value. You can extract the tolerance value for different colors from the color code chart below:
 
 https://www.codrey.com/tools/resistor-color-code-calculator/ 
 
