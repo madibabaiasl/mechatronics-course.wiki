@@ -51,7 +51,7 @@ Pencil lead, being made of **graphite**, a form of carbon, is an excellent mater
 
 **Carbon** is also used in the structure of **variable resistors** known as **potentiometers**. 
 
-- Get your pencil and create a **strip of carbon** with pencil lead drawn back and forth. This will create a resistive path using the graphite from the pencil, which acts as a form of variable resistor.
+- Get your pencil and create a **strip of carbon** with pencil lead drawn back and forth. This will create a resistive path using the graphite from the pencil, which acts as a form of variable resistor (**points**).
 - Now get your **multimeter** and put it in the **Ohm setting**. **Measure the resistance** of this strip **at different points** along it. What is your observation?
 
 As we saw in the warm-up activities above, a **resistor** is an essential component in an electrical circuit that **restricts the flow of electricity**, thereby **controlling** and managing the **current**. This ability to modulate current is crucial for **protecting** **sensitive components** like LEDs and ensuring the circuit functions as intended. With this understanding, we can now delve deeper into the specifics of resistors, their types, applications, and selection criteria in this lesson. 
