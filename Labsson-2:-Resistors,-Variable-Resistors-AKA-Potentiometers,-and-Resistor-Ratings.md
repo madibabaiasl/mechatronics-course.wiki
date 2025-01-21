@@ -358,8 +358,16 @@ Note that in practice, we also use **another fixed resistor** to protect the LED
 
 ## Guidelines for the lab report
 
-The guidelines and report format is pretty much like the previous lab report. 
+## Instructions for the Labsson 1 Report
 
-Good luck!
+- The grading criteria are as follows:
+  - an abstract summarizing what you have learned in this labsson (5 points) 
+  - each activity and question according to respective points mentioned throughout the text (total = 85 points)
+  - a conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
+  - references (disclose the use of AI is used) (5 points)
 
- 
+- Some useful notes:
+  - Keep it concise and to the point.
+  - You can use any text editing software that you are comfortable with, like **Google Docs** or **Latex**. 
+  - make sure to provide photos of the activities done when needed
+  - include the labsson title and your name in the report 
