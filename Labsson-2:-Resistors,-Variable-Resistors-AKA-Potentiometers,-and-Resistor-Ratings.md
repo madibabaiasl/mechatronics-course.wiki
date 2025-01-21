@@ -170,7 +170,7 @@ Consider the following circuit:
 </p>
 </figure>
 
-The power source supplies 15 v but we want the **max voltage going to the computer** to be 3.3 v. This means we should drop 3.3 v across the second resistor and consequently 11.7 v across the first resistor. Suppose we choose a nice **high resistor** (10k) for the second resistor. Based on these information, **design** the value of the **first resistor** so that you can supply 3.3 v to the computer. 
+The power source supplies 15 v but we want the **max voltage going to the computer** to be 3.3 v. This means we should drop 3.3 v across the second resistor and consequently 11.7 v across the first resistor. Suppose we choose a nice **high resistor** (10k) for the second resistor. Based on these information, **design** the value of the **first resistor** so that you can supply 3.3 v to the computer (**points**). 
 
 **Note:** This circuit is called a **voltage divider** where we divided the incoming voltage into usable pieces. 
 
