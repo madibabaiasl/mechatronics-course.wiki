@@ -265,7 +265,7 @@ The power supply works by first **stepping down** the input AC voltage to a lowe
 </p>
 </figure>
 
-The power supply that we have can operate on either **110V or 220V input voltages** that caters to different regional power standards (**please pay attention that before using it choose the proper standard** - choosing 220 here in the US can damage your power supply but not choosing 110 in Europe where the standard is 220 V). It has an adjustable **output voltage range** of 0-48 V DC that is suitable for loads requiring voltage in this range. The **current specification** is at maximum 10 A. It's important to note that the **current output** is **dependent** on the **load (device)** and is **not adjustable**. This maximum current specification is suitable for devices needing up to 10A.
+The power supply that we have can operate on either **110V or 220V input voltages** that cater to different regional power standards (**please pay attention that before using it choose the proper standard** - choosing 220 here in the US can damage your power supply but not choosing 110 in Europe where the standard is 220 V). It has an adjustable **output voltage range** of 0-48 V DC that is suitable for loads requiring voltage in this range. The **current specification** is at maximum 10 A. It's important to note that the **current output** is **dependent** on the **load (device)** and is **not adjustable**. This maximum current specification is suitable for devices needing up to 10A.
 
 <figure>
 <p align="center">
