@@ -255,7 +255,7 @@ Choose a resistor from the list below and read and explain its ratings:
 
 https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
-## Note on power supplies and how to choose them
+## Note on power supplies and how to choose them (Summary: 2 points)
 
 The power supply works by first **stepping down** the input AC voltage to a lower level suitable for the system using a **transformer**. After this, the rectifier **converts alternating current (AC) to direct current (DC)**. It typically employs **diodes** to allow current to pass in **one direction** only, turning AC into pulsating DC. After rectification, the pulsating DC is still **not smooth**. A **filter capacitor** is used to **smooth** out these pulses to produce a more **stable DC output**. After this, a **voltage regulator** ensures a **stable** and consistent output. The regulator **adjusts** the voltage to **the desired level** and maintains it. This **compensates for fluctuations** in **input voltage** or **changes in load**. 
 
