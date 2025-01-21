@@ -289,7 +289,7 @@ So, with the above explanation about our current power supply, we can see the im
 - Ensure the power supply can provide the **correct voltage levels required by your components** (motors, sensors, microcontrollers, etc.).
 - Choose a power supply that can **handle** the **maximum current draw of your system**. Consider the **peak current requirements**, not just the average, to avoid **overloading** the power supply.
 
-## Variable Resistors (Potentiometers or Pots)
+## Variable Resistors (Potentiometers or Pots) (All points: , Summary: 2 points, Each question according to the below points)
 
 Variable resistors are components whose resistance can be adjusted within a **certain range**. You built one yourself in the warm-up activity. The most common type is the **potentiometer**, often referred to simply as a "pot." Potentiometers find applications in controlling electrical devices where **adjustments** of **current** or **voltage** are needed.
 
