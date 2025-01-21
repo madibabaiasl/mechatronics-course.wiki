@@ -356,9 +356,7 @@ Note that in practice, we also use **another fixed resistor** to protect the LED
 
 - Replace the pot with your handmade variable resistor, and see if it also works. 
 
-## Guidelines for the lab report
-
-## Instructions for the Labsson 1 Report
+## Instructions for the Labsson 2 Report
 
 - The grading criteria are as follows:
   - an abstract summarizing what you have learned in this labsson (5 points) 
