@@ -38,7 +38,7 @@ On either side of the terminal strips are usually one or two columns of holes, r
 
 **Make sure to take screenshots/photos and write notes as they will be helpful for writing the lab report.**
 
-## Warm-Up Activity #2: Make your own variable resistor using pencil lead
+## Warm-Up Activity #2: Make your own variable resistor using pencil lead (All points: , Summary: 2 points, Each question according to the below points)
 
 Pencil lead, being made of **graphite**, a form of carbon, is an excellent material to create a makeshift resistor. Actually, **carbon** is the material that most resistors that we are familiar with are made of. A typical fixed resistor can be seen in the following figure:
 
