@@ -72,7 +72,7 @@ These are the **simplest** type, typically found in **older or less precise** ap
 - The **third band** (multiplier) indicates the **power of 10** which is the number that the two digits should be multiplied.
 - They have **±20% tolerance**
 
-**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance. 
+**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**points**). 
 
 <figure>
 <p align="center">
