@@ -34,7 +34,7 @@ On either side of the terminal strips are usually one or two columns of holes, r
 
 - Now **change the resistor** to $`10K\Omega`$ and notice the difference in LED's light. Calculate the current and compare it to the one shown on the power supply. What do you conclude? Note: This time, the LED will drop about 1.77 V (**points**). 
 
-- Play around with different values of the resistor. What happens when the value of the resistor is too low say $`1\Omega`$ (**points**)? 
+- Play around with different values of the resistor. What happens when the value of the resistor is too low say $`1\Omega`$? With a multimeter, measure how much voltage will be dropped on the diode this time? (**points**)  
 
 **Make sure to take screenshots/photos and write notes as they will be helpful for writing the lab report.**
 
