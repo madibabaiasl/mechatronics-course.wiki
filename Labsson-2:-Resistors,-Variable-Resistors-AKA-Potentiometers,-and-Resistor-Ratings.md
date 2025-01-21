@@ -337,7 +337,7 @@ The wiring digram for a Pot can be depicted as the figure below:
 
 **Class activity: Exploring Potentiometer Behavior**
 
-- Get a known potentiometer and first measure the resistance between the outer terminals. How much is it and why?
+- Get a known potentiometer and first measure the resistance between the outer terminals. How much is it and why (**points**)?
 - Put the wiper in the middle terminal and measure the resistance between the middle terminal and each terminal. How much is it and why?
 - Now turn the wiper half way and measure the resistance between the middle terminal and each of the outer terminals. How much is it and why? 
 
