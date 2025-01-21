@@ -56,7 +56,7 @@ Pencil lead, being made of **graphite**, a form of carbon, is an excellent mater
 
 As we saw in the warm-up activities above, a **resistor** is an essential component in an electrical circuit that **restricts the flow of electricity**, thereby **controlling** and managing the **current**. This ability to modulate current is crucial for **protecting** **sensitive components** like LEDs and ensuring the circuit functions as intended. With this understanding, we can now delve deeper into the specifics of resistors, their types, applications, and selection criteria in this lesson. 
 
-## Understanding Fixed Resistor Color Codes: 3, 4, and 5 Band Resistors
+## Understanding Fixed Resistor Color Codes: 3, 4, and 5 Band Resistors (All points: , Summary: 2 points, Each question according to the below points)
 
 **Fixed resistors** are marked with **colored bands** that indicate their **resistance value** and **tolerance**. The color codes can be extracted from the **Color Code Chart** below: 
 
