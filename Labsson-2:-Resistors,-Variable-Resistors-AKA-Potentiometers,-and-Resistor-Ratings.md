@@ -110,7 +110,7 @@ https://www.codrey.com/tools/resistor-color-code-calculator/
 
 In 5-Band Resistors, you maybe confused about which end to read the value because the **5th band can be any color**. There is no straightforward way to solve this but you can look at the manufacturer's information or even better **measure it using your multimeter**. 
 
-**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance. 
+**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**points**). 
 
 <figure>
 <p align="center">
