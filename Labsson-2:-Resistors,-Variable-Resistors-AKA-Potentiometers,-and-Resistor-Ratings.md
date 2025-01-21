@@ -89,7 +89,7 @@ These are **more common** and include a **tolerance band**. To read their value,
 - The **third band** (multiplier) functions the same as in 3-band resistors.
 - The **fourth band** (tolerance) indicates the **tolerance** of the resistor, which is the range within which the actual resistance value may vary. **Gold (±5%)** and **Silver (±10%)** are common tolerance colors.
 
-**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance. 
+**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**points**). 
 
 <figure>
 <p align="center">
