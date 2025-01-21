@@ -340,7 +340,7 @@ The wiring digram for a Pot can be depicted as the figure below:
 - Get a known potentiometer and first measure the resistance between the outer terminals. How much is it and why (**points**)?
 - Now turn the wiper half way and measure the resistance between the middle terminal and each of the outer terminals. How much is it and why (**points**)? 
 
-**Class activity: Control the brightness of an LED using a pot**
+**Class activity: Control the brightness of an LED using a pot (points)**
 
 - Use an LED, a 1kΩ potentiometer, a power supply (set it to 4 V), and connecting wires to make an LED dimmer. Connect the potentiometer in series with an LED. Apply 4 V voltage to the circuit. Adjust the potentiometer and observe the change in LED brightness. Here is the schematics of the circuit:
 
