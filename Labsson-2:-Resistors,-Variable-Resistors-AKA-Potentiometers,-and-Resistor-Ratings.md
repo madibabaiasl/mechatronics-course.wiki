@@ -153,11 +153,11 @@ The **voltage drop** across each resistor in series is different and **depends o
 
 **Class Activity: Series resistors**
 
-- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in series in Tinkercad and read the resulting resistance using a multimeter. 
+- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in series in Tinkercad and read the resulting resistance using a multimeter (**points**). 
 
 <!--Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.--> 
  
-- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe?
+- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe? Make sure to prove mathematically what you see on the multimeter (**points**).
 
 **Class Activity: Voltage Divider**
 
