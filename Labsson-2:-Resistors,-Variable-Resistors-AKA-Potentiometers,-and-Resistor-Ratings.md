@@ -32,7 +32,7 @@ On either side of the terminal strips are usually one or two columns of holes, r
 
 **End of the note about breadboards** 
 
-- Now **change the resistor** to $`10K\Omega`$ and notice the difference in LED's light. Calculate the current and compare it to the one shown on the power supply. What do you conclude (**points**)? Note: This time, the LED will drop about 1.77 V. 
+- Now **change the resistor** to $`10K\Omega`$ and notice the difference in LED's light. Calculate the current and compare it to the one shown on the power supply. What do you conclude? Note: This time, the LED will drop about 1.77 V (**points**). 
 
 - Play around with different values of the resistor. What happens when the value of the resistor is too low say $`1\Omega`$? 
 
