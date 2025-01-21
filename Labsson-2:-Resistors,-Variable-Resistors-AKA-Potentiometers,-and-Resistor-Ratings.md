@@ -359,8 +359,7 @@ Note that in practice, we also use **another fixed resistor** to protect the LED
 ## Instructions for the Labsson 2 Report
 
 - The grading criteria are as follows:
-  - an abstract summarizing what you have learned in this labsson (5 points) 
-  - each activity and question according to respective points mentioned throughout the text (total = 85 points)
+  - each activity and question according to respective points mentioned throughout the text (total = 90 points)
   - a conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
   - references (disclose the use of AI is used) (5 points)
 
