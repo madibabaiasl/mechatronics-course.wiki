@@ -251,7 +251,7 @@ Note: The **wattage rating** of a resistor determines its **size**; **higher wat
 
 **Class Activity: Finding resistor ratings**
 
-Choose a resistor from the list below and read and understand its ratings:
+Choose a resistor from the list below and read and explain its ratings:
 
 https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
