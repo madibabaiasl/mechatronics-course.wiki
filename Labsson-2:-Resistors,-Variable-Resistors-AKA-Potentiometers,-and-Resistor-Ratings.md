@@ -130,7 +130,7 @@ Note that a **schematic drawing** for a **fixed resistor** is as follows:
 
 <!--**Class activity:** Calculate the **resistance value** of some of the resistors in your kit using the **color code chart** and **verify** that using your **multimeter**.--> 
 
-## Series and Parallel Resistors
+## Series and Parallel Resistors (All points: , Summary: 2 points, Each question according to the below points)
 
 Resistors can be connected in a circuit in two ways: in **series** or in **parallel**. Each configuration has its own characteristics and rules for calculating the total resistance.
 
