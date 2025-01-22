@@ -11,12 +11,12 @@ Understanding **resistors** and their **variable** counterparts is crucial in de
 - The role of **variable resistors** and how they differ from their fixed counterparts.
 - The crucial factors to consider when **selecting resistors** for different applications.
 ;
-## Warm-Up Activity #1: The Effect of Resistance on the Flow of Electricity (All points: , Summary: 2 points, Each question according to the below points)
+## Warm-Up Activity #1: The Effect of Resistance on the Flow of Electricity (All points: 16, Summary: 2 points, Each question according to the below points)
 
 Before we dive into the details, let's do a quick activity to study the effect of resistors on the flow of electricity (current) in a simple circuit. 
 
 - First go to https://www.tinkercad.com/ and sign up and open up circuit simulation. 
-- Design a very simple circuit using a **breadboard**, a **fixed resistor**, a red **LED**, and a **power supply**. The electrical current should go **through the resistor**, then **through the LED**, and finally go back to the power supply. For now, take the value of the resistor to be $`1K\Omega`$ and the power supply should **supply 5 V** to the circuit. Notice the light of the LED (**points**). **Calculate the current** by hand using **Ohm's law** (**suppose that the red LED drops 1.89 V**) and **verify** it with the current that the power supply shows (**points**). 
+- Design a very simple circuit using a **breadboard**, a **fixed resistor**, a red **LED**, and a **power supply** (**3.5 points**). The electrical current should go **through the resistor**, then **through the LED**, and finally go back to the power supply. For now, take the value of the resistor to be $`1K\Omega`$ and the power supply should **supply 5 V** to the circuit. Notice the light of the LED. **Calculate the current** by hand using **Ohm's law** (**suppose that the red LED drops 1.89 V**) and **verify** it with the current that the power supply shows (**3.5 points**). 
 
 **Start of the note about breadboards** 
 
@@ -32,13 +32,13 @@ On either side of the terminal strips are usually one or two columns of holes, r
 
 **End of the note about breadboards** 
 
-- Now **change the resistor** to $`10K\Omega`$ and notice the difference in LED's light. Calculate the current and compare it to the one shown on the power supply. What do you conclude? Note: This time, the LED will drop about 1.77 V (**points**). 
+- Now **change the resistor** to $`10K\Omega`$ and notice the difference in LED's light. Calculate the current and compare it to the one shown on the power supply. What do you conclude? Note: This time, the LED will drop about 1.77 V (**3.5 points**). 
 
-- Play around with different values of the resistor. What happens when the value of the resistor is too low say $`1\Omega`$? With a multimeter, measure how much voltage will be dropped on the diode this time? (**points**)  
+- Play around with different values of the resistor. What happens when the value of the resistor is too low say $`1\Omega`$? With a multimeter, measure how much voltage will be dropped on the diode this time? (**3.5 points**)  
 
 **Make sure to take screenshots/photos and write notes as they will be helpful for writing the lab report.**
 
-## Warm-Up Activity #2: Make your own variable resistor using pencil lead (All points: , Summary: 2 points, Each question according to the below points)
+## Warm-Up Activity #2: Make your own variable resistor using pencil lead (All points: 9, Summary: 2 points, Each question according to the below points)
 
 Pencil lead, being made of **graphite**, a form of carbon, is an excellent material to create a makeshift resistor. Actually, **carbon** is the material that most resistors that we are familiar with are made of. A typical fixed resistor can be seen in the following figure:
 
@@ -51,12 +51,12 @@ Pencil lead, being made of **graphite**, a form of carbon, is an excellent mater
 
 **Carbon** is also used in the structure of **variable resistors** known as **potentiometers**. 
 
-- Get your pencil and create a **strip of carbon** with pencil lead drawn back and forth. This will create a resistive path using the graphite from the pencil, which acts as a form of variable resistor (**points**).
-- Now get your **multimeter** and put it in the **Ohm setting**. **Measure the resistance** of this strip **at different points** along it. What is your observation (**points**)?
+- Get your pencil and create a **strip of carbon** with pencil lead drawn back and forth. This will create a resistive path using the graphite from the pencil, which acts as a form of variable resistor (**3.5 points**).
+- Now get your **multimeter** and put it in the **Ohm setting**. **Measure the resistance** of this strip **at different points** along it. What is your observation (**3.5 points**)?
 
 As we saw in the warm-up activities above, a **resistor** is an essential component in an electrical circuit that **restricts the flow of electricity**, thereby **controlling** and managing the **current**. This ability to modulate current is crucial for **protecting** **sensitive components** like LEDs and ensuring the circuit functions as intended. With this understanding, we can now delve deeper into the specifics of resistors, their types, applications, and selection criteria in this lesson. 
 
-## Understanding Fixed Resistor Color Codes: 3, 4, and 5 Band Resistors (All points: , Summary: 2 points, Each question according to the below points)
+## Understanding Fixed Resistor Color Codes: 3, 4, and 5 Band Resistors (All points: 12.5, Summary: 2 points, Each question according to the below points)
 
 **Fixed resistors** are marked with **colored bands** that indicate their **resistance value** and **tolerance**. The color codes can be extracted from the **Color Code Chart** below: 
 
@@ -72,7 +72,7 @@ These are the **simplest** type, typically found in **older or less precise** ap
 - The **third band** (multiplier) indicates the **power of 10** which is the number that the two digits should be multiplied.
 - They have **±20% tolerance**
 
-**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**points**). 
+**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**3.5 points**). 
 
 <figure>
 <p align="center">
@@ -89,7 +89,7 @@ These are **more common** and include a **tolerance band**. To read their value,
 - The **third band** (multiplier) functions the same as in 3-band resistors.
 - The **fourth band** (tolerance) indicates the **tolerance** of the resistor, which is the range within which the actual resistance value may vary. **Gold (±5%)** and **Silver (±10%)** are common tolerance colors.
 
-**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**points**). 
+**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**3.5 points**). 
 
 <figure>
 <p align="center">
@@ -110,7 +110,7 @@ https://www.codrey.com/tools/resistor-color-code-calculator/
 
 In 5-Band Resistors, you maybe confused about which end to read the value because the **5th band can be any color**. There is no straightforward way to solve this but you can look at the manufacturer's information or even better **measure it using your multimeter**. 
 
-**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**points**). 
+**Class Activity:** Find the resistance value of the following resistor. Express this value as a range based on the resistor's tolerance (**3.5 points**). 
 
 <figure>
 <p align="center">
@@ -130,7 +130,7 @@ Note that a **schematic drawing** for a **fixed resistor** is as follows:
 
 <!--**Class activity:** Calculate the **resistance value** of some of the resistors in your kit using the **color code chart** and **verify** that using your **multimeter**.--> 
 
-## Series and Parallel Resistors (All points: , Summary: 2 points, Each question according to the below points)
+## Series and Parallel Resistors (All points: 28, Summary: 2 points, Each question according to the below points)
 
 Resistors can be connected in a circuit in two ways: in **series** or in **parallel**. Each configuration has its own characteristics and rules for calculating the total resistance.
 
@@ -153,13 +153,13 @@ The **voltage drop** across each resistor in series is different and **depends o
 
 **Class Activity: Series resistors**
 
-- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in series in Tinkercad and read the resulting resistance using a multimeter (**points**). 
+- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in series in Tinkercad and read the resulting resistance using a multimeter (**3.5 points**). 
 
 <!--Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.--> 
  
-- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe? Make sure to prove mathematically what you see on the multimeter (**points**).
+- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe? Make sure to prove mathematically what you see on the multimeter (**3.5 points**).
 
-**Class Activity: Voltage Divider**
+**Class Activity: Voltage Divider (3.5 points)**
 
 Consider the following circuit:
 
@@ -170,7 +170,7 @@ Consider the following circuit:
 </p>
 </figure>
 
-The power source supplies 15 v but we want the **max voltage going to the computer** to be 3.3 v. This means we should drop 3.3 v across the second resistor and consequently 11.7 v across the first resistor. Suppose we choose a nice **high resistor** (10k) for the second resistor. Based on these information, **design** the value of the **first resistor** so that you can supply 3.3 v to the computer (**points**). 
+The power source supplies 15 v but we want the **max voltage going to the computer** to be 3.3 v. This means we should drop 3.3 v across the second resistor and consequently 11.7 v across the first resistor. Suppose we choose a nice **high resistor** (10k) for the second resistor. Based on these information, **design** the value of the **first resistor** so that you can supply 3.3 v to the computer. 
 
 **Note:** This circuit is called a **voltage divider** where we divided the incoming voltage into usable pieces. 
 
@@ -193,11 +193,11 @@ The **total current** entering the parallel combination (total current drawn) is
 
 **Class Activity: Parallel resistors**
 
-- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in parallel in Tinkercad and read the resulting resistance using a multimeter (show this by calculation as well). 
+- Simulate (**3.5 points**) two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in parallel in Tinkercad and read the resulting resistance using a multimeter (show this by calculation (**3.5 points**) as well). 
 
 <!---Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.---> 
 
-- Connect the resistors to a power supply of 5 V and **calculate and verify (using multimeter)** the **current** passing through the **combination** of two resistors. Now calculate and verify using multimeter the current passing through **each** resistor. What do you observe? 
+- Connect the resistors to a power supply of 5 V and **calculate and verify (using a multimeter)** the **current** passing through the **combination** of two resistors (**3.5 points**). Now calculate and verify using a multimeter the current passing through **each** resistor. What do you observe (**4 points**)? 
 
 **Note about measuring the current using the multimeter**
 
@@ -211,9 +211,9 @@ To measure the current, you need to **connect the multimeter in series with the 
 
 **End of the note about measuring the current using the multimeter**
 
-- Suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do?
+- Suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do (**2 points**)?
 
-## Important Ratings for Resistors (All points: , Summary: 2 points, Each question according to the below points)
+## Important Ratings for Resistors (All points: 5.5, Summary: 2 points, Each question according to the below points)
 
 Resistors come with various ratings that determine their suitability for different applications. Here are the primary ratings to consider:
 
@@ -251,7 +251,7 @@ Note: The **wattage rating** of a resistor determines its **size**; **higher wat
 
 **Class Activity: Finding resistor ratings**
 
-Choose a resistor from the list below and read and explain its ratings:
+Choose a resistor from the list below and read and explain its ratings (**3.5 points**):
 
 https://www.digikey.com/en/products/filter/through-hole-resistors/53
 
@@ -289,7 +289,7 @@ So, with the above explanation about our current power supply, we can see the im
 - Ensure the power supply can provide the **correct voltage levels required by your components** (motors, sensors, microcontrollers, etc.).
 - Choose a power supply that can **handle** the **maximum current draw of your system**. Consider the **peak current requirements**, not just the average, to avoid **overloading** the power supply.
 
-## Variable Resistors (Potentiometers or Pots) (All points: , Summary: 2 points, Each question according to the below points)
+## Variable Resistors (Potentiometers or Pots) (All points: 16, Summary: 2 points, Each question according to the below points)
 
 Variable resistors are components whose resistance can be adjusted within a **certain range**. You built one yourself in the warm-up activity. The most common type is the **potentiometer**, often referred to simply as a "pot." Potentiometers find applications in controlling electrical devices where **adjustments** of **current** or **voltage** are needed.
 
@@ -337,12 +337,12 @@ The wiring digram for a Pot can be depicted as the figure below:
 
 **Class activity: Exploring Potentiometer Behavior**
 
-- Get a known potentiometer and first measure the resistance between the outer terminals. How much is it and why (**points**)?
-- Now turn the wiper half way and measure the resistance between the middle terminal and each of the outer terminals. How much is it and why (**points**)? 
+- Get a known potentiometer and first measure the resistance between the outer terminals. How much is it and why (**3.5 points**)?
+- Now turn the wiper half way and measure the resistance between the middle terminal and each of the outer terminals. How much is it and why (**3.5 points**)? 
 
 **Class activity: Control the brightness of an LED using a pot**
 
-- Use an LED, a 1kΩ potentiometer, a power supply (set it to 4 V), and connecting wires to make an LED dimmer. Connect the potentiometer in series with an LED. Apply 4 V voltage to the circuit. Adjust the potentiometer and observe the change in LED brightness. Here is the schematics of the circuit (**points**):
+- Use an LED, a 1kΩ potentiometer, a power supply (set it to 4 V), and connecting wires to make an LED dimmer. Connect the potentiometer in series with an LED. Apply 4 V voltage to the circuit. Adjust the potentiometer and observe the change in LED brightness. Here is the schematics of the circuit (**3.5 points**):
 
 <figure>
 <p align="center">
@@ -353,7 +353,7 @@ The wiring digram for a Pot can be depicted as the figure below:
 
 Note that in practice, we also use **another fixed resistor** to protect the LED from over current but for the sake of this activity, we used just a potentiometer. 
 
-- Replace the pot with your handmade variable resistor (or pencil lead directly), and see if it also works (**points**). 
+- Replace the pot with your handmade variable resistor (or pencil lead directly), and see if it also works (**3.5 points**). 
 
 ## Instructions for the Labsson 2 Report
 
