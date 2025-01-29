@@ -297,7 +297,7 @@ Choosing the correct **current-limiting resistor** for an LED is crucial to ensu
 - Use the **Ohm's law** to calculate the resistor needed: $`R = \frac{V_r}{I_f}`$. 
 - Now **choose a resistor** with an **appropriate power rating**. Calculate the **power dissipated by the resistor** using $`P = RI^2 \text{ or } P = VI`$. Select a resistor with a power rating **greater** than the calculated value for safety. Commonly, a 1/4 watt resistor is sufficient for most small LED applications. Note that you might not find a resistor with the exact calculated value. Choose the nearest higher standard value.
 
-**Class Activity: Designing a current-limiting resistor for an LED**
+**Class Activity: Designing a current-limiting resistor for an LED (make sure to follow steps above to get the full points)**
 
 Suppose the following circuit:
 
