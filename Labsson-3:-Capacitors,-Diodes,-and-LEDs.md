@@ -312,7 +312,7 @@ You have an LED and you want to design an **appropriate resistor** to protect it
 
 - Design a resistor that you can safely turn on the LED using the 5 V power source. You may get different amounts for the resistor using different colors for the LED (**points**). 
 
-- Implement the circuit on your breadboards, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test (**points**)? 
+- Implement the circuit on your breadboard, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test (**points**)? 
 
 - Measure the current and verify that it is less than the LED's forward current (**points**). 
 
