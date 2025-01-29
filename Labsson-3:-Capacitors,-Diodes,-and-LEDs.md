@@ -310,7 +310,7 @@ Suppose the following circuit:
 
 You have an LED and you want to design an **appropriate resistor** to protect it. Suppose that the supply voltage is 5 V.
 
-- Design a resistor that you can safely turn on the LED using the 5 V power source. You may get different amounts for the resistor using different colors for the LED. 
+- Design a resistor that you can safely turn on the LED using the 5 V power source. You may get different amounts for the resistor using different colors for the LED (**points**). 
 
 - Implement the circuit on your breadboards, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test? 
 
