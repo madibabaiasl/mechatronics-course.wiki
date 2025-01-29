@@ -1,4 +1,4 @@
-## Capacitors
+## Capacitors (All points: , Summary:  points, Each question according to the below points)
 
 ### Introduction
 
