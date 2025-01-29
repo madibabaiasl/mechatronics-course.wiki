@@ -1,4 +1,4 @@
-## Capacitors (All points: , Summary:  points, Each question according to the below points)
+## Capacitors
 
 ### Introduction
 
@@ -17,7 +17,7 @@ At its core, a capacitor is a simple device consisting of **two conductive plate
 
 Let's begin with a warm-up activity to get a hands-on feel of what capacitors are and how they function.
 
-### Warm-up Activity #1: Build your own simple capacitor 
+### Warm-up Activity #1: Build your own simple capacitor (All points: , Summary:  points, Each question according to the below points)
 
 In this activity, you will construct a **simple capacitor** using **everyday materials**. This will help you understand the **basic principles** of how a capacitor works, including concepts of **capacitance**, **dielectric material**, and the effect of **surface area** and **separation distance** on capacitance.
 
