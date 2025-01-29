@@ -197,7 +197,7 @@ Inside these devices, there are capacitors. By now, you know that capacitors are
 
 Diodes are the simplest type of **semiconductor devices** (they are **semiconductors** because they conduct electricity under certain circumstances). At its core, a diode is a device that **allows current to flow in one direction** but not the other. This **unidirectional** behavior makes diodes invaluable in circuits for tasks like **rectification** using 4 diodes (**converting AC to DC**), **voltage regulation**, and **signal modulation**.
 
-### Warm-up Activity: Measuring Forward Bias Voltage of a Silicon Diode and an LED
+### Warm-up Activity: Measuring Forward Bias Voltage of a Silicon Diode and an LED (All points: , Summary:  points, Each question according to the below points)
 
 In this activity, we want to measure the **forward bias voltage** of a **silicon diode** and a **Light Emitting Diode (LED)** using a multimeter. 
 
