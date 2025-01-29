@@ -77,7 +77,7 @@ Here is an animation of what happens (note that here the dielectric material is 
 
 ![how capacitor works](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/de767050-d582-4446-863d-fb20c8df68be)
 
-**Discharging Phase:**
+**Discharging Phase: (note the questions with points)**
 - The **dielectric** has **high resistance** but it is **not infinite**, so **over time** this causes **the capacitor to discharge**. 
 - When the capacitor is **disconnected from the battery** and **connected to a circuit (like a resistor)**, it begins to **discharge**, **releasing its stored energy**.
 - During **discharging**, the **voltage** across the capacitor **decreases exponentially** over time, following the equation $`V(t) = V_0 e^{-\frac{t}{RC}}`$, where $`V_0`$ is the initial voltage. 
