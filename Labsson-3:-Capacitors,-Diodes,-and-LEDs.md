@@ -11,7 +11,7 @@ Capacitors are fundamental components in electronics. Capacitors are ubiquitous 
 </p>
 </figure>
 
-At its core, a capacitor is a simple device consisting of **two conductive plates** separated by an **insulating material** known as the **dielectric**. When a voltage is applied across these plates, an electric field is created, allowing the capacitor to store energy in the form of an **electrostatic charge**. This ability to **store and release charge** makes capacitors invaluable in managing power supply fluctuations, providing stability in sensitive electronic circuits, and controlling the timing and frequency of electrical signals.
+At its core, a capacitor is a simple device consisting of **two conductive plates** separated by an **insulating material** known as the **dielectric**. When a voltage is applied across these plates, an electric field is created, allowing the capacitor to store energy in the form of an **electrostatic charge**. This ability to **store and release charge** makes capacitors invaluable in managing power supply fluctuations that can provide stability in sensitive electronic circuits and controlling the timing and frequency of electrical signals.
 
 **Capacitance** is the fundamental property defining how much charge a capacitor can store. The maximum voltage the capacitor can handle without failure specifies its **voltage rating**.
 
