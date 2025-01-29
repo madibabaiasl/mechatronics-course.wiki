@@ -40,7 +40,7 @@ In this activity, you will construct a **simple capacitor** using **everyday mat
 - Finally, place the second foil sheet on top of this layer. Make sure the foil sheets do not touch each other; they should be separated by the parchment paper.
 - Tape one **electrical lead** to each piece of foil. Ensure **good contact between** the clip and the foil.
 - Utilize a single large-sized straw to carefully roll the sheets, ensuring that the leads remain accessible and extend outward. Tape the roll.  
-- Measure the **capacitance** using your **multimeter** set to measure **capacitance**. It will likely be in the range of a **few nanoFarads (nF)**.
+- Measure the **capacitance** using your **multimeter** set to measure **capacitance**. It will likely be in the range of a **few nanoFarads (nF)** Take a picture of your measurement (**points**).
 
 My **fancy** capacitor looked something like this:
 
