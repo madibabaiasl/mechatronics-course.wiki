@@ -40,7 +40,7 @@ In this activity, you will construct a **simple capacitor** using **everyday mat
 - Finally, place the second foil sheet on top of this layer. Make sure the foil sheets do not touch each other; they should be separated by the parchment paper.
 - Tape one **electrical lead** to each piece of foil. Ensure **good contact between** the clip and the foil.
 - Utilize a single large-sized straw to carefully roll the sheets, ensuring that the leads remain accessible and extend outward. Tape the roll.  
-- Measure the **capacitance** using your **multimeter** set to measure **capacitance**. It will likely be in the range of a **few nanoFarads (nF)** Take a picture of your measurement (**points**).
+- Measure the **capacitance** using your **multimeter** set to measure **capacitance**. It will likely be in the range of a **few nanoFarads (nF)** Take a picture of your measurement (**3 points**).
 
 My **fancy** capacitor looked something like this:
 
@@ -52,9 +52,9 @@ My **fancy** capacitor looked something like this:
 </figure>
 
 **Answer these questions:**
-- How will changing the surface area of the plates affect the capacitance (**points**)?
-- What is the role of the **dielectric** material (**points**)?
-- How might the **thickness** and **type** of **dielectric** material affect the capacitance (**points**)?
+- How will changing the surface area of the plates affect the capacitance (**3 points**)?
+- What is the role of the **dielectric** material (**3 points**)?
+- How might the **thickness** and **type** of **dielectric** material affect the capacitance (**3 points**)?
 
 Now let's see how a capacitor works. 
 
@@ -92,8 +92,8 @@ Here is an animation of what happens (note that here the dielectric material is 
 **Some Useful math about capacitors:**
 - The amount of **charge** $`Q`$ on the capacitor is **directly proportional to the voltage** $`V`$ across it. Mathematically, $`Q = CV`$, where $`C`$ is the **capacitance** of the capacitor (usually measured in Farads (micro or nano)).
 - The **energy** $`E`$ stored in a capacitor is given by $`E = \frac{1}{2}CV^2`$. 
-- The **current** $`I`$ through the capacitor during **charging or discharging** can be expressed as $`I = -C \frac{dV}{dt}`$, where $`\frac{dV}{dt}`$ is the rate of change of voltage across the capacitor. Based on the above formula for the voltage of capacitor during discharging, **find an equation for the current during discharging** (**points**). 
-- In an RC circuit (a circuit with a resistor and a capacitor), the time constant $`\tau`$ is a crucial factor. It is given by $`\tau = RC`$, where $`R`$ is the resistance and $`C`$ is the capacitance. The time constant represents the time it takes for the voltage across the capacitor to reach approximately 63.2% of its final value during charging, or to drop to about 36.8% of its initial value during discharging. Prove this (**points**). 
+- The **current** $`I`$ through the capacitor during **charging or discharging** can be expressed as $`I = -C \frac{dV}{dt}`$, where $`\frac{dV}{dt}`$ is the rate of change of voltage across the capacitor. Based on the above formula for the voltage of capacitor during discharging, **find an equation for the current during discharging** (**7 points**). 
+- In an RC circuit (a circuit with a resistor and a capacitor), the time constant $`\tau`$ is a crucial factor. It is given by $`\tau = RC`$, where $`R`$ is the resistance and $`C`$ is the capacitance. The time constant represents the time it takes for the voltage across the capacitor to reach approximately 63.2% of its final value during charging, or to drop to about 36.8% of its initial value during discharging. Prove this (**7 points**). 
 
 **Frequency Response:**
 
@@ -152,7 +152,7 @@ Understanding the important ratings of capacitors is crucial for their **proper 
 
 The above ratings are important ratings of the capacitors, but there are other ratings as well. For example, **tolerance** indicates how much the actual capacitance can vary from the stated value. Common tolerances are ±5%, ±10%, and ±20%. **Critical applications** may require capacitors with tighter tolerances. **Temperature Coefficient** describes how capacitance **changes with temperature**. This can be important in applications where the capacitor will experience **temperature variations**. **Equivalent Series Resistance (ESR)** is a measure of the **internal resistance** of the capacitor. This affects how **quickly** a capacitor can charge and discharge. Low ESR is desirable for **high-frequency applications**. **Leakage Current** is the small amount of **current** that flows through the capacitor when **it's fully charged**. This is important for applications where **capacitors must hold a charge for a long time**. **Dielectric Type** determines many of the capacitor's performance characteristics. Common types include **ceramic**, and **electrolytic**. When selecting a capacitor, it's crucial to consider all relevant ratings for your application. 
 
-**Class activity:** Review several capacitors' datasheets from the link below and make sure that you understand their key ratings. Discuss how these ratings would affect the capacitor's performance in different circuit applications (**points**).
+**Class activity:** Review several capacitors' datasheets from the link below and make sure that you understand their key ratings. Discuss how these ratings would affect the capacitor's performance in different circuit applications (**7 points**).
 
 https://www.digikey.com/en/products/category/capacitors/3
 
@@ -197,7 +197,7 @@ Inside these devices, there are capacitors. By now, you know that capacitors are
 
 Diodes are the simplest type of **semiconductor devices** (they are **semiconductors** because they conduct electricity under certain circumstances). At its core, a diode is a device that **allows current to flow in one direction** but not the other. This **unidirectional** behavior makes diodes invaluable in circuits for tasks like **rectification** using 4 diodes (**converting AC to DC**), **voltage regulation**, and **signal modulation**.
 
-### Warm-up Activity: Measuring Forward Bias Voltage of a Silicon Diode and an LED (points - provide photos and values of the measurements)
+### Warm-up Activity: Measuring Forward Bias Voltage of a Silicon Diode and an LED (7 points - provide photos and values of the measurements)
 
 In this activity, we want to measure the **forward bias voltage** of a **silicon diode** and a **Light Emitting Diode (LED)** using a multimeter. 
 
@@ -310,11 +310,11 @@ Suppose the following circuit:
 
 You have an LED and you want to design an **appropriate resistor** to protect it. Suppose that the supply voltage is 5 V.
 
-- Design a resistor that you can safely turn on the LED using the 5 V power source. You may get different amounts for the resistor using different colors for the LED (**points**). 
+- Design a resistor that you can safely turn on the LED using the 5 V power source. You may get different amounts for the resistor using different colors for the LED (**15 points**). 
 
-- Implement the circuit on your breadboard, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test (**points**)? 
+- Implement the circuit on your breadboard, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test (**15 points**)? 
 
-- Measure the current and verify that it is less than the LED's forward current. Make sure that you choose the right range for current on your multimeter. You should plug the red probe into the correct port based on the current range (**points**). 
+- Measure the current and verify that it is less than the LED's forward current. Make sure that you choose the right range for current on your multimeter. You should plug the red probe into the correct port based on the current range (**15 points**). 
 
 ### Passive vs. Active Components
 
