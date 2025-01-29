@@ -297,7 +297,7 @@ Choosing the correct **current-limiting resistor** for an LED is crucial to ensu
 - Use the **Ohm's law** to calculate the resistor needed: $`R = \frac{V_r}{I_f}`$. 
 - Now **choose a resistor** with an **appropriate power rating**. Calculate the **power dissipated by the resistor** using $`P = RI^2 \text{ or } P = VI`$. Select a resistor with a power rating **greater** than the calculated value for safety. Commonly, a 1/4 watt resistor is sufficient for most small LED applications. Note that you might not find a resistor with the exact calculated value. Choose the nearest higher standard value.
 
-**Class Activity: Designing a current-limiting resistor for an LED (make sure to follow steps above to get the full points)**
+**Class Activity: Designing a current-limiting resistor for an LED (make sure to follow steps above and provide pictures to get the full points)**
 
 Suppose the following circuit:
 
@@ -312,9 +312,9 @@ You have an LED and you want to design an **appropriate resistor** to protect it
 
 - Design a resistor that you can safely turn on the LED using the 5 V power source. You may get different amounts for the resistor using different colors for the LED (**points**). 
 
-- Implement the circuit on your breadboards, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test? 
+- Implement the circuit on your breadboards, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test (**points**)? 
 
-- Measure the current and verify that it is less than the LED's forward current. 
+- Measure the current and verify that it is less than the LED's forward current (**points**). 
 
 ### Passive vs. Active Components
 
