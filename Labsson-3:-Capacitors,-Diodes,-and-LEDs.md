@@ -347,7 +347,7 @@ Upon **forward-biasing**, the diode initially shows **infinite resistance**, whi
 
 Hence, a **diode's resistance varies dynamically** with the **applied voltage**, categorizing it as an **active component** that actively modulates its resistance based on external conditions.
 
-## Guidelines for the labsson report
+## Guidelines for the labsson 3 report
 
 - The grading criteria are as follows:
   - each activity and question according to respective points mentioned throughout the text (total =  points)
