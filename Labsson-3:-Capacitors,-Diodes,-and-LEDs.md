@@ -22,7 +22,6 @@ Let's begin with a warm-up activity to get a hands-on feel of what capacitors ar
 In this activity, you will construct a **simple capacitor** using **everyday materials**. This will help you understand the **basic principles** of how a capacitor works, including concepts of **capacitance**, **dielectric material**, and the effect of **surface area** and **separation distance** on capacitance.
 
 **Safety Notes:**
-- Wear your safety **goggles**. 
 - Be **careful** when handling the **aluminum foil** to avoid **cuts**.
 
 **What you will need:**
