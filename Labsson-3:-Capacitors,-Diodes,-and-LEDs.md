@@ -52,9 +52,9 @@ My **fancy** capacitor looked something like this:
 </figure>
 
 **Answer these questions:**
-- How will changing the surface area of the plates affect the capacitance?
-- What is the role of the **dielectric** material?
-- How might the **thickness** and **type** of **dielectric** material affect the capacitance?
+- How will changing the surface area of the plates affect the capacitance (**points**)?
+- What is the role of the **dielectric** material (**points**)?
+- How might the **thickness** and **type** of **dielectric** material affect the capacitance (**points**)?
 
 Now let's see how a capacitor works. 
 
