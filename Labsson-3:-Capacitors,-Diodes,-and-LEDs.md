@@ -314,7 +314,7 @@ You have an LED and you want to design an **appropriate resistor** to protect it
 
 - Implement the circuit on your breadboard, and measure the voltage across the LED. Is it the same as the forward bias voltage of the LED that you measured using the diode test (**points**)? 
 
-- Measure the current and verify that it is less than the LED's forward current (**points**). 
+- Measure the current and verify that it is less than the LED's forward current. Make sure that you choose the right range for current on your multimeter (**points**). 
 
 ### Passive vs. Active Components
 
