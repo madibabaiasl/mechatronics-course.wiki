@@ -228,8 +228,8 @@ Key features of Arduino include:
 Let's focus on the hardware differences between a typical Arduino board and a generic microcontroller.
 
 1. **Integrated Components:**
-   - **Arduino Board:** Arduino boards typically come with an integrated **microcontroller**, voltage regulators (you can source 6-20 V into the power connector and the voltage regulator will regulate it down to 3.3 - 5 V on the board), crystal oscillators, USB interfaces, and often have built-in LEDs and buttons. These components are designed to simplify the prototyping process [2].
-   - **Generic Microcontroller:** A generic microcontroller often comes as a standalone chip without the additional integrated components. Users need to design and implement external circuitry, such as power regulation and communication interfaces, to use the microcontroller effectively.
+   - **Arduino Board.** Arduino boards typically come with an integrated **microcontroller**, voltage regulators (you can source 6-20 V into the power connector and the voltage regulator will regulate it down to 3.3 - 5 V on the board), crystal oscillators, USB interfaces, and often have built-in LEDs and buttons. These components are designed to simplify the prototyping process [2].
+   - **Generic Microcontroller.** A generic microcontroller often comes as a standalone chip without the additional integrated components. Users need to design and implement external circuitry, such as power regulation and communication interfaces, to use the microcontroller effectively.
 
 <figure>
 <p align="center">
@@ -239,20 +239,20 @@ Let's focus on the hardware differences between a typical Arduino board and a ge
 </figure>
 
 2. **Form Factor:**
-   - **Arduino Board:** Arduino boards usually follow standardized form factors, making them compatible with a variety of shields (additional boards that can be stacked on top for added functionalities). Common form factors include the Uno, Mega, Nano, etc.
-   - **Generic Microcontroller:** A generic microcontroller is typically a standalone chip with no standardized form factor. Users have the flexibility to integrate the microcontroller into custom-designed circuits.
+   - **Arduino Board.** Arduino boards usually follow standardized form factors, making them compatible with a variety of shields (additional boards that can be stacked on top for added functionalities). Common form factors include the Uno, Mega, Nano, etc.
+   - **Generic Microcontroller.** A generic microcontroller is typically a standalone chip with no standardized form factor. Users have the flexibility to integrate the microcontroller into custom-designed circuits.
 
 3. **Ease of Use:**
-   - **Arduino Board:** Arduino boards are designed to be user-friendly, especially for beginners. The integrated components, standardized form factors, and simplified programming environment make them easy to use for prototyping and learning.
-   - **Generic Microcontroller:** Using a generic microcontroller may require more advanced hardware design skills. Users need to design and implement circuits based on the microcontroller's datasheet, and programming is often done at a lower level.
+   - **Arduino Board.** Arduino boards are designed to be user-friendly, especially for beginners. The integrated components, standardized form factors, and simplified programming environment make them easy to use for prototyping and learning.
+   - **Generic Microcontroller.** Using a generic microcontroller may require more advanced hardware design skills. Users need to design and implement circuits based on the microcontroller's datasheet, and programming is often done at a lower level.
 
 4. **Prototyping vs. Production:**
-   - **Arduino Board:** Arduino boards are well-suited for **prototyping** due to their simplicity and ease of use. However, they may not be the most efficient or cost-effective choice for large-scale production.
-   - **Generic Microcontroller:** In production, designers often choose generic microcontrollers to optimize costs and tailor the hardware to specific requirements.
+   - **Arduino Board.** Arduino boards are well-suited for **prototyping** due to their simplicity and ease of use. However, they may not be the most efficient or cost-effective choice for large-scale production.
+   - **Generic Microcontroller.** In production, designers often choose generic microcontrollers to optimize costs and tailor the hardware to specific requirements.
 
 5. **Cost:**
-   - **Arduino Board:** Arduino boards may include additional components and features, which can contribute to a higher cost compared to a standalone microcontroller.
-   - **Generic Microcontroller:** A standalone microcontroller chip tends to have a lower initial cost, but the overall cost may increase when additional components and features are considered.
+   - **Arduino Board.** Arduino boards may include additional components and features, which can contribute to a higher cost compared to a standalone microcontroller.
+   - **Generic Microcontroller.** A standalone microcontroller chip tends to have a lower initial cost, but the overall cost may increase when additional components and features are considered.
 
 In summary, the main hardware differences lie in the integrated components, form factor, ease of use, and suitability for prototyping or production. Arduino boards provide a convenient and user-friendly platform for quick prototyping, while generic microcontrollers offer more flexibility but may require additional design effort. The choice depends on the specific needs of the project and the expertise of the user.
 
