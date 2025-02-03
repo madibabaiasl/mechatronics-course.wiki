@@ -151,7 +151,7 @@ Here we communicated 00001010 which is the decimal number 10.
 - Considering the data range, **determine** an appropriate **number of data bits**.
 
 2. **Baud Rate:**
-- The sensor module sends data every 100 milliseconds. Given this transmission frequency, **propose a suitable baud rate** that balances efficiency and reliability. Justify your selection based on the data packet structure you've designed.
+- The sensor module sends data every 100 milliseconds. Given this transmission frequency, **propose a suitable baud rate**. Justify your selection based on the data packet structure you've designed.
 
 3. **Transmission Sequence:**
 - Outline the sequence of bits (including start bit, data bits, and stop bits) for transmitting a sensor reading of 523. Assume the data bits are transmitted most significant bit (MSB) first.
