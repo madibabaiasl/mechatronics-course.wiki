@@ -34,6 +34,7 @@ You can see that on the receiver side, the number can be read anything but the n
 </p>
 </figure>
 
+You can see that the number 1100 is still recoverable from the noisy digital signal. 
 
 ### Transitioning to Digital Communication in an Example of Robotic Arms in a Factory
 
