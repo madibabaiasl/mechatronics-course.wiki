@@ -65,6 +65,16 @@ From this example, we can say that **analog communication** transmits **informat
 </p>
 </figure>
 
+The analog signal can be digitized by **sampling it at regular intervals** and then quantizing the sampled values into discrete levels, a process typically performed using an **analog-to-digital converter (ADC)**. Different levels will ultimately be binary-encoded.
+
+<figure>
+<p align="center">
+<img width="645" alt="digitizing_analog" src="https://github.com/user-attachments/assets/feffc4c9-1839-480d-9dc8-9134efcedf5a">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
+
 ### Digital Signal Transmission - Parallel Communication
 
 Note that you need **one wire** to transmit **every bit** of information. For example, for the 4-bit example described above, where digital signals are used to control a robotic joint's rotation with binary codes, each bit of the binary code represents a distinct state (0 or 1). To communicate this 4-bit binary code from the **control unit** to the **robotic arm**, you would need **at least 4 wires**, with each wire carrying one bit of the binary code. Each of the 4 wires would be responsible for transmitting one of the bits in the binary code. For example, if the binary code to rotate the arm to a 96-degree position is "1000", one wire would transmit the first '1', the second wire would transmit the '0', the third wire would transmit the '0', and the fourth wire would transmit the final '0'. In addition to the 4 wires for the binary data, systems often include a common **ground** wire to complete the electrical circuit. This ground wire is not strictly part of the data transmission but is critical for the proper operation of electrical circuits.
