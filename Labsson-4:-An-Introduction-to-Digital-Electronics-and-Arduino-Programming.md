@@ -206,7 +206,7 @@ Arduino is an open-source electronics platform that consists of **both hardware 
 
 Key features of Arduino include:
 
-1. **Arduino Boards:** These are the physical hardware components that form the core of the Arduino platform. Arduino boards come in various models, each with its own set of features and capabilities. The most commonly used board is the **Arduino Uno**, but there are others like **Arduino Mega**, **Arduino Nano**, and more.
+- **Arduino Boards.** These are the physical hardware components that form the core of the Arduino platform. Arduino boards come in various models, each with its own set of features and capabilities. The most commonly used board is the **Arduino Uno**, but there are others like **Arduino Mega**, **Arduino Nano**, and more.
 
 <figure>
 <p align="center">
@@ -215,15 +215,15 @@ Key features of Arduino include:
 </p>
 </figure>
 
-2. **Arduino IDE (Integrated Development Environment):** The Arduino IDE is a software tool that allows users to write, **compile** (i.e. change into the machine language), and upload code to the Arduino board. It provides a simple and user-friendly interface for programming Arduino microcontrollers using a simplified version of the C++ programming language.
+- **Arduino IDE (Integrated Development Environment).** The Arduino IDE is a software tool that allows users to write, **compile** (i.e. change into the machine language), and upload code to the Arduino board. It provides a simple and user-friendly interface for programming Arduino microcontrollers using a simplified version of the C++ programming language.
 
-3. **Arduino Language:** Arduino programming uses a **variant of C++** with additional libraries and functions specifically tailored for ease of use. Users can write code to control the behavior of the microcontroller and interact with various sensors, actuators, and other electronic components.
+- **Arduino Language.** Arduino programming uses a **variant of C++** with additional libraries and functions specifically tailored for ease of use. Users can write code to control the behavior of the microcontroller and interact with various sensors, actuators, and other electronic components.
 
-4. **Open-Source:** One of the key principles of Arduino is its open-source nature. Both the hardware designs and software code are open to the community, encouraging collaboration, modification, and improvement. This has led to a large and active community of users and developers.
+- **Open-Source.** One of the key principles of Arduino is its open-source nature. Both the hardware designs and software code are open to the community, encouraging collaboration, modification, and improvement. This has led to a large and active community of users and developers.
 
-5. **Extensible:** Arduino can be easily extended by adding "shields," which are **additional circuit boards** that can be plugged into the main Arduino board to provide **extra functionalities**, such as **WiFi**, **Bluetooth**, **motor control**, and more.
+- **Extensible.** Arduino can be easily extended by adding "shields," which are **additional circuit boards** that can be plugged into the main Arduino board to provide **extra functionalities**, such as **WiFi**, **Bluetooth**, **motor control**, and more.
 
-6. **Community Support:** Arduino has a vibrant and supportive community that shares knowledge, projects, and resources. This community aspect makes it easier for beginners to get started and seek help when needed.
+- **Community Support.** Arduino has a vibrant and supportive community that shares knowledge, projects, and resources. This community aspect makes it easier for beginners to get started and seek help when needed.
 
 Arduino is widely used in various applications, including robotics, home automation, art installations, educational projects, and prototyping. Its accessibility and simplicity make it an excellent choice for those who are new to electronics and programming.
 
