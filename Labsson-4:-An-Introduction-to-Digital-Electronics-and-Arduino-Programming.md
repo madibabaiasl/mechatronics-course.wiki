@@ -143,17 +143,17 @@ Here we communicated 00001010 which is the decimal number 10.
 
 **Scenario.** Imagine you are working on a mechatronics project that involves **designing a serial communication protocol between two devices**: a **sensor module** and a **control unit**. The sensor module sends sensor readings to the control unit for processing and decision-making. The communication needs to be robust, and efficient to ensure reliable operation under varying environmental conditions.
 
-**Task.** Design a serial communication protocol that meets the following requirements and answer the related questions (**points**).
+**Task.** Design a serial communication protocol that meets the following requirements and answer the related questions.
 
-1. **Data Packet Structure:**
+1. **Data Packet Structure: (points)**
 - Each data packet should contain a start bit, data bits, and stop bits.
 - The sensor data to be transmitted is in a range from 0 to 1023 (e.g., temperature, pressure, etc.). 
 - Considering the data range, **determine** an appropriate **number of data bits**.
 
-2. **Baud Rate:**
+2. **Baud Rate: (points)**
 - The sensor module sends data every 100 milliseconds. Given this transmission frequency, **propose a suitable baud rate**. Justify your selection based on the data packet structure you've designed.
 
-3. **Transmission Sequence:**
+3. **Transmission Sequence: (points)**
 - Outline the sequence of bits (including start bit, data bits, and stop bits) for transmitting a sensor reading of 523. Assume the data bits are transmitted most significant bit (MSB) first.
 - Calculate the **total transmission time** for one packet at your chosen baud rate.
 
