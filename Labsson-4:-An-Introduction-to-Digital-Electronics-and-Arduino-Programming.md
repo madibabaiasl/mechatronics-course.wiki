@@ -28,7 +28,7 @@ The **digital system divides the joint's rotational range into discrete steps**,
 
 ***
 
-**Class Activity:** In the above scenario where we want to represent the joint angles between 0 and 180 with a 4-bit digital system, write the **digital codes** and the **corresponding angles**. Create a table, and include these data: decimal value, binary equivalent, and corresponding angle. (**points**)
+**Class Activity:** In the above scenario where we want to represent the joint angles between 0 and 180 with a 4-bit digital system, write the **digital codes** and the **corresponding angles**. Create a table, and include these data: decimal value, binary equivalent, and corresponding angle. (**17 points**)
 
 ***
 
@@ -77,7 +77,7 @@ The **decimal value of each bit** in this case is:
 
 ***
 
-**Class Activity:** What decimal (base of 10) number does the binary (base of 2) number above can transmit? What if you wanted to communicate the number 255, what would be the binary value for it? (**points**)
+**Class Activity:** What decimal (base of 10) number does the binary (base of 2) number above can transmit? What if you wanted to communicate the number 255, what would be the binary value for it? (**17 points**)
 
 ***
 
@@ -145,15 +145,15 @@ Here we communicated 00001010 which is the decimal number 10.
 
 **Task.** Design a serial communication protocol that meets the following requirements and answer the related questions.
 
-1. **Data Packet Structure: (points)**
+1. **Data Packet Structure: (17 points)**
 - Each data packet should contain a start bit, data bits, and stop bits.
 - The sensor data to be transmitted is in a range from 0 to 1023 (e.g., temperature, pressure, etc.). 
 - Considering the data range, **determine** an appropriate **number of data bits**.
 
-2. **Baud Rate: (points)**
+2. **Baud Rate: (17 points)**
 - The sensor module sends data every 100 milliseconds. Given this transmission frequency, **propose a suitable baud rate**. Justify your selection based on the data packet structure you've designed.
 
-3. **Transmission Sequence: (points)**
+3. **Transmission Sequence: (17 points)**
 - Outline the sequence of bits (including start bit, data bits, and stop bits) for transmitting a sensor reading of 523. Assume the data bits are transmitted most significant bit (MSB) first.
 - Calculate the **total transmission time** for one packet at your chosen baud rate.
 
