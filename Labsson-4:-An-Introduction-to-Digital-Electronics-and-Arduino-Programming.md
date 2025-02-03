@@ -20,7 +20,7 @@ In this system, even **minor fluctuations in the voltage signal** could lead to 
 
 <figure>
 <p align="center">
-<img width="430" alt="digital vs analog signals" src="https://github.com/user-attachments/assets/2d1a2e07-5a3a-47d0-af74-47858732a91c">
+<img width="645" alt="digital vs analog signals" src="https://github.com/user-attachments/assets/2d1a2e07-5a3a-47d0-af74-47858732a91c">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
