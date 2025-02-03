@@ -181,17 +181,17 @@ Key features of microcontrollers include:
 
 - **Processor Core.** Microcontrollers have a central processing unit (CPU) that carries out the instructions stored in their memory.
 
-2. **Memory.** Microcontrollers typically have both program memory or flash memory (where the software or firmware is stored, non-removable) and data memory or RAM (used for storing variables and runtime data, which is volatile).
+- **Memory.** Microcontrollers typically have both program memory or flash memory (where the software or firmware is stored, non-removable) and data memory or RAM (used for storing variables and runtime data, which is volatile).
 
-3. **Peripherals.** Microcontrollers come with built-in peripherals such as timers, counters, communication interfaces (e.g., UART, SPI, I2C), analog-to-digital converters (ADC), and digital-to-analog converters (DAC). These peripherals enable microcontrollers to interact with the external world using low-voltage electrical signals.
+- **Peripherals.** Microcontrollers come with built-in peripherals such as timers, counters, communication interfaces (e.g., UART, SPI, I2C), analog-to-digital converters (ADC), and digital-to-analog converters (DAC). These peripherals enable microcontrollers to interact with the external world using low-voltage electrical signals.
 
-4. **Input/Output (I/O).** Microcontrollers have pins or ports dedicated to interacting with external devices, sensors, and actuators. These I/O pins allow the microcontroller to **read inputs** and **control outputs**. 
+- **Input/Output (I/O).** Microcontrollers have pins or ports dedicated to interacting with external devices, sensors, and actuators. These I/O pins allow the microcontroller to **read inputs** and **control outputs**. 
 
-5. **Clock Source.** Microcontrollers require a **clock signal** to synchronize their operations. The clock source determines the speed at which the microcontroller executes instructions. Think of it as the **heart beat** of the microcontroller.
+- **Clock Source.** Microcontrollers require a **clock signal** to synchronize their operations. The clock source determines the speed at which the microcontroller executes instructions. Think of it as the **heart beat** of the microcontroller.
 
-6. **Power Management.** Microcontrollers often include power management features to optimize energy consumption, making them suitable for battery-powered and energy-efficient applications.
+- **Power Management.** Microcontrollers often include power management features to optimize energy consumption, making them suitable for battery-powered and energy-efficient applications.
 
-7. **Programming.** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled and then loaded onto the microcontroller's **memory**:
+- **Programming.** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled and then loaded onto the microcontroller's **memory**:
 
 <figure>
 <p align="center">
