@@ -179,7 +179,7 @@ Key features of microcontrollers include:
 </p>
 </figure>
 
-1. **Processor Core.** Microcontrollers have a central processing unit (CPU) that carries out the instructions stored in their memory.
+- **Processor Core.** Microcontrollers have a central processing unit (CPU) that carries out the instructions stored in their memory.
 
 2. **Memory.** Microcontrollers typically have both program memory or flash memory (where the software or firmware is stored, non-removable) and data memory or RAM (used for storing variables and runtime data, which is volatile).
 
