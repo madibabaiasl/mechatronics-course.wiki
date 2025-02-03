@@ -65,7 +65,7 @@ From this example, we can say that **analog communication** transmits **informat
 </p>
 </figure>
 
-The analog signal can be digitized by **sampling it at regular intervals** and then quantizing the sampled values into discrete levels, a process typically performed using an **analog-to-digital converter (ADC)**. Different levels will ultimately be binary-encoded.
+The analog signal can be digitized by **sampling it at regular intervals** and then quantizing the sampled values into discrete levels, a process typically performed using an **analog-to-digital converter (ADC)**. Different levels will ultimately be binary-encoded. If the sampling rate is high enough, the analog signal will then be recovered from the digital signal using a **digital-to-analog converter (DAC)**. 
 
 <figure>
 <p align="center">
@@ -73,7 +73,6 @@ The analog signal can be digitized by **sampling it at regular intervals** and t
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
-
 
 ### Digital Signal Transmission - Parallel Communication
 
