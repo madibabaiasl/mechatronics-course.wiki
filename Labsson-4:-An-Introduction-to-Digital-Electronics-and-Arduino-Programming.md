@@ -77,7 +77,7 @@ The **decimal value of each bit** in this case is:
 
 ***
 
-**Class Activity:** What decimal (base of 10) number does the binary (base of 2) number above can transmit? What if you wanted to communicate the number 255, what would be the binary value for it? 
+**Class Activity:** What decimal (base of 10) number does the binary (base of 2) number above can transmit? What if you wanted to communicate the number 255, what would be the binary value for it? (**points**)
 
 ***
 
