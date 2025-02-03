@@ -25,6 +25,8 @@ In this system, even **minor fluctuations in the voltage signal** could lead to 
 </p>
 </figure>
 
+You can see that on the receiver side, the number can be read anything but the number 12. 
+
 
 ### Transitioning to Digital Communication in an Example of Robotic Arms in a Factory
 
