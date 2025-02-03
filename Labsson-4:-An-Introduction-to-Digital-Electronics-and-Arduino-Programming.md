@@ -20,12 +20,19 @@ In this system, even **minor fluctuations in the voltage signal** could lead to 
 
 <figure>
 <p align="center">
-<img width="645" alt="digital vs analog signals" src="https://github.com/user-attachments/assets/2d1a2e07-5a3a-47d0-af74-47858732a91c">
+<img width="645" alt="analog with noise" src="https://github.com/user-attachments/assets/2d1a2e07-5a3a-47d0-af74-47858732a91c">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
 
-You can see that on the receiver side, the number can be read anything but the number 12. 
+You can see that on the receiver side, the number can be read anything but the number 12. For these challenges, we have to resort to digital communication. Now, suppose you change the number 12 to binary form, which is 1100, and try to transmit this binary number:
+
+<figure>
+<p align="center">
+<img width="645" alt="digital with noise" src="https://github.com/user-attachments/assets/5ebbe85b-655c-4dab-8159-2215eca41373">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 
 ### Transitioning to Digital Communication in an Example of Robotic Arms in a Factory
