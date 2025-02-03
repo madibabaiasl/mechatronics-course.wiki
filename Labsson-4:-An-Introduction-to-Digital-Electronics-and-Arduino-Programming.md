@@ -189,8 +189,6 @@ Key features of microcontrollers include:
 
 - **Clock Source.** Microcontrollers require a **clock signal** to synchronize their operations. The clock source determines the speed at which the microcontroller executes instructions. Think of it as the **heart beat** of the microcontroller.
 
-- **Power Management.** Microcontrollers often include power management features to optimize energy consumption, making them suitable for battery-powered and energy-efficient applications.
-
 - **Programming.** Microcontrollers are programmed using a high-level programming language like **C or assembly language**. The code is typically compiled and then loaded onto the microcontroller's **memory**:
 
 <figure>
