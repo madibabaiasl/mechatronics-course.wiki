@@ -223,8 +223,6 @@ Key features of Arduino include:
 
 - **Extensible.** Arduino can be easily extended by adding "shields," which are **additional circuit boards** that can be plugged into the main Arduino board to provide **extra functionalities**, such as **WiFi**, **Bluetooth**, **motor control**, and more.
 
-Arduino is widely used in various applications, including robotics, home automation, art installations, educational projects, and prototyping. Its accessibility and simplicity make it an excellent choice for those who are new to electronics and programming.
-
 ## Arduino as a BOARD
 
 Let's focus on the hardware differences between a typical Arduino board and a generic microcontroller.
