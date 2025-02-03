@@ -133,10 +133,6 @@ Here's how the timing breaks down for each part of the transmission:
 - Eighth Data Bit (0): 104.17 µs (cumulative 937.53 µs)
 - Stop Bit (1): 104.17 µs (cumulative 1041.7 µs)
 
-[Start] 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | [Stop] 1
-  |         |   |   |   |   |   |   |   |   |
-104.17µs  208.34µs ...                        ... 1041.7µs
-
 https://github.com/madibabaiasl/mechatronics-course/assets/118206851/7b9ef0b4-0598-4b7d-b376-974f6827ab9a
 
 Here we communicated 00001010 which is the decimal number 10. 
