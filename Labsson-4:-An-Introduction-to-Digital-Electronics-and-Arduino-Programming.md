@@ -141,9 +141,9 @@ Here we communicated 00001010 which is the decimal number 10.
 
 **Class Activity: Serial Communication Protocol Design and Analysis**
 
-**Scenario:** Imagine you are working on a mechatronics project that involves **designing a serial communication protocol between two devices**: a **sensor module** and a **control unit**. The sensor module sends sensor readings to the control unit for processing and decision-making. The communication needs to be robust, and efficient to ensure reliable operation under varying environmental conditions.
+**Scenario.** Imagine you are working on a mechatronics project that involves **designing a serial communication protocol between two devices**: a **sensor module** and a **control unit**. The sensor module sends sensor readings to the control unit for processing and decision-making. The communication needs to be robust, and efficient to ensure reliable operation under varying environmental conditions.
 
-**Task:** Design a serial communication protocol that meets the following requirements and answer the related questions.
+**Task.** Design a serial communication protocol that meets the following requirements and answer the related questions.
 
 1. **Data Packet Structure:**
 - Each data packet should contain a start bit, data bits, and stop bits.
