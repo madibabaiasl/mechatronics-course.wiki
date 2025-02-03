@@ -186,6 +186,9 @@ Here we communicated 00001010 which is the decimal number 10.
 
 ***
 
+**Digital information can be transmitted using light through fiber optic cables or wirelessly via radio waves. Regardless of the transmission medium, the fundamental principles of encoding, modulation, and signal propagation remain the same.**
+
+
 ## Brief introduction to microcontrollers
 
 A microcontroller is a compact **integrated circuit** that incorporates a **processor core**, **memory**, and **programmable input/output peripherals**. It is designed to execute specific tasks and control various devices in embedded systems (systems that contain embedded computers). Microcontrollers are widely used in a variety of applications, ranging from consumer electronics and automotive systems to industrial automation and IoT (Internet of Things) devices.
