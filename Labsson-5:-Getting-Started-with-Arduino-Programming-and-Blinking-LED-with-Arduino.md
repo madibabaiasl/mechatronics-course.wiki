@@ -50,9 +50,9 @@ When you connect your Arduino board to your computer via USB, the board is assig
 
 **On Windows:**
 
-1. **Connect the Arduino:** Plug your Arduino board into a USB port on your computer using a USB cable.
+1. Plug your Arduino board into a USB port on your computer using a USB cable.
 
-2. **Open Device Manager:** Press `Win + X` and select "Device Manager" from the menu.
+2. Press `Win + X` and select "Device Manager" from the menu.
 
 3. **Locate the Arduino:**
    - In the Device Manager window, look for the "Ports (COM & LPT)" section.
@@ -62,9 +62,9 @@ When you connect your Arduino board to your computer via USB, the board is assig
 
 **On macOS:**
 
-1. **Connect the Arduino:** Plug your Arduino board into a USB port on your computer using a USB cable.
+1. Plug your Arduino board into a USB port on your computer using a USB cable.
 
-2. **Open Terminal:** Open the Terminal application.
+2. Open the Terminal application.
 
 3. **Run the following command:**
 
@@ -78,9 +78,9 @@ Look for a device listed as `/dev/tty.usbmodem*` or `/dev/tty.usbserial*`. The a
 
 **On Linux:**
 
-1. **Connect the Arduino:** Plug your Arduino board into a USB port on your computer using a USB cable.
+1. Plug your Arduino board into a USB port on your computer using a USB cable.
 
-2. **Open Terminal:** Open a terminal window.
+2. Open a terminal window.
 
 3. **Run the following command:**
 
