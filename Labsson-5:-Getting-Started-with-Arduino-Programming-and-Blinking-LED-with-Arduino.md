@@ -200,7 +200,7 @@ Take a short video of your implementation (**points**)
 
 ***
 
-- By uploading the program above, the LED on the Arduino Uno board should start to blink. Why?
+- By uploading the program above, the LED on the Arduino Uno board should start to blink. Why? (**points**)
 
 - Based on what you have learned in Labsson 3 about designing a **current-limiting resistor** for an **LED**, design a circuit that incorporates this resistor in series with an LED and connect it to **pin 13** of your **Arduino UNO** and see the **LED blink**. This will ensure the LED operates safely at the correct current level without being damaged by excessive current.
 
