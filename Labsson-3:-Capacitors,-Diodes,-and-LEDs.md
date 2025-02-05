@@ -352,7 +352,7 @@ Hence, a **diode's resistance varies dynamically** with the **applied voltage**,
 - The grading criteria are as follows:
   - each activity and question according to respective points mentioned throughout the text (total = 90 points)
   - a conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
-  - references (disclose the use of AI is used) (5 points)
+  - references (disclose the use of AI) (5 points)
 
 - Some useful notes:
   - Keep it concise and to the point.
