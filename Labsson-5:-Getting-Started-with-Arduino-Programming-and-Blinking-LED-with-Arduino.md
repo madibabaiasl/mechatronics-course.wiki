@@ -206,7 +206,7 @@ Take a short video of your implementation (**points**)
 
 - Change the **blinking periods** to get different blinking patterns by tuning the delay period. Submit your code and video (**points**). 
 - Replace the pin 13 with another pin number of your choice. Submit your code (**points**).  
-- Change the program and instead of controlling one LED, **control two or more LEDs**. Feel free to get creative and for example design **traffic lights** or **light chaser** or a **Morse Code** for a word like SOS (find the dots and dashes for this and implement them using time delays) or whatever comes to your mind.  
+- Change the program and instead of controlling one LED, **control two or more LEDs**. Feel free to get creative and for example design **traffic lights** or **light chaser** or a **Morse Code** for a word like SOS (find the dots and dashes for this and implement them using time delays) or whatever comes to your mind. You should at least implement one project. Submit your code and video. (**points**) 
 
 **Notes:**
 
