@@ -319,6 +319,6 @@ You have now successfully downloaded and installed the Arduino IDE on your compu
   - Abstract (5 points)
   - Each activity and question according to respective points mentioned throughout the text (total = 85 points)
   - A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
-  - References (disclose the use of AI is used) (5 points)
+  - References (disclose the use of AI) (5 points)
 
 Good luck!
