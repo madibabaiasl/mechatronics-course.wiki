@@ -205,7 +205,7 @@ Take a short video of your implementation (**points**)
 - Based on what you have learned in Labsson 3 about designing a **current-limiting resistor** for an **LED**, design a circuit that incorporates this resistor in series with an LED and connect it to **pin 13** of your **Arduino UNO** and see the **LED blink**. This will ensure the LED operates safely at the correct current level without being damaged by excessive current. Submit a short video and a photo of your circuit. (**points**)
 
 - Change the **blinking periods** to get different blinking patterns by tuning the delay period. Submit your code and video (**points**). 
-- Replace the pin 13 with another pin number of your choice. 
+- Replace the pin 13 with another pin number of your choice. Submit your code (**points**).  
 - Change the program and instead of controlling one LED, **control two or more LEDs**. Feel free to get creative and for example design **traffic lights** or **light chaser** or a **Morse Code** for a word like SOS (find the dots and dashes for this and implement them using time delays) or whatever comes to your mind.  
 
 **Notes:**
