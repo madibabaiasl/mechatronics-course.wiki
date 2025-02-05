@@ -198,7 +198,7 @@ Based on these:
   - an abstract summarizing what you have learned in this labsson (5 points) 
   - each activity and question according to respective points mentioned throughout the text (total = 85 points)
   - a conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
-  - references (disclose the use of AI is used) (5 points)
+  - references (disclose the use of AI) (5 points)
 
 - Some useful notes:
   - Keep it concise and to the point.
