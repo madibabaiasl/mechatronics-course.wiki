@@ -196,6 +196,8 @@ If the **program is properly compiled**, we can now **upload it to the board** b
 </p>
 </figure>
 
+Take a short video of your implementation (**points**)
+
 ***
 
 - By uploading the program above, the LED on the Arduino Uno board should start to blink. Why?
