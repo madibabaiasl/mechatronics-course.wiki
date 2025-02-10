@@ -360,7 +360,7 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
 **What to submit:**
 - a photo of your completed circuit for both with the resistor and without the resistor (**points**)
 - a video showing each of the above parts work as expected and then briefly explaining the code (**points**)
-- your codes (**points**)
+- your code (**points**)
 
 ***
 
