@@ -283,7 +283,7 @@ Binary addition is similar to decimal addition, but with simpler rules:
 
 **What to submit:**
 - submit your code and make sure that you add enough comments on what each line will do (**points**)
-- submit a video showing that your binary counter works (**points**)
+- submit a video first showing that your binary counter works and then showing the code and briefly explaining what each line of code do (**points**)
 ***
 
 ## Push Buttons
