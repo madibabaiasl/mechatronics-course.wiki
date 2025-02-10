@@ -428,7 +428,8 @@ Now, the logic should be that **when the previous state is different from the cu
 
 ## Guidelines for the lab report
 
-- The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
-- **Submit your code** as well. You can send a link to a GitHub repository or directly submit your Arduino code. 
+- Present your report according to the above guidelines for each part.
+- You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video.
+- The code can be submitted as a separate file or as a GitHub link. 
 
 Good luck!
