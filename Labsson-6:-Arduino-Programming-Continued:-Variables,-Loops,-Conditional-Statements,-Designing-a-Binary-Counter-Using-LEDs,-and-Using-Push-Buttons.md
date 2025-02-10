@@ -357,6 +357,12 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
   - now verify and upload the code to your Arduino and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? 
   - now disconnect the resistor and read from the digital pin directly, do you see the fluctuation? 
 
+**What to submit:**
+- a photo of your completed circuit for both with the resistor and without the resistor (**points**)
+- a video showing each of the above parts work as expected and then briefly explaining the code (**points**)
+
+** 
+
 **Simplifying the Circuit with Arduino's Internal Pull-Up Resistor**
 
 Instead of connecting an **external pull-up resistor** to the push button and the Arduino's 5V supply (which is the common practice in electronics), you can utilize the **Arduino's internal pull-up resistor**. This simplifies your circuit by reducing the number of external components needed. Here's how to modify your setup:
