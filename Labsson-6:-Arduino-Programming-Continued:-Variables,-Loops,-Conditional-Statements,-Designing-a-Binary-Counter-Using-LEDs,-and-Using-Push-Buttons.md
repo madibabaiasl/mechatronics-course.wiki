@@ -372,32 +372,6 @@ Instead of connecting an **external pull-up resistor** to the push button and th
 2. Connect the other lead of the push button to the Arduino's ground (GND).
 3. Activate the internal pull-up resistor in your code. This is done by configuring the pin mode to `INPUT_PULLUP` in the setup function of your Arduino sketch.
 
-Here is an example Arduino code using **internal Pull-Up**:
-
-```C++
-// Define the pin connected to the push button
-int buttonPin = 2; // Example using digital pin 2
-// Declare the variable to store button state
-int buttonState;
-void setup() {
-  // Initialize Serial communication
-  Serial.begin(9600);
-
-  // Set the button pin as input with internal pull-up enabled
-  pinMode(buttonPin, INPUT_PULLUP);
-}
-
-void loop() {
-  // Read the state of the button
-  buttonState = digitalRead(buttonPin);
-
-  // Print the button state to the Serial Monitor
-  Serial.println(buttonState);
-
-  // Delay for a moment to make the Serial output readable
-  delay(500); // Delay in milliseconds
-}
-```
 With the push button now operational and the **Arduino accurately interpreting its state**, we can use this functionality to do something. 
 
 ***
