@@ -262,7 +262,7 @@ Now, according to the calculations we have shown before in labsson 4, we know th
 </figure>
 
 
-**Note:** In digital electronics, the fundamental concept is that everything is in the form of **switches** that are **either on or off**. This binary system is the basis of all modern computing and digital circuits. 
+**Note:** In digital electronics, the fundamental concept is that everything is in the form of **switches** that are **either on or off**. This binary system is the basis of all modern computing and digital circuits. For example, computers are essentially **vast networks of millions of tiny transistor switches**, flipping on and off like tiny LEDs to process information.
 
 **A quick note about simple binary addition to find the binary equivalent of numbers above:**
 
