@@ -277,13 +277,13 @@ Binary addition is similar to decimal addition, but with simpler rules:
 
 **What you need to do:**
 - Modify the code that you wrote in labsson 5 to turn LEDs on and off and implement this binary counter. 
-- Use looping whenever necessary and you can. 
+- Use looping whenever necessary, and you can. 
 - Remember that since you have 4 LEDs, you will need **4 digital pins** defined as outputs to be able to control these 4 LEDs.  
-- Use **variables** whenever possible for making code modification easy.
+- Use **variables** whenever possible to make code modification easy.
 
 **What to submit:**
 - submit your code and make sure that you add enough comments on what each line will do (**points**)
-- submit a video first showing that your binary counter works and then showing the code and briefly explaining what each line of code do (**points**)
+- submit a video first showing that your binary counter works and then showing the code and briefly explaining what each line of code does (**points**)
 ***
 
 ## Push Buttons
