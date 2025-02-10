@@ -425,11 +425,17 @@ Now, the logic should be that **when the previous state is different from the cu
 **Further Challenge (if you have extra time and it just has extra credits):** Try to create a lighting control in which you change the level of the LED light using the push button. Starting from no light at all, every time you push the button, the light should grow stronger. Once you reach full illumination, the LED should reset itself back to the no light status (or use another push button to gradually decrease it to no light).
 -->
 
+## Guidelines for the labsson 6 report
 
-## Guidelines for the lab report
+- The grading criteria are as follows:
+  - Abstract (5 points)
+  - Each activity and question according to respective points mentioned throughout the text (total = 85 points)
+  - A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
+  - References (disclose the use of AI) (5 points)
 
-- Present your report according to the above guidelines for each part.
-- You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video.
-- The code can be submitted as a separate file or as a GitHub link. 
+
+- Some notes: 
+  - You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video.
+  - The code can be submitted as a separate file or as a GitHub link. 
 
 Good luck!
