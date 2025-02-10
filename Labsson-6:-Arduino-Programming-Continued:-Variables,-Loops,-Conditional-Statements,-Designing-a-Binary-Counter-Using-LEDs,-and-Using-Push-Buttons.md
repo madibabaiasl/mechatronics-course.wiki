@@ -355,6 +355,7 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
   - now print the value on the Serial monitor using `Serial.println` function.
   - put a small delay at the end for easy reading
   - now verify and upload the code to your Arduino and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? 
+  - now disconnect the resistor and read from the digital pin directly, do you see the fluctuation? 
 
 **Simplifying the Circuit with Arduino's Internal Pull-Up Resistor**
 
