@@ -354,13 +354,15 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
   - in the `loop` function, read the value from the read pin using `digitalRead` function (do not forget to declare it before the `setup` function)
   - now print the value on the Serial monitor using `Serial.println` function.
   - put a small delay at the end for easy reading
-  - now verify and upload the code to your Arduino and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? 
-  - now disconnect the resistor and read from the digital pin directly, do you see the fluctuation? 
+  - now verify and upload the code to your Arduino and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? (**points**)
+  - now disconnect the resistor and read from the digital pin directly, do you see the fluctuation? (**points**) 
 
 **What to submit:**
+- a short description of the objective (**points**)
 - a photo of your completed circuit for both with the resistor and without the resistor (**points**)
 - a video showing each of the above parts work as expected and then briefly explaining the code (**points**)
 - your code (**points**)
+- answers to questions above
 
 ***
 
