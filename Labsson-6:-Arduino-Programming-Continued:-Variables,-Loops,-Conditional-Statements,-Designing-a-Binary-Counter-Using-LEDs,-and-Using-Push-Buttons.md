@@ -306,7 +306,7 @@ In its default state, the contacts of the push button are **open**. When you pre
 </figure>
 
 
-But we can’t just use push buttons directly in a circuit, because in their open state, the contacts are connected to nothing basically giving an **unknown or floating voltage value**. For this reason we need Pull-Up and Pull-Down resistors. 
+But we can’t just use push buttons directly in a circuit, because in their open state, the contacts are connected to nothing basically giving an **unknown or floating voltage value**. You will see this floating behavior while **reading from digital inputs** shortly in the activity. For this reason we need Pull-Up and Pull-Down resistors. 
 
 ### Pull-Up and Pull-Down Resistors
 
