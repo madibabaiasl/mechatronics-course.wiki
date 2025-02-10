@@ -372,7 +372,7 @@ Instead of connecting an **external pull-up resistor** to the push button and th
 2. Connect the other lead of the push button to the Arduino's ground (GND).
 3. Activate the internal pull-up resistor in your code. This is done by configuring the pin mode to `INPUT_PULLUP` in the setup function of your Arduino sketch.
 
-What to submit:
+**What to submit:**
 - your code (**points**)
 
 With the push button now operational and the **Arduino accurately interpreting its state**, we can use this functionality to do something. 
