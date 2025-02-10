@@ -282,8 +282,8 @@ Binary addition is similar to decimal addition, but with simpler rules:
 - Use **variables** whenever possible to make code modification easy.
 
 **What to submit:**
-- submit your code and make sure that you add enough comments on what each line will do (**points**)
-- submit a video first showing that your binary counter works and then showing the code and briefly explaining what each line of code does (**points**)
+- submit your code and make sure that you add enough comments on what each line will do (**5 points**)
+- submit a video first showing that your binary counter works and then showing the code and briefly explaining what each line of code does (**5 points**)
 ***
 
 ## Push Buttons
@@ -354,14 +354,14 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
   - in the `loop` function, read the value from the read pin using `digitalRead` function (do not forget to declare it before the `setup` function)
   - now print the value on the Serial monitor using `Serial.println` function.
   - put a small delay at the end for easy reading
-  - now verify and upload the code to your Arduino and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? (**points**)
-  - now disconnect the resistor and read from the digital pin directly, do you see the fluctuation? (**points**) 
+  - now verify and upload the code to your Arduino and check your serial monitor, what is it printing? then, push and hold the button, now what is it printing? explain why? (**3 points**)
+  - now disconnect the resistor and read from the digital pin directly, do you see the fluctuation? (**3 points**) 
 
 **What to submit:**
-- a short description of the objective (**points**)
-- a photo of your completed circuit for both with the resistor and without the resistor (**points**)
-- a video showing each of the above parts work as expected and then briefly explaining the code (**points**)
-- your code (**points**)
+- a short description of the objective (**5 points**)
+- a photo of your completed circuit for both with the resistor and without the resistor (**5 points**)
+- a video showing each of the above parts work as expected and then briefly explaining the code (**7 points**)
+- your code (**5 points**)
 - answers to questions above
 
 ***
@@ -375,7 +375,7 @@ Instead of connecting an **external pull-up resistor** to the push button and th
 3. Activate the internal pull-up resistor in your code. This is done by configuring the pin mode to `INPUT_PULLUP` in the setup function of your Arduino sketch.
 
 **What to submit:**
-- your code (**points**)
+- your code (**5 points**)
 
 With the push button now operational and the **Arduino accurately interpreting its state**, we can use this functionality to do something. 
 
@@ -389,9 +389,9 @@ With the push button now operational and the **Arduino accurately interpreting i
 - Once you have completed the setup and programming, upload the code to your Arduino board. Press the push button and observe whether the LED turns on and release the button to check if the LED turns off. If it is a bit sluggish, change the delay time.
 
 **What to submit:**
--  a photo of your circuit (**points**)
-- a video showing that it works and then briefly explaining the code (**points**)
-- your code (**points**)
+-  a photo of your circuit (**6 points**)
+- a video showing that it works and then briefly explaining the code (**7 points**)
+- your code (**6 points**)
 ***
 
 **Objective 3:** Implementing a **Toggle Switch** Using a Push button to Control an LED. 
@@ -415,9 +415,9 @@ Now, the logic should be that **when the previous state is different from the cu
 - Upload the revised code to your Arduino. Test the toggle functionality by pressing the push button. Each press should change the LED's state from off to on or on to off, regardless of how long the button is pressed.
 
 **What to submit:**
-- a short summary of the objective (**points**)
-- a video showing that it is working and then briefly explaining the code (**points**)
-- your code (**points**)
+- a short summary of the objective (**5 points**)
+- a video showing that it is working and then briefly explaining the code (**10 points**)
+- your code (**8 points**)
 
 ***
 
