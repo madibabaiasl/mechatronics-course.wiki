@@ -414,6 +414,11 @@ Now, the logic should be that **when the previous state is different from the cu
 
 - Upload the revised code to your Arduino. Test the toggle functionality by pressing the push button. Each press should change the LED's state from off to on or on to off, regardless of how long the button is pressed.
 
+**What to submit:**
+- a short summary of the objective (**points**)
+- a video showing that it is working and then briefly explaining the code (**points**)
+- your code (**points**)
+
 ***
 
 <!-- 
