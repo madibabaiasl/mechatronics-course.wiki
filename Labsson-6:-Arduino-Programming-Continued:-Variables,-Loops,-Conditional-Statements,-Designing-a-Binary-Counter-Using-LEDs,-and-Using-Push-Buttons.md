@@ -290,9 +290,9 @@ Binary addition is similar to decimal addition, but with simpler rules:
 
 A push button is an **electromechanical device** used to initiate or control an action in a system or machinery. It operates by transmitting an electrical signal when pressed, activating a specific process or function. A push button has different components:
 
-**Contacts:** A push button typically has **two or more contacts**. When the button is pressed, these contacts are connected, allowing current to flow.
+**Contacts.** A push button typically has **two or more contacts**. When the button is pressed, these contacts are connected, allowing current to flow.
 
-**Actuator:** The part of the button that is pressed or actuated to close the contacts.
+**Actuator.** The part of the button that is pressed or actuated to close the contacts.
 
 ### How a Push Button Works
 
