@@ -361,7 +361,7 @@ Based on this goal, this is a guide on what you need to do for the circuit and t
 - a photo of your completed circuit for both with the resistor and without the resistor (**points**)
 - a video showing each of the above parts work as expected and then briefly explaining the code (**points**)
 
-** 
+***
 
 **Simplifying the Circuit with Arduino's Internal Pull-Up Resistor**
 
