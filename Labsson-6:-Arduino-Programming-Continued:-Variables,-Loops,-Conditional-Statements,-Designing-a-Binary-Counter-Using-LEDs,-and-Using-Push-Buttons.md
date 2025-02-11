@@ -243,14 +243,14 @@ switch (grade) {
 
 ## Designing a Binary Counter Using LEDs
 
-In Labsson 4, we learned about binary numbers and we saw that binary numbers are a **numerical system** that uses only two digits: 0 and 1. This **base-2** system is fundamentally different from the base-10 system that we commonly use (**decimal system**), which consists of digits from 0 to 9. Now, let’s use 4 LEDs to create **a binary counter made up of four bits**, where **each LED represents a single bit**. You can easily connect the 4 LED’s as we did before and as shown in the following diagram (note that each LED should be assigned a digital output):
+In Labsson 4, we learned about binary numbers and we saw that binary numbers are a **numerical system** that uses only two digits: 0 and 1. This **base-2** system is fundamentally different from the base-10 system that we commonly use (**decimal system**), which consists of digits from 0 to 9. Now, let’s use 4 LEDs to create **a binary counter made up of four bits**, where **each LED represents a single bit**. You can easily connect the 4 LED’s as we did before (note that each LED should be assigned a digital output):
 
-<figure>
+<!-- <figure>
 <p align="center">
 <img width="438" alt="binary counter" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/8eb72789-6910-4fb2-a131-4cebc0cdab64">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
-</figure>
+</figure> -->
 
 Now, according to the calculations we have shown before in labsson 4, we know that **4 bits could represent decimal numbers from zero and up to 15**. **We need our counter to display the numbers from 0 to 15 successively with a small delay, but in binary format using the LEDs**:
 
