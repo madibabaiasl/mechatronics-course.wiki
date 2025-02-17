@@ -185,55 +185,14 @@ void loop() {
 
 **Note:** `tone(pin, frequency, duration);` plays a tone with a specific frequency and for the specified duration. 
 
-Now use this `tone()` , and `noTone()` functions to generate music. Here is an idea of how to do it:
-- Define the pin connected to the speaker
-- Define a melody and its note durations. Notes are in Hertz (Hz) corresponding to musical notes.
-- Define note durations: 4 = quarter note, 8 = eighth note, etc.
+Now use this `tone()`, and `noTone()` functions to generate music. Here is an idea of how to do it (**disclaimer**: I am not a musician so feel free to add anything needed just in case I missed it):
 
-Here is a sample code (see if you can produce a better music):
-
-```cpp
-// Define the pin connected to the speaker
-int speakerPin = 9;
-
-// Define a melody and its note durations.
-// Notes are in Hertz (Hz) corresponding to musical notes.
-int melody[] = {
-  262,  // C4
-  294,  // D4
-  330,  // E4
-  349,  // F4
-  392,  // G4
-  440,  // A4
-  494,  // B4
-  523   // C5
-};
-
-// Note durations: 4 = quarter note, 8 = eighth note, etc.
-int noteDurations[] = {
-  4, 4, 4, 4, 4, 4, 4, 4
-};
-
-void setup() {
-}
-
-void loop() {
-  // Iterate over the notes of the melody:
-  for (int thisNote = 0; thisNote < 8; thisNote++) {
-    // To calculate the note duration, take one second divided by the note type.
-    // e.g., quarter note = 1000 / 4, eighth note = 1000/8, etc.
-    int noteDuration = 1000 / noteDurations[thisNote];
-    tone(speakerPin, melody[thisNote], noteDuration);
-
-    // To distinguish the notes, set a minimum time between them.
-    // The note's duration + 30% seems to work well:
-    int pauseBetweenNotes = noteDuration * 1.30;
-    delay(pauseBetweenNotes);
-    // Stop the tone playing:
-    noTone(speakerPin);
-  }
-}
-```
+- Define the pin connected to the speaker. 
+- Create an array with note frequencies and name it `melody[]`. 
+- Use an array to define note lengths in milliseconds and call it `noteDurations[]`.
+- Use a `for` loop to play each note using the `tone()` function. Don't forget to add a short delay in the amount of note durations. 
+- Use **noTone(pin);** to turn off the tone after playing.
+- You can put your melody in `setup()` to play only once or in the `loop()` to repeat. 
 
 2. **Controlling the perceived volume of the sound:** Use the `analogWrite()` function that we learned in this lesson to control the perceived volume of the sound by adjusting the **duty cycle of the PWM signal sent to the speaker**. By varying the duty cycle, we can alter the amount of time the signal is in the `HIGH` state versus the `LOW` state within each cycle, which changes the average power delivered to the speaker. Note that this technique doesn't adjust the sound wave's amplitude directly but modifies the power output to the speaker, thereby affecting the loudness of the sound produced. 
 
