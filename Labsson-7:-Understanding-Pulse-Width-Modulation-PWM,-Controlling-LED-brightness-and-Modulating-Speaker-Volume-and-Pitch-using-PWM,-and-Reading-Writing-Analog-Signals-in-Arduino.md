@@ -185,7 +185,7 @@ void loop() {
 
 **Note:** `tone(pin, frequency, duration);` plays a tone with a specific frequency and for the specified duration. 
 
-Use this `tone()` function to generate music. Here is an idea of how to do it:
+Now use this `tone()` , and `noTone()` functions to generate music. Here is an idea of how to do it:
 - Define the pin connected to the speaker
 - Define a melody and its note durations. Notes are in Hertz (Hz) corresponding to musical notes.
 - Define note durations: 4 = quarter note, 8 = eighth note, etc.
