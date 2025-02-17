@@ -51,7 +51,7 @@ void loop() {
 }
 ```
 - Verify and upload the code to your board and explain what happens. 
-- Now modify the simple code above and write it more efficiently using arrays and for loops. An array in Arduino is a collection of values of the same data type, stored in a single variable and accessed using an index (note that indices start from 0 and not 1). The syntax is as follows:
+- Now modify the simple code above and write it more efficiently using arrays and `for` loops. An array in Arduino is a collection of values of the same data type, stored in a single variable and accessed using an index (note that indices start from 0 and not 1). The syntax is as follows:
 
 ```cpp
 datatype arrayName[] = {value1, value2, ...};
