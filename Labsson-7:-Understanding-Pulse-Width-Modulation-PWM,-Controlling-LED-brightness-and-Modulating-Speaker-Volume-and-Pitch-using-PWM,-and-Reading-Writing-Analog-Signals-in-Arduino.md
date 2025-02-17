@@ -29,8 +29,8 @@ Now to understand how `analogWrite()` works, do the following simple activity.
 **Class Activity: LED Brightness Control using PWM in Arduino**
 
 **What to submit:**
-- A video showing the correct function and then briefly showing and explaining the code (**points**). 
-- Your code (**points**). 
+- A video showing the correct function and then briefly showing and explaining your two codes. Make sure to answer the question below when explaining the later code (**points**). 
+- Your codes (**points**). 
 
 In this activity, you will understand **how Pulse Width Modulation (PWM) works** and how it can be used to control the brightness of an LED using the `analogWrite()` function in Arduino. You will manipulate the brightness levels of an LED by changing the **duty cycle of a PWM signal**.
 
@@ -51,6 +51,25 @@ void loop() {
 }
 ```
 - Verify and upload the code to your board and explain what happens. 
+- Now modify the simple code above and write it more efficiently using arrays and for loops. An array in Arduino is a collection of values of the same data type, stored in a single variable and accessed using an index (note that indices start from 0 and not 1). The syntax is as follows:
+
+```cpp
+datatype arrayName[] = {value1, value2, ...};
+```
+For example:
+
+```cpp
+int numbers[] = {10, 20, 30};  // Array of 3 integers
+int x = numbers[1];  // Access second element (20)
+numbers[2] = 50;  // Modify third element
+```
+Note that you can find the size of an array using `sizeof()` function:
+
+```cpp
+int length = sizeof(arrayName) / sizeof(arrayName[0]);
+```
+In the code above, `size(arrayName)` gets the total bytes of the array, and `sizeof(arrayName[0])` gets the bytes of one element. This byte size is the memory size in bytes of a variable or data type, which depends on the microcontroller type. The following numbers are for Uno's microcontroller, which is ATmega328P. `char` is 1 byte, `int` is 2 bytes, `float` is 4 bytes, etc. **Explain why the above code gives the length of an array.** 
+
 ***
 
 In the above warmup activity, you created **analog-like signals** **from digital pins of Arduino**. In other words, the Arduino's digital pins that were capable of PWM were used to **generate signals that mimic analog output**. 
