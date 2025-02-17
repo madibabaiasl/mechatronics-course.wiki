@@ -200,7 +200,7 @@ After the successful implementation of this part, now amplify the generated musi
 
 ***
 
-- **Light Dimming:** Used in lighting systems to control brightness. We also saw an example at the beginning of this lesson. 
+- **Light Dimming.** Used in lighting systems to control brightness. We also saw an example at the beginning of this lesson. 
 
 ### PWM Limitations
 
