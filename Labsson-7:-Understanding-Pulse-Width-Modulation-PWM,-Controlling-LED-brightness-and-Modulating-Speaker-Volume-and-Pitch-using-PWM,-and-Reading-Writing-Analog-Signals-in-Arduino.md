@@ -134,9 +134,9 @@ As we saw in the warmup activity, Arduino boards have **built-in PWM capability*
 
 ### PWM Frequency and Resolution
 
-**Frequency:** PWM signals have a frequency, which is the number of cycles per second. **Arduino default PWM frequency is around 490Hz**.
+**Frequency.** PWM signals have a frequency, which is the number of cycles per second. **Arduino default PWM frequency is around 490Hz**.
 
-**Resolution:** It refers to the number of steps in the duty cycle. **Arduino Uno has 8-bit resolution (0 to 255)** as we used it in the warm-up activity. For an Arduino Uno, which has an 8-bit resolution, this means the duty cycle can be set to one of 256 different levels, ranging from 0 to 255. A value of 0 would mean the signal is always off, and a value of 255 means the signal is always on, with values in between controlling how bright an LED appears or how fast a motor runs by adjusting **how much time the signal spends in the on versus the off state** within each cycle. For example, **127 can be approximately 50% duty cycle**. 
+**Resolution.** It refers to the number of steps in the duty cycle. **Arduino Uno has 8-bit resolution (0 to 255)** as we used it in the warm-up activity. For an Arduino Uno, which has an 8-bit resolution, this means the duty cycle can be set to one of 256 different levels, ranging from 0 to 255. A value of 0 would mean the signal is always off, and a value of 255 means the signal is always on, with values in between controlling how bright an LED appears or how fast a motor runs by adjusting **how much time the signal spends in the on versus the off state** within each cycle. For example, **127 can be approximately 50% duty cycle**. 
 
 ### PWM Applications
 
