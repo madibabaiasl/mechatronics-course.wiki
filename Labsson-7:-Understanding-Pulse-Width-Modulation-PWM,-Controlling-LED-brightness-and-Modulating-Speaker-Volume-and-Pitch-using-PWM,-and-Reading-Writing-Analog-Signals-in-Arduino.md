@@ -194,6 +194,8 @@ Now use this `tone()`, and `noTone()` functions to generate music. Here is an id
 - Use **noTone(pin);** to turn off the tone after playing.
 - You can put your melody in `setup()` to play only once or in the `loop()` to repeat. 
 
+After the successful implementation of this part, now amplify the generated music 
+
 2. **Controlling the perceived volume of the sound:** Use the `analogWrite()` function that we learned in this lesson to control the perceived volume of the sound by adjusting the **duty cycle of the PWM signal sent to the speaker**. By varying the duty cycle, we can alter the amount of time the signal is in the `HIGH` state versus the `LOW` state within each cycle, which changes the average power delivered to the speaker. Note that this technique doesn't adjust the sound wave's amplitude directly but modifies the power output to the speaker, thereby affecting the loudness of the sound produced. 
 
 ***
