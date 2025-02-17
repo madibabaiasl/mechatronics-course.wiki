@@ -116,7 +116,7 @@ The flowchart of the for loop is as follows:
 
 <figure>
 <p align="center">
-<img width="392" alt="for_loop_flowchart" src="https://github.com/user-attachments/assets/10376192-d01a-45cf-95a4-57e84ac61712">
+<img width="509" alt="for_loop_flowchart" src="https://github.com/user-attachments/assets/10376192-d01a-45cf-95a4-57e84ac61712">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
