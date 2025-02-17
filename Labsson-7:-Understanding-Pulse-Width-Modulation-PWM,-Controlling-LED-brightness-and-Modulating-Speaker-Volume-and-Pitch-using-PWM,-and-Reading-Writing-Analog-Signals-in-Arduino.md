@@ -214,8 +214,8 @@ Turn the gain knob to control the volume of the amplified sound output. Note tha
 
 ### PWM Limitations
 
-- **Resolution Limitation:** Limited resolution can result in less precise control.
-- **Filtering Requirement:** Some applications may require additional low-pass filtering. By using a capacitor at the output to smooth out the signal, we can get a real analog signal. 
+- **Limited resolution** can result in less precise control.
+- Some applications may require **additional low-pass filtering**. By using a capacitor at the output to smooth out the signal, we can get a real analog signal. 
 
 ## Reading Analog Voltages Using `analogRead()` Command
 
