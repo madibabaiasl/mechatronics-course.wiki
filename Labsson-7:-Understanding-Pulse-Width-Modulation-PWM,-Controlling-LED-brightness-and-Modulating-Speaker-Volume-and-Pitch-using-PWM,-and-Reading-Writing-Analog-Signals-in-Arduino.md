@@ -8,9 +8,9 @@ In this labsson, we will become familiar with **Pulse Width Modulation (PWM)** w
 
 It’s important to note that **not all digital pins support PWM**. Only specific pins are **PWM capable** (3, 5, 6, 9, 10, and 11 on the Uno). Key Differences Between `digitalWrite()` and `analogWrite()` are:
 
-- **Binary vs. Range:** `digitalWrite()` can only set a pin to `HIGH` or `LOW`, while `analogWrite()` can **vary** the output in a range from **0 to 255**.
-- **Pin Capability:** Not all pins support `analogWrite()` since it requires PWM capability, but all digital pins support `digitalWrite()`.
-- **Applications:** `digitalWrite()` is used for **binary state devices** like **turning an LED on or off**, while `analogWrite()` is suitable for applications requiring **variable output** like **adjusting LED brightness or motor speed**.
+- `digitalWrite()` can only set a pin to `HIGH` or `LOW`, while `analogWrite()` can **vary** the output in a range from **0 to 255**.
+- Not all pins support `analogWrite()` since it requires PWM capability, but all digital pins support `digitalWrite()`.
+- `digitalWrite()` is used for **binary state devices** like **turning an LED on or off**, while `analogWrite()` is suitable for applications requiring **variable output** like **adjusting LED brightness or motor speed**.
 
 Syntax:
 
