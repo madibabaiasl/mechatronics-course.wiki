@@ -1,6 +1,6 @@
 ## Introduction
 
-In this labsson, we will become familiar with **Pulse Width Modulation (PWM)** with a focus on **controlling LED brightness**, **modulating speaker volume and pitch**, and **reading analog signals in Arduino**. This lesson provides an understanding of how PWM enables precise **control over digital outputs to simulate analog behavior**.
+In this labsson, we will become familiar with **Pulse Width Modulation (PWM)** with a focus on **controlling LED brightness**, **modulating speaker volume and pitch**, and **reading analog signals in Arduino**. This labsson provides an understanding of how PWM enables precise **control over digital outputs to simulate analog behavior**.
 
 ## PWM Warmup Activity: `analogWrite()` in Arduino
 
