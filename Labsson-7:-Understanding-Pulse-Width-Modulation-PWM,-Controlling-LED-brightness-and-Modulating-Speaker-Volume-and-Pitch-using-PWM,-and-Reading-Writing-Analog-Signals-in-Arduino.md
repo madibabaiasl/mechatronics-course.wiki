@@ -115,9 +115,9 @@ After this warmup activity, let's officially see what PWM signals are.
 
 As we saw earlier, **Pulse Width Modulation (PWM)** is a technique used in electronics to generate **analog-like signals from digital devices**. It's commonly used for controlling the **intensity of LEDs**, the **speed of motors**, and other applications where **variable power levels** are required. Let's dive into a detailed tutorial on PWM. 
 
-**Definition:** PWM is a method for **encoding analog information** in a **digital signal** by varying the **duty cycle of a square wave**.
+**Definition.** PWM is a method for **encoding analog information** in a **digital signal** by varying the **duty cycle of a square wave**.
 
-**Duty Cycle:** It's the **percentage of time** the signal is high (ON) compared to the total time of one cycle, as shown in the figure below:
+**Duty Cycle.** It's the **percentage of time** the signal is high (ON) compared to the total time of one cycle, as shown in the figure below:
 
 <figure>
 <p align="center">
