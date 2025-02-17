@@ -21,7 +21,7 @@ analogWrite(pin, value);
 Where pin is the number of the **PWM capable pin** you want to write to, and value is the duty cycle between **0 (always off)** and **255 (always on)**.
 
 ***
-Explain why 0 volts corresponds to 0 and 5 V corresponds to 255 (think about the number of bits used to code the voltages between 0 volts and 5 volts). What about the voltages in between (**points**)? 
+Explain why 0 volts corresponds to 0 and 5 V corresponds to 255 (think about the number of bits used to code the voltages between 0 volts and 5 volts). What about the voltages in between? Make sure to provide a mathematical relationship for converting known voltages to their corresponding PWM values and PWM values to their corresponding voltages. (**points**) 
 ***
 
 Now to understand how `analogWrite()` works, do the following simple activity. 
