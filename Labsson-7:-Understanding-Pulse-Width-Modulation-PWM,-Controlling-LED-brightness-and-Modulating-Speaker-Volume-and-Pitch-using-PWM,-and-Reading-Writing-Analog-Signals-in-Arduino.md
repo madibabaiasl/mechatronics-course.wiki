@@ -148,9 +148,10 @@ As we saw in the warmup activity, Arduino boards have **built-in PWM capability*
 
 **Class Activity: Modulating Speaker Volume and Pitch with Arduino**
 
-What to submit:
-- video
-- answer the Qs
+**What to submit:**
+- Videos showing that the requested parts work and a brief explanation of the codes (**points**).
+- Codes (**points**). 
+- Make sure to answer the questions in your report (**points**). 
 
 Here, you will learn how to control the volume and pitch of a sound produced by a speaker connected to an Arduino. 
 
