@@ -112,6 +112,15 @@ Let's break down each part of the `for` loop for this example:
 
 - **Code to be repeated:** The comment `// Code to be repeated` is a placeholder for any statements or commands you want to execute repeatedly. In each iteration, this block of code will run until the loop condition (`i < 5`) becomes `false`.
 
+The flowchart of the for loop is as follows:
+
+<figure>
+<p align="center">
+<img width="392" alt="for_loop_flowchart" src="https://github.com/user-attachments/assets/10376192-d01a-45cf-95a4-57e84ac61712">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
 ## Looping: while Loops in C++
 
 Another fundamental **control flow mechanism** in C++ (and thus in Arduino programming) is the **while loop**. A while loop allows code to be **executed repeatedly** based on a **condition**. It is particularly useful when the **number of iterations is not known** before the loop starts. The basic syntax of a while loop is as follows:
