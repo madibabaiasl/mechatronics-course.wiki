@@ -34,7 +34,7 @@ Now to understand how `analogWrite()` works, do the following simple activity.
 
 In this activity, you will understand **how Pulse Width Modulation (PWM) works** and how it can be used to control the brightness of an LED using the `analogWrite()` function in Arduino. You will manipulate the brightness levels of an LED by changing the **duty cycle of a PWM signal**.
 
-**Hardware:** Connect one LED through a current limiting resistor to one of the PWM pins of the Arduino. 
+**Hardware:** Connect one LED through a current limiting resistor (a 120-ohm resistor should do the job) to one of the PWM pins of the Arduino. 
 
 **Software:** Open your Arduino IDE and write a code to control the brightness of the LED using a PWM signal:
 - Define a variable for LED pin, a variable for delay, and several variables for the LED brightness
