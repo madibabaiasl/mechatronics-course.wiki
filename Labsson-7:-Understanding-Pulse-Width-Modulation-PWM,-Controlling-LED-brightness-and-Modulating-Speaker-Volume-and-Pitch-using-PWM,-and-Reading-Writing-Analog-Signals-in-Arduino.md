@@ -105,7 +105,7 @@ Because as we discussed, it is a **simulated analog signal** out of the **digita
 
 ***
 
-Given our discussion on PWM above, if we write the `analogWrite(pin, 20)` command, what would be the **waveform** of the PWM signal produced by the digital pin, and what **analog voltage level** is it effectively **simulating**? How about `analogWrite(pin, 200)`?
+Given our discussion on PWM above, if we write the `analogWrite(pin, 20)` command, what would be the **waveform** of the PWM signal produced by the digital pin, and what **analog voltage level** is it effectively **simulating**? How about `analogWrite(pin, 200)`? (**points**)
 
 ***
 
