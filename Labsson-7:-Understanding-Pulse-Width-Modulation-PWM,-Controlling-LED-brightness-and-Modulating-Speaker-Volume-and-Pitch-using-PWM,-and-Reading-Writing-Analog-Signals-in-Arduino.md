@@ -140,9 +140,9 @@ As we saw in the warmup activity, Arduino boards have **built-in PWM capability*
 
 ### PWM Applications
 
-- **Motor Speed Control:** PWM is widely used for controlling the speed of motors that we will in the next labsson. 
+- **Motor Speed Control.** PWM is widely used for controlling the speed of motors that we will in the next labsson. 
 
-- **Audio Generation:** PWM can be used for simple audio generation. For example, by rapidly **turning a digital output pin on and off (using PWM)**, we can create **vibrations in a speaker connected to that pin**. The duty cycle of the PWM signal (the proportion of time the signal is high vs. low in each cycle) can be varied to **modulate the volume**, while the frequency of the PWM signal (how fast the signal cycles between on and off) can determine the **pitch of the sound** produced.
+- **Audio Generation.** PWM can be used for simple audio generation. For example, by rapidly **turning a digital output pin on and off (using PWM)**, we can create **vibrations in a speaker connected to that pin**. The duty cycle of the PWM signal (the proportion of time the signal is high vs. low in each cycle) can be varied to **modulate the volume**, while the frequency of the PWM signal (how fast the signal cycles between on and off) can determine the **pitch of the sound** produced.
 
 ***
 
