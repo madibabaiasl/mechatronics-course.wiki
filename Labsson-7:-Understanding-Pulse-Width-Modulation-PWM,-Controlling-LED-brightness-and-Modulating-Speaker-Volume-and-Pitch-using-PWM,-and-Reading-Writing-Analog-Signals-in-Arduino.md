@@ -154,7 +154,7 @@ What to submit:
 
 Here, you will learn how to control the volume and pitch of a sound produced by a speaker connected to an Arduino. 
 
-**Hardware setup:** Connect one terminal of the 8 Ohm Mini Speaker (its impedance is 8 ohms) to a PWM-capable digital pin (e.g., pin 9) on the Arduino and connect the other pin through a current limiting resistor to the ground. Explain why you need this current-limiting resistor.
+**Hardware setup:** Connect one terminal of the 8 Ohm Mini Speaker (its impedance is 8 ohms) to a PWM-capable digital pin (e.g., pin 9) on the Arduino and connect the other pin through a current limiting resistor to the ground. **Explain why you need this current-limiting resistor.**
 
 <figure>
 <p align="center">
