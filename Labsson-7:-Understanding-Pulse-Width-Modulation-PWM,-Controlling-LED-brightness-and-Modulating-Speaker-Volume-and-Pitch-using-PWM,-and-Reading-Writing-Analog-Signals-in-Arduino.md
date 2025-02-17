@@ -198,7 +198,7 @@ After the successful implementation of this part, now amplify the generated musi
 
 <figure>
 <p align="center">
-<img width="392" alt="audio_amplifier" src="https://github.com/user-attachments/assets/434ee065-f1d1-4921-9509-d70e824a9159">
+<img width="470" alt="audio_amplifier" src="https://github.com/user-attachments/assets/434ee065-f1d1-4921-9509-d70e824a9159">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
