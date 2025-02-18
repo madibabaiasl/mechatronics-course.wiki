@@ -70,6 +70,8 @@ int length = sizeof(arrayName) / sizeof(arrayName[0]);
 ```
 In the code above, `size(arrayName)` gets the total bytes of the array, and `sizeof(arrayName[0])` gets the bytes of one element. This byte size is the memory size in bytes of a variable or data type, which depends on the microcontroller type. The following numbers are for Uno's microcontroller, which is ATmega328P. `char` is 1 byte, `int` is 2 bytes, `float` is 4 bytes, etc. **Explain why the above code gives the length of an array.** 
 
+**Note:** You can implement the project above **using different methods**. As an example, look at the **fading** example from Arduino and see how it is implemented using two `for` loops. 
+
 ***
 
 In the above warmup activity, you created **analog-like signals** **from digital pins of Arduino**. In other words, the Arduino's digital pins that were capable of PWM were used to **generate signals that mimic analog output**. 
