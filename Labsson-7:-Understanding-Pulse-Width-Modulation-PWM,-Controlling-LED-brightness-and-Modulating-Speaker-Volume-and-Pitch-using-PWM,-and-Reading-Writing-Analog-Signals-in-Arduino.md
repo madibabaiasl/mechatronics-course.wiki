@@ -212,6 +212,15 @@ Turn the gain knob to control the volume of the amplified sound output. Note tha
 
 <!-- 2. **Controlling the perceived volume of the sound:** Use the `analogWrite()` function that we learned in this lesson to control the perceived volume of the sound by adjusting the **duty cycle of the PWM signal sent to the speaker**. By varying the duty cycle, we can alter the amount of time the signal is in the `HIGH` state versus the `LOW` state within each cycle, which changes the average power delivered to the speaker. Note that this technique doesn't adjust the sound wave's amplitude directly but modifies the power output to the speaker, thereby affecting the loudness of the sound produced. -->
 
+**Note:** The difference between PWM and the `tone()` function:
+
+<figure>
+<p align="center">
+<img width="565" alt="pwm_vs_tone" src="https://github.com/user-attachments/assets/6aa560dc-6d2e-41d0-a432-4d095d3970b7">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
 ***
 
 ### PWM Limitations
