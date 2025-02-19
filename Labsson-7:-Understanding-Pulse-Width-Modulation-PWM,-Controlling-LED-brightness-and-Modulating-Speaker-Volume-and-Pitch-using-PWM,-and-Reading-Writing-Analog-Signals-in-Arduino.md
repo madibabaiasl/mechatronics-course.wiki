@@ -251,8 +251,8 @@ Again go to Labsson 2 and review how a "pot" works (include a short review in yo
 - After wiring your potentiometer, you can use the same method above about reading the analog inputs to display the output voltage of the potentiometer. Rotate the knob to get different voltage readings on the serial monitor.
 
 **Questions:** 
-1. Print out the value that Arduino reads from the analog input. What is the minimum value and what is the maximum values. 
-2. Now, convert this digital value that serial monitor shows back to the analog voltage. What is the minimum and maximum values. 
+1. Print out the value that Arduino reads from the analog input. What is the minimum value and what is the maximum values. Make sure to provide screenshots.
+2. Now, convert this digital value that serial monitor shows back to the analog voltage. What is the minimum and maximum values. Make sure to provide code and screenshots in your report. 
 3. What is the potentiometer's role here? 
 
 - Now use this measured voltage from the potentiometer to control an LED's state. Implement a code segment that lights up the LED `if` the voltage surpasses a specific threshold (say 4 volts). Don't forget to use a current limiting resistor for the LED, initialize the LED pin, and also turn off the LED `if` the voltage is below 4 volts. Feel free to play around with different conditions for the `if` statement. 
