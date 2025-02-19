@@ -246,8 +246,10 @@ Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/
 
 **Class Activity: Measuring the voltage output of a potentiometer**
 
+**What to submit:** photos of your implementations, your codes, calculations, screenshots of serial monitor and answers to questions
+
 Again go to Labsson 2 and review how a "pot" works (include a short review in your report as well). Now do these things:
-- Based on what you have learned in Labsson 2 and this lesson about analog inputs, explain how you can hook up a pot to Arduino. Implement this using a pot, breadboard and Arduino.  
+- Based on what you have learned in Labsson 2 and this lesson about analog inputs, explain how you can hook up a pot to Arduino. Implement this using a pot, breadboard and Arduino. Make sure to provide a photo of your implementation in your report.   
 - After wiring your potentiometer, you can use the same method above about reading the analog inputs to display the output voltage of the potentiometer. Rotate the knob to get different voltage readings on the serial monitor.
 
 **Questions:** 
