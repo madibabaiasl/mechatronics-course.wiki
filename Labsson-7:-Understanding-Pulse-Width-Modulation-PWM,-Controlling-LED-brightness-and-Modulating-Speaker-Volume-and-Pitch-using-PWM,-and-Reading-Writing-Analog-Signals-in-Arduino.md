@@ -21,12 +21,12 @@ analogWrite(pin, value);
 Where pin is the number of the **PWM capable pin** you want to write to, and value is the duty cycle between **0 (always off)** and **255 (always on)**.
 
 ***
-Explain why 0 volts corresponds to 0 and 5 V corresponds to 255 (think about the number of bits used to code the voltages between 0 volts and 5 volts). What about the voltages in between? Make sure to provide a mathematical relationship for converting known voltages to their corresponding PWM values and PWM values to their corresponding voltages. (**points**) 
+Explain why 0 volts corresponds to 0 and 5 V corresponds to 255 (think about the number of bits used to code the voltages between 0 volts and 5 volts). What about the voltages in between? Make sure to provide a mathematical relationship for converting known voltages to their corresponding PWM values and PWM values to their corresponding voltages. (**5 points**) 
 ***
 
 Now to understand how `analogWrite()` works, do the following simple activity. 
 
-**Class Activity: LED Brightness Control using PWM in Arduino (points)**
+**Class Activity: LED Brightness Control using PWM in Arduino (15 points)**
 
 **What to submit:**
 - A video showing the correct function and then briefly showing and explaining your two codes. Make sure to answer the question below when explaining the later code. 
@@ -107,7 +107,7 @@ Because as we discussed, it is a **simulated analog signal** out of the **digita
 
 ***
 
-Given our discussion on PWM above, if we write the `analogWrite(pin, 20)` command, what would be the **waveform** of the PWM signal produced by the digital pin, and what **analog voltage level** is it effectively **simulating**? How about `analogWrite(pin, 200)`? Make sure to calculate the duty cycles and effective voltages (**points**)
+Given our discussion on PWM above, if we write the `analogWrite(pin, 20)` command, what would be the **waveform** of the PWM signal produced by the digital pin, and what **analog voltage level** is it effectively **simulating**? How about `analogWrite(pin, 200)`? Make sure to calculate the duty cycles and effective voltages (**5 points**)
 
 ***
 
@@ -150,7 +150,7 @@ As we saw in the warmup activity, Arduino boards have **built-in PWM capability*
 
 ***
 
-**Class Activity: Modulating Speaker Volume and Pitch with Arduino (points)**
+**Class Activity: Modulating Speaker Volume and Pitch with Arduino (20 points)**
 
 **What to submit:**
 - Videos showing that the requested parts work and a brief explanation of the codes.
@@ -224,7 +224,7 @@ Turn the gain knob to control the volume of the amplified sound output. Note tha
 In the previous labsson, we could read a digital voltage (0 or 1) from a pushbutton using `digitalRead()` command. Here, we want to know how to read **analog voltages** because suppose that you have a **sensor** that changes its **resistance** based on environmental factors like temperature, light, or moisture. This change in **resistance affects the voltage across the sensor**. By reading these voltage variations with an Arduino's analog pin, we can interpret the sensor's data to quantify the changes in the environment. 
 
 ***
-**Class Activity:** Reading the voltage (basically a voltmeter) from a voltage divider output using Arduino (**points**)
+**Class Activity:** Reading the voltage (basically a voltmeter) from a voltage divider output using Arduino (**20 points**)
 
 **What to submit:** A photo of your implementation, your code, calculations, screenshots of serial monitor and answers to questions
 
@@ -244,7 +244,7 @@ Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/
 
 ***
 
-**Class Activity: Measuring the voltage output of a potentiometer (points)**
+**Class Activity: Measuring the voltage output of a potentiometer (20 points)**
 
 **What to submit:** Photos of your implementations, your codes, calculations, screenshots of serial monitor, videos if asked with brief explanation of the code and answers to questions
 
