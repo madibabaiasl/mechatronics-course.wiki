@@ -235,13 +235,8 @@ Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/
 - In the `void loop()`:
   - Read the Analog Input: `int varName = analogRead(A0);` Note: `analogRead(A0);` reads the voltage at the analog input pin A0, where your voltage divider is connected. The Arduino **converts this analog voltage into a digital value** (ranging from 0 to 1023) which is stored in the variable (`varName`). This conversion is based on the reference voltage of 5V (for most Arduino boards), where 0 corresponds to 0V and 1023 corresponds to 5V. Print this number on the serial monitor and see what number the Arduino is reading. 
   - Write a line of code that converts the digital value to the corresponding voltage. In other words, this line should convert the digital value that you read between 0-1023 back into the corresponding voltage value in volts. 
-  - Print the Voltage to the Serial Monitor (**calculate the expected voltage** and show that it is equal to the voltage that the serial monitor shows): 
-
-```cpp
-Serial.print("Voltage: ");
-Serial.println(voltage);
-```
-  - Do not forget to implement delay between readings. 
+  - Print the Voltage to the Serial Monitor, calculate the expected voltage and show that it is equal to the voltage that the serial monitor shows.
+  - Do not forget to implement a delay between readings. 
 
 **Question:** The Arduino's Analog to Digital Converter (ADC) represent analog voltage levels with digital values ranging from 0 to 1023. This means that the ADC divides the voltage range it can read (0V to 5V for many Arduino boards) into 1024 discrete steps. How many bits does the Arduino's analog to digital converter (ADC) use to represent analog voltage levels?
 
