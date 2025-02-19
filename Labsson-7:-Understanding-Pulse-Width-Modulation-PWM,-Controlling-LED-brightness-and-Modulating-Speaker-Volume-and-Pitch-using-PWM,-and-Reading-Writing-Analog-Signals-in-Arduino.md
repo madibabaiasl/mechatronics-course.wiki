@@ -226,7 +226,7 @@ In the previous labsson, we could read a digital voltage (0 or 1) from a pushbut
 ***
 **Class Activity:** Reading the voltage (basically a voltmeter) from a voltage divider output using Arduino (**points**)
 
-**What to submit:** a photo of your implementation, your code, calculations, and answers to questions
+**What to submit:** A photo of your implementation, your code, calculations, screenshots of serial monitor and answers to questions
 
 Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-2:-Resistors,-Variable-Resistors-AKA-Potentiometers,-and-Resistor-Ratings) and implement the voltage divider circuit. Then do the following:
 
