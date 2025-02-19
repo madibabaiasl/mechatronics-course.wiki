@@ -244,7 +244,7 @@ Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/
 
 ***
 
-**Class Activity: Measuring the voltage output of a potentiometer**
+**Class Activity: Measuring the voltage output of a potentiometer (points)**
 
 **What to submit:** photos of your implementations, your codes, calculations, screenshots of serial monitor and answers to questions
 
