@@ -188,7 +188,7 @@ void loop() {
 }
 ```
 
-**Note:** `tone(pin, frequency, duration);` plays a tone with a specific frequency and for the specified duration. 
+**Note:** `tone(pin, frequency, duration);` plays a tone with a specific frequency and for the specified duration. The `tone()` function generates a square wave at a specified frequency using a timer on the specified pin. It resembles PWM but its duty cycle is always 50%.
 
 Now use this `tone()`, and `noTone()` functions to generate music. Here is an idea of how to do it (**disclaimer**: I am not a musician so feel free to add anything needed just in case I missed it):
 
