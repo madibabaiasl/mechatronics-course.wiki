@@ -240,7 +240,7 @@ Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/
   - Print the Voltage to the Serial Monitor, calculate the expected voltage and show that it is equal to the voltage that the serial monitor shows.
   - Do not forget to implement a delay between readings. 
 
-**Question:** The Arduino's Analog to Digital Converter (ADC) represent analog voltage levels with digital values ranging from 0 to 1023. This means that the ADC divides the voltage range it can read (0V to 5V for many Arduino boards) into 1024 discrete steps. How many bits does the Arduino's analog to digital converter (ADC) use to represent analog voltage levels?
+**Question:** The Arduino's Analog to Digital Converter (ADC) represents analog voltage levels with digital values ranging from 0 to 1023. This means that the ADC divides the voltage range it can read (0V to 5V for many Arduino boards) into 1024 discrete steps. How many bits does the Arduino's analog-to-digital converter (ADC) use to represent analog voltage levels?
 
 ***
 
