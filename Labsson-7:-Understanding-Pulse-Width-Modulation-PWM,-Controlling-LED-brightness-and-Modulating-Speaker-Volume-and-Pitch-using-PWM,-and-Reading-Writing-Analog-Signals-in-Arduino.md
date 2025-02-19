@@ -258,14 +258,7 @@ Again go to Labsson 2 and review how a "pot" works (include a short review in yo
 3. What is the potentiometer's role here? 
 
 - Now use this measured voltage from the potentiometer to control an LED's state. Implement a code segment that lights up the LED `if` the voltage surpasses a specific threshold (say 4 volts). Don't forget to use a current limiting resistor for the LED, initialize the LED pin, and also turn off the LED `if` the voltage is below 4 volts. Feel free to play around with different conditions for the `if` statement. Provide your circuit, code, and a video of your implementation. 
-- Now, see if you can use the read values from the analog input to create a Dimmable LED where the LED's brightness is gradually changing. Note that Arduino changes the voltage read from the analog input (using `analogRead()` command) to a number between 0 and 1023. However, when you want to `analogWrite()` to an LED, the range will be between 0 and 255.  So, the value read from the analog input needs to be **mapped from a range of 0 to 1023 to a range of 0 to 255** (find the equation of the line):
-
-<figure>
-<p align="center">
-<img width="392" alt="mapping analogread to analogwrite" src="https://github.com/madibabaiasl/mechatronics-course/assets/118206851/eca38309-62ae-4ab3-89d2-d2d900d9dbfb">
-<figcaption> <p align="center"></figcaption> </p>
-</p>
-</figure>
+- Now, see if you can use the read values from the analog input to create a Dimmable LED where the LED's brightness is gradually changing. Note that Arduino changes the voltage read from the analog input (using `analogRead()` command) to a number between 0 and 1023. However, when you want to `analogWrite()` to an LED, the range will be between 0 and 255.  So, the value read from the analog input needs to be **mapped from a range of 0 to 1023 to a range of 0 to 255**.
 
 ***
 
