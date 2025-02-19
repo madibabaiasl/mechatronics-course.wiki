@@ -224,7 +224,9 @@ Turn the gain knob to control the volume of the amplified sound output. Note tha
 In the previous labsson, we could read a digital voltage (0 or 1) from a pushbutton using `digitalRead()` command. Here, we want to know how to read **analog voltages** because suppose that you have a **sensor** that changes its **resistance** based on environmental factors like temperature, light, or moisture. This change in **resistance affects the voltage across the sensor**. By reading these voltage variations with an Arduino's analog pin, we can interpret the sensor's data to quantify the changes in the environment. 
 
 ***
-**Class Activity:** Reading the voltage (basically a voltmeter) from a voltage divider output using Arduino
+**Class Activity:** Reading the voltage (basically a voltmeter) from a voltage divider output using Arduino (**points**)
+
+**What to submit:** a photo of your implementation, your code, calculations, and answers to questions
 
 Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-2:-Resistors,-Variable-Resistors-AKA-Potentiometers,-and-Resistor-Ratings) and implement the voltage divider circuit. Then do the following:
 
