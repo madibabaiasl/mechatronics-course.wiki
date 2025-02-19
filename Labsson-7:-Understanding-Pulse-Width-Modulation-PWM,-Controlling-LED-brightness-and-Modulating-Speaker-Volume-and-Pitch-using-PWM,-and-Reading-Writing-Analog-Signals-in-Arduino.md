@@ -174,7 +174,7 @@ Here, you will learn how to control the volume and pitch of a sound produced by 
 
 
 ```cpp
-int speakerPin = 9; // Connect a speaker to digital pin 9 or any PWM capable pin
+int speakerPin = 9; 
 
 void setup() {
   // No setup needed for this example
