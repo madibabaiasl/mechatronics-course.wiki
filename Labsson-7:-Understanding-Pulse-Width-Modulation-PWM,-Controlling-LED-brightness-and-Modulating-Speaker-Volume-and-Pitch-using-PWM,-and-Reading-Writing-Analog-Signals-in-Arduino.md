@@ -26,11 +26,11 @@ Explain why 0 volts corresponds to 0 and 5 V corresponds to 255 (think about the
 
 Now to understand how `analogWrite()` works, do the following simple activity. 
 
-**Class Activity: LED Brightness Control using PWM in Arduino**
+**Class Activity: LED Brightness Control using PWM in Arduino (points)**
 
 **What to submit:**
-- A video showing the correct function and then briefly showing and explaining your two codes. Make sure to answer the question below when explaining the later code (**points**). 
-- Your codes (**points**). 
+- A video showing the correct function and then briefly showing and explaining your two codes. Make sure to answer the question below when explaining the later code. 
+- Your codes. 
 
 In this activity, you will understand **how Pulse Width Modulation (PWM) works** and how it can be used to control the brightness of an LED using the `analogWrite()` function in Arduino. You will manipulate the brightness levels of an LED by changing the **duty cycle of a PWM signal**.
 
@@ -150,12 +150,12 @@ As we saw in the warmup activity, Arduino boards have **built-in PWM capability*
 
 ***
 
-**Class Activity: Modulating Speaker Volume and Pitch with Arduino**
+**Class Activity: Modulating Speaker Volume and Pitch with Arduino (points)**
 
 **What to submit:**
-- Videos showing that the requested parts work and a brief explanation of the codes (**points**).
-- Codes (**points**). 
-- Make sure to answer the questions in your report (**points**). 
+- Videos showing that the requested parts work and a brief explanation of the codes.
+- Codes. 
+- Make sure to answer the questions in your report. 
 
 Here, you will learn how to control the volume and pitch of a sound produced by a speaker connected to an Arduino. 
 
@@ -246,7 +246,7 @@ Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/
 
 **Class Activity: Measuring the voltage output of a potentiometer (points)**
 
-**What to submit:** Photos of your implementations, your codes, calculations, screenshots of serial monitor, videos if asked and answers to questions
+**What to submit:** Photos of your implementations, your codes, calculations, screenshots of serial monitor, videos if asked with brief explanation of the code and answers to questions
 
 Again go to Labsson 2 and review how a "pot" works (include a short review in your report as well). Now do these things:
 - Based on what you have learned in Labsson 2 and this lesson about analog inputs, explain how you can hook up a pot to Arduino. Implement this using a pot, breadboard and Arduino. Make sure to provide a photo of your implementation in your report.   
@@ -257,8 +257,8 @@ Again go to Labsson 2 and review how a "pot" works (include a short review in yo
 2. Now, convert this digital value that serial monitor shows back to the analog voltage. What is the minimum and maximum values. Make sure to provide code and screenshots in your report. 
 3. What is the potentiometer's role here? 
 
-- Now use this measured voltage from the potentiometer to control an LED's state. Implement a code segment that lights up the LED `if` the voltage surpasses a specific threshold (say 4 volts). Don't forget to use a current limiting resistor for the LED, initialize the LED pin, and also turn off the LED `if` the voltage is below 4 volts. Feel free to play around with different conditions for the `if` statement. Provide your circuit, code, and a video of your implementation. 
-- Now, see if you can use the read values from the analog input to create a Dimmable LED where the LED's brightness is gradually changing. Note that Arduino changes the voltage read from the analog input (using `analogRead()` command) to a number between 0 and 1023. However, when you want to `analogWrite()` to an LED, the range will be between 0 and 255.  So, the value read from the analog input needs to be **mapped from a range of 0 to 1023 to a range of 0 to 255**. Submit your calculation, code, and a video of the implementation. 
+- Now use this measured voltage from the potentiometer to control an LED's state. Implement a code segment that lights up the LED `if` the voltage surpasses a specific threshold (say 4 volts). Don't forget to use a current limiting resistor for the LED, initialize the LED pin, and also turn off the LED `if` the voltage is below 4 volts. Feel free to play around with different conditions for the `if` statement. Provide your circuit, code, and a video of your implementation with a brief explanation of the code. 
+- Now, see if you can use the read values from the analog input to create a Dimmable LED where the LED's brightness is gradually changing. Note that Arduino changes the voltage read from the analog input (using `analogRead()` command) to a number between 0 and 1023. However, when you want to `analogWrite()` to an LED, the range will be between 0 and 255.  So, the value read from the analog input needs to be **mapped from a range of 0 to 1023 to a range of 0 to 255**. Submit your calculation, code, and a video of the implementation with a brief explanation of the code. 
 
 ***
 
