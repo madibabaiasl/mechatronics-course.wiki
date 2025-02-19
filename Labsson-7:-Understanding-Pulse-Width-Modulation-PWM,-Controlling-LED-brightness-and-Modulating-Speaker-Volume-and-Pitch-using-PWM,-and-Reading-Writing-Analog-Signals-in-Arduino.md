@@ -262,9 +262,17 @@ Again go to Labsson 2 and review how a "pot" works (include a short review in yo
 
 ***
 
-## Guidelines for the lab report
+## Guidelines for the labsson 7 report
 
-- The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
-- **Submit your code** as well. You can send a link to a GitHub repository or directly submit your Arduino code. 
+- The grading criteria are as follows:
+  - Abstract (5 points)
+  - Each activity and question according to respective points mentioned throughout the text (total = 85 points)
+  - A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
+  - References (disclose the use of AI) (5 points)
+
+- Some notes: 
+  - You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video.
+  - The code can be submitted as a separate file or as a GitHub link. 
+  - Creative twists to projects have extra credits. 
 
 Good luck!
