@@ -216,7 +216,7 @@ Turn the gain knob to control the volume of the amplified sound output. Note tha
 
 <figure>
 <p align="center">
-<img width="565" alt="pwm_vs_tone" src="https://github.com/user-attachments/assets/6aa560dc-6d2e-41d0-a432-4d095d3970b7">
+<img width="848" alt="pwm_vs_tone" src="https://github.com/user-attachments/assets/6aa560dc-6d2e-41d0-a432-4d095d3970b7">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
