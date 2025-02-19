@@ -6,7 +6,7 @@ In this labsson, we will become familiar with **Pulse Width Modulation (PWM)** w
 
 `analogWrite()` is used to output a **simulated analog value** using Pulse Width Modulation (PWM) (we'll see what it is in a bit) on a specified **digital pin**. Unlike `digitalWrite()`, which can only output a `HIGH` or `LOW` state, `analogWrite()` can simulate **varying levels of voltage** by **rapidly switching the output between `HIGH` and `LOW` at a duty cycle corresponding to the desired analog value**. This is particularly useful for controlling the **brightness of LEDs** or **the speed of motors**.
 
-It’s important to note that **not all digital pins support PWM**. Only specific pins are **PWM capable** (3, 5, 6, 9, 10, and 11 on the Uno). Key Differences Between `digitalWrite()` and `analogWrite()` are:
+It’s important to note that **not all digital pins support PWM**. Only specific pins are **PWM capable** (3, 5, 6, 9, 10, and 11 on the Uno). When some digital pins support PWM, it means they can output a Pulse Width Modulated (PWM) signal using hardware timers. Key Differences Between `digitalWrite()` and `analogWrite()` are:
 
 - `digitalWrite()` can only set a pin to `HIGH` or `LOW`, while `analogWrite()` can **vary** the output in a range from **0 to 255**.
 - Not all pins support `analogWrite()` since it requires PWM capability, but all digital pins support `digitalWrite()`.
