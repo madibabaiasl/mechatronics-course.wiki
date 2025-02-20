@@ -170,7 +170,7 @@ Here, you will learn how to control the volume and pitch of a sound produced by 
 
 **Software:** 
 
-**Controlling the pitch of the sound:** In the Arduino, you can use the `tone()` function to **generate a square wave of the specified frequency** (and thus a specific tone) on a pin. Internally, this function utilizes PWM to create the sound frequencies. Here is an example code (try to change the frequency to have sounds with different pitches):
+**Controlling the pitch of the sound:** In the Arduino, you can use the `tone()` function to **generate a square wave of the specified frequency** (and thus a specific tone) on a pin. Here is an example code (try to change the frequency to have sounds with different pitches):
 
 
 ```cpp
@@ -188,7 +188,7 @@ void loop() {
 }
 ```
 
-**Note:** `tone(pin, frequency, duration);` plays a tone with a specific frequency and for the specified duration. The `tone()` function generates a square wave at a specified frequency using a timer on the specified pin. It resembles PWM but its duty cycle is always 50%.
+**Note:** `tone(pin, frequency, duration);` plays a tone with a specific frequency and for the specified duration. The `tone()` function generates a square wave at a specified frequency using a timer on the specified pin. It resembles PWM, but its duty cycle is always 50%.
 
 Now use this `tone()`, and `noTone()` functions to generate music. Here is an idea of how to do it (**disclaimer**: I am not a musician so feel free to add anything needed just in case I missed it):
 
@@ -220,6 +220,44 @@ Turn the gain knob to control the volume of the amplified sound output. Note tha
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
+
+Based on the above differences, explain the difference between the following codes:
+
+```cpp
+int speakerPin = 3; 
+
+void setup() {
+  // No setup needed for this example
+}
+
+void loop() {
+analogWrite(speakerPin,200);
+delay(1000);
+analogWrite(speakerPin,100);
+delay(1000);
+analogWrite(speakerPin,0);
+delay(1000);
+}
+
+```
+
+And
+
+```cpp
+int speakerPin = 3; 
+
+void setup() {
+  // No setup needed for this example
+}
+
+void loop() {
+ tone(speakerPin, 440); // Generate a 440 Hz tone
+  delay(1000); // Play the tone for 1 second
+  noTone(speakerPin); // Stop playing the tone
+  delay(1000); // Pause for 1 second
+}
+
+```
 
 ***
 
