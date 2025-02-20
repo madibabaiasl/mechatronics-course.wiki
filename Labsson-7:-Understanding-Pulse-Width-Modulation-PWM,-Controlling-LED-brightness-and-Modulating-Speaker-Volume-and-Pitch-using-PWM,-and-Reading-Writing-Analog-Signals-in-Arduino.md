@@ -150,7 +150,7 @@ As we saw in the warmup activity, Arduino boards have **built-in PWM capability*
 
 ***
 
-**Class Activity: Modulating Speaker Volume and Pitch with Arduino (20 points)**
+**Class Activity: Modulating Speaker Volume and Pitch with Arduino (15 points)**
 
 **What to submit:**
 - Videos showing that the requested parts work and a brief explanation of the codes.
