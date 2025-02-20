@@ -210,8 +210,6 @@ After the successful implementation of this part, now amplify the generated musi
 
 Turn the gain knob to control the volume of the amplified sound output. Note that this module is designed to drive speakers, and it already limits the output current to safe levels, so you do not need a current-limiting resistor in this case. This module works with high-impedance speakers like the one that we have since it only supplies a limited power (0.5 W - 1 W max), and if the speaker is low impedance and it draws more current than the module can safely provide, it can damage the amplifier module.   
 
-<!-- 2. **Controlling the perceived volume of the sound:** Use the `analogWrite()` function that we learned in this lesson to control the perceived volume of the sound by adjusting the **duty cycle of the PWM signal sent to the speaker**. By varying the duty cycle, we can alter the amount of time the signal is in the `HIGH` state versus the `LOW` state within each cycle, which changes the average power delivered to the speaker. Note that this technique doesn't adjust the sound wave's amplitude directly but modifies the power output to the speaker, thereby affecting the loudness of the sound produced. -->
-
 **Note:** The difference between PWM and the `tone()` function:
 
 <figure>
@@ -258,6 +256,8 @@ void loop() {
 }
 
 ```
+
+You can watch a cool animation of how a speaker works [HERE](https://youtu.be/RxdFP31QYAg). 
 
 ***
 
