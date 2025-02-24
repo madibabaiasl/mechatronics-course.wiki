@@ -81,7 +81,7 @@ DC motors come in various types, each designed to serve specific applications an
 
 ### Some Basic Principles
 
-Let's start with a touch of nostalgia and a dash of science. Remember when you were a child, and you created a **simple electromagnet**? You took a nail, wrapped a wire around it, and connected the ends of the wire to a battery. You observed that the nail became a magnet, capable of picking up small metal objects. This experiment was your first encounter with electromagnetics:
+Let's start with a touch of nostalgia and a dash of science. Remember when you were a child, and you created a **simple electromagnet**? You took a nail, wrapped a wire around it, and connected the ends of the wire to a battery. You observed that the nail became a magnet, capable of picking up small metal objects. This experiment was your first encounter with electromagnetism:
 
 <figure>
 <p align="center">
@@ -94,7 +94,7 @@ Here, the **electric current** flowing through the inductor **created a magnetic
 
 ![electromagnet_childhood_experiment](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/f2708415-d0b4-4498-8779-5a3546410ac0)
 
-**Alternatively**, the process of **electromagnetic induction** can be observed from another perspective: instead of running an electric current through an inductor to create a magnetic field, imagine **moving a magnet around an inductor** (a coil of wire). This movement **induces an electric current in the inductor**. 
+**Alternatively**, instead of running an electric current through an inductor to create a magnetic field, imagine **moving a magnet around an inductor** (a coil of wire). This movement **induces an electric current in the inductor** (electromagnetic induction). 
 
 ![electromagnetism_faraday_law](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/0e7d0b82-9d33-4a45-90bc-601e366bedd6)
 
