@@ -25,7 +25,7 @@ For the above reason, we use a **motor driver like the L293D IC**, which **can h
 
 ***
 
-(**points**) First, look up the requirements of the DC motor (look for voltage and stall current ratings) in your kit and make sure that the L293D motor driver (look for the current it can supply and its operational voltage) and the power supply module (what were the most important factors in choosing a power supply?) can provide those requirements.
+(**points**) First, look up the requirements of the DC motor (look for voltage and stall current ratings) in your kit and make sure that the L293D motor driver (look for the current it can supply and its operational voltage) and the power supply module (remember the important ratings?) can provide those requirements.
 - What does the stall current of the dc motor mean?
 - Can you use the aforementioned components to operate a 10 HP (horsepower) DC motor? Why? 
 
