@@ -6,6 +6,11 @@ Building upon this foundational knowledge, in this labsson, we aim to further st
 
 ## Warm-Up Activity: Controlling DC Motor Speed and Direction
 
+**What to submit: (points)**
+- A video implementation along with brief explanation of the code. 
+- Your code. 
+- Answer to questions. 
+
 **Objective:** This activity aims to introduce you to the basics of **controlling a DC motor's speed and direction using an Arduino**. By engaging in this exercise, you will learn how to use **digital** and **PWM signals** to manipulate a motor's operational characteristics.
 
 **Materials Needed:**
