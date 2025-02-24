@@ -66,7 +66,7 @@ The first step to control the speed and direction of your DC motor is to build t
 1. Setup your pins. Assign two digital pins to controlling the motor's rotation direction and assign one PWM pin to control the motor's speed. Also declare and initialize a variable for motor speed (that will take a number between 0-255). 
 2. In the `setup()` function, define your pin modes (you know the drill). 
 3. In the `loop()` function, write the code to control the direction and speed of the dc motor. 
-4. Now upload the code to your Arduino board. Experiment by changing the speed value to see how it affects the motor's speed. How low can you get with this number? Why?
+4. Now upload the code to your Arduino board. Experiment by changing the PWM values to see how it affects the motor's speed. How low can you get with this number? Why?
 5. Reverse the motor's direction by swapping the `HIGH` and `LOW` states assigned to direction pins. 
 6. Feel free to **play around** with the code to achieve different actions from the motor. For example, write a couple lines of code and try to turn off the DC motor after continuous rotation for some time.  
  
