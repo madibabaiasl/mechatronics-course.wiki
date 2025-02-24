@@ -72,6 +72,9 @@ The first step to control the speed and direction of your DC motor is to build t
  
 ## Some Physics Behind DC Motors
 
+Let's first watch a short video together:
+https://youtu.be/CWulQ1ZSE3c
+
 DC motors come in various types, each designed to serve specific applications and operational requirements. Whether it's the simplicity of a **brushed motor**, or the efficiency of a brushless motor, the **underlying principles of operation** remain consistent across all the variations. In this part, we will first study the **core principles** that govern the operation of DC motors. These principles are universal and lay the foundation for understanding how these motors convert **electrical energy** into **mechanical motion**. While our focus will predominantly be on **brushed DC motors**, it's important to remember that the concepts we cover are applicable to all types of DC motors.
 
 ***
