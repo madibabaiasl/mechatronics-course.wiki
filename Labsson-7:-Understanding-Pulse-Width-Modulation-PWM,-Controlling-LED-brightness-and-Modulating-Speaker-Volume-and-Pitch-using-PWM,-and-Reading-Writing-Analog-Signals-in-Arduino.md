@@ -319,7 +319,7 @@ Again go to Labsson 2 and review how a "pot" works (include a short review in yo
   - References (disclose the use of AI) (5 points)
 
 - Some notes: 
-  - You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video.
+  - You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video. You can also directly upload it to the assignment.
   - The code can be submitted as a separate file or as a GitHub link. 
   - Creative twists to projects have extra credits. 
 
