@@ -235,7 +235,9 @@ The L298N module that incorporates the above IC looks like this:
 
 Based on what you have learned about L293D, drive your motor using this module. **You may need a power supply more than 5v** to run the motor efficiently. Connect the positive side of the rail to 12v on L298N, and supply a voltage more than 5v say 6 v. Note that EN is short for Enable and it will power the motor. We saw that we can send a PWM to turn the motor on and off really fast to control the speed. 
 
-Note: L293D and L298N are two examples of DC motor drivers. There are newer versions of motor drivers but the underlying principles in all of them are the same. Examples can be seen in the link below that are newer versions of motor drivers:
+**Notes on some of the jumpers on the driver:** The L298N motor driver module often comes with jumpers on some of its pins, mainly for configuring the built-in 5V regulator and controlling motor speed settings. The 5V EN (Enable) Jumper enables L298N’s onboard 5V regulator, meaning it provides 5V output. If the jumper is removed, the user must supply an external 5V power source to the module. If motor enable jumpers (EN A & EN B) are present, then the motor channels (A and B) are always enabled. If removed, the enable pins must be controlled using a PWM signal to vary motor speed.
+
+**Note:** L293D and L298N are two examples of DC motor drivers. There are newer versions of motor drivers but the underlying principles in all of them are the same. Examples can be seen in the link below that are newer versions of motor drivers:
 
 https://www.pololu.com/category/11/brushed-dc-motor-drivers
 
