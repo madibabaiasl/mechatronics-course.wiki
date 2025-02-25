@@ -243,6 +243,11 @@ https://www.pololu.com/category/11/brushed-dc-motor-drivers
 
 ## Class Activity: Control the Speed and Direction of the DC Motor Using a Potentiometer
 
+What to submit: (**points**)
+- A video implementation along with a brief explanation of the code.
+- Your code.
+- Answer to questions
+
 Now get inspiration from the dimmable LED project and design a circuit to control the speed/direction of the DC motor using a potentiometer. Imagine what your motor should do when you turn the knob (its value changes between 0 and 1023 as you saw before) and design your own project. Note that this method is applicable to many projects for example you can control the tone of a buzzer using this method as well. 
 
 ## Guidelines for the lab report
