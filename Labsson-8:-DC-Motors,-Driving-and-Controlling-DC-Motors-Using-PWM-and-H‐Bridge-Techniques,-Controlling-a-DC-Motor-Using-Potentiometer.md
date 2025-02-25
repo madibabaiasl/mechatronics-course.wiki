@@ -199,7 +199,7 @@ We have already studied that we can control the speed of a DC motor using a tech
 </p>
 </figure>
 
-The **L293D IC** that we used in the warmup activity has an inner **H-bridge** that uses the same principle above to control the speed and direction of the DC motors. As we saw, it has **two H-bridges**, meaning it can control **two DC motors** simultaneously in both clockwise and counterclockwise directions. In the link below, you can see the inner circuit of the L293D IC that we used to drive the DC motor and how the H-bridge concept is used to change the motor direction:
+The **L293D IC** that we used in the warmup activity has an inner **H-bridge** that uses the same principle above to control DC motors. As we saw, it has **two H-bridges**, meaning it can control **two DC motors** simultaneously in both clockwise and counterclockwise directions. In the link below, you can see the inner circuit of the L293D IC that we used to drive the DC motor and how the H-bridge concept is used to change the motor direction:
 
 https://www.engineersgarage.com/l293d-pin-description-and-working/
 
