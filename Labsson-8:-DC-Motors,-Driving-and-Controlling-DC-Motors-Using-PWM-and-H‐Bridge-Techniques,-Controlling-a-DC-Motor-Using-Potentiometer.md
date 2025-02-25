@@ -184,9 +184,9 @@ At the start of this labsson, and in the warmup activity, we controlled the DC m
 
 The operation is as follows:
 
-- **Forward Direction (Clockwise Rotation for Motors):** To drive the motor in the forward direction, the upper-left and lower-right switches are closed (turned on), while the upper-right and lower-left switches are open (turned off). This configuration allows current to flow from the positive supply through the upper-left switch, through the motor, and then back to the negative supply through the lower-right switch, causing the motor to rotate in the desired direction.
+- **Forward Direction (Clockwise Rotation for Motors).** To drive the motor in the forward direction, the upper-left and lower-right switches are closed (turned on), while the upper-right and lower-left switches are open (turned off). This configuration allows current to flow from the positive supply through the upper-left switch, through the motor, and then back to the negative supply through the lower-right switch, causing the motor to rotate in the desired direction.
 
-- **Reverse Direction (Counterclockwise Rotation for Motors):** To drive the motor in the reverse direction, the upper-right and lower-left switches are closed, while the upper-left and lower-right switches are open. This arrangement reverses the polarity of the voltage across the motor, causing it to rotate in the opposite direction.
+- **Reverse Direction (Counterclockwise Rotation for Motors).** To drive the motor in the reverse direction, the upper-right and lower-left switches are closed, while the upper-left and lower-right switches are open. This arrangement reverses the polarity of the voltage across the motor, causing it to rotate in the opposite direction.
 
 **Speed Control Using PWM:**
 
