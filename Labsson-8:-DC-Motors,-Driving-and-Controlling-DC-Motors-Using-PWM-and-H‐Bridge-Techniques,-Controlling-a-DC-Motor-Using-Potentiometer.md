@@ -158,7 +158,7 @@ While brushed DC motors are among the most common and widely understood types of
 
 Brushless DC motors, for example, **eliminate the need for brushes and commutators** by using **electronic commutation**, which significantly reduces wear and increases efficiency, reliability, and lifespan. See a simulation at the link below:
 
-https://en.nanotec.com/knowledge-base/brushless-dc-motors-animation
+https://www.nanotec.com/us/en/knowledge-base/brushless-dc-motors-animation
 
 Coreless or ironless DC motors, on the other hand, feature a rotor without an iron core, which greatly reduces inertia, enabling very quick acceleration and deceleration. 
 
