@@ -6,7 +6,7 @@ Building upon this foundational knowledge, in this labsson, we aim to further st
 
 ## Warm-Up Activity: Controlling DC Motor Speed and Direction
 
-**What to submit: (points)**
+**What to submit: (21 points)**
 - A video implementation along with brief explanation of the code. 
 - Your code. 
 - Answer to questions. 
@@ -30,7 +30,7 @@ For the above reason, we use a **motor driver like the L293D IC**, which **can h
 
 ***
 
-(**points**) First, look up the requirements of the DC motor (look for voltage and stall current ratings) in your kit and make sure that the L293D motor driver (look for the current it can supply and its operational voltage) and the power supply module (remember the important ratings?) can provide those requirements. Write a summary of your findings here. 
+(**21 points**) First, look up the requirements of the DC motor (look for voltage and stall current ratings) in your kit and make sure that the L293D motor driver (look for the current it can supply and its operational voltage) and the power supply module (remember the important ratings?) can provide those requirements. Write a summary of your findings here. 
 
 - What does the stall current of the dc motor mean?
 - Can you use the aforementioned components to operate a 10 HP (horsepower) DC motor? Why? 
@@ -205,7 +205,7 @@ https://www.engineersgarage.com/l293d-pin-description-and-working/
 
 ## Class Activity: Controlling the Speed and Direction of the DC Motor with Another H-bridge Motor Driver IC L298N
 
-What to submit: (**points**)
+What to submit: (**21 points**)
 
 - A video implementation along with a brief explanation of the code.
 - Your code.
@@ -243,7 +243,7 @@ https://www.pololu.com/category/11/brushed-dc-motor-drivers
 
 ## Class Activity: Control the Speed and Direction of the DC Motor Using a Potentiometer
 
-What to submit: (**points**)
+What to submit: (**22 points**)
 - A video implementation along with a brief explanation of the code.
 - Your code.
 - Answer to questions
