@@ -162,8 +162,6 @@ https://www.nanotec.com/us/en/knowledge-base/brushless-dc-motors-animation
 
 Coreless or ironless DC motors, on the other hand, feature a rotor without an iron core, which greatly reduces inertia that enables very quick acceleration and deceleration. 
 
-In conclusion, while brushed DC motors are a staple in many applications due to their straightforward design and control, the evolving landscape of technology and applications continues to drive the development and adoption of **other types of DC motors**. However, at the heart of all these motors is the basic principle of **electromagnetic induction**. 
-
 ## Principles Behind DC Motor Control
 
 At the start of this labsson, and in the warmup activity, we controlled the DC motor's direction and speed. The speed and direction of a brushed DC motor can be controlled by varying the **voltage applied to the motor terminals** and **by reversing the polarity of the applied voltage**. This is typically achieved using electronic circuits such as **H-bridge configurations** and **pulse-width modulation (PWM) techniques.** 
