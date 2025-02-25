@@ -160,7 +160,7 @@ Brushless DC motors, for example, **eliminate the need for brushes and commutato
 
 https://www.nanotec.com/us/en/knowledge-base/brushless-dc-motors-animation
 
-Coreless or ironless DC motors, on the other hand, feature a rotor without an iron core, which greatly reduces inertia, enabling very quick acceleration and deceleration. 
+Coreless or ironless DC motors, on the other hand, feature a rotor without an iron core, which greatly reduces inertia that enables very quick acceleration and deceleration. 
 
 In conclusion, while brushed DC motors are a staple in many applications due to their straightforward design and control, the evolving landscape of technology and applications continues to drive the development and adoption of **other types of DC motors**. However, at the heart of all these motors is the basic principle of **electromagnetic induction**. 
 
