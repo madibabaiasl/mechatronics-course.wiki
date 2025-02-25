@@ -154,7 +154,7 @@ Brushed DC motors leverage the interaction between the **magnetic fields generat
 
 ### Concluding Marks About the Physics Behind DC Motors
 
-While brushed DC motors are among the most common and widely understood types of DC motors, due to their simplicity, reliability, and ease of control, it's important to recognize that they represent just one category within a broader family of DC motors. Other types of DC motors include **brushless DC (BLDC) motors**, and **coreless or ironless DC motors**. Despite the differences in construction and operation among these various types of DC motors, **the underlying principle that governs their functionality remains consistent**: **the conversion of electrical energy into mechanical motion. 
+While brushed DC motors are among the most common and widely understood types of DC motors, due to their simplicity, reliability, and ease of control, it's important to recognize that they represent just one category within a broader family of DC motors. Other types of DC motors include **brushless DC (BLDC) motors**, and **coreless or ironless DC motors**. Despite the differences in construction and operation among these various types of DC motors, **the underlying principle that governs their functionality remains consistent**: **the conversion of electrical energy into mechanical motion**. 
 
 Brushless DC motors, for example, **eliminate the need for brushes and commutators** by using **electronic commutation**, which significantly reduces wear and increases efficiency, reliability, and lifespan. See a simulation at the link below:
 
