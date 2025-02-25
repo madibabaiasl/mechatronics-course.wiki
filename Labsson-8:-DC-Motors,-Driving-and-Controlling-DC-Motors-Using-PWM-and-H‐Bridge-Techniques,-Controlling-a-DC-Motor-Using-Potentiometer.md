@@ -9,7 +9,7 @@ Building upon this foundational knowledge, in this labsson, we aim to further st
 **What to submit: (21 points)**
 - A video implementation along with brief explanation of the code. 
 - Your code. 
-- Answer to questions. 
+- Answer to questions if any. 
 
 **Objective:** This activity aims to introduce you to the basics of **controlling a DC motor's speed and direction using an Arduino**. By engaging in this exercise, you will learn how to use **digital** and **PWM signals** to manipulate a motor's operational characteristics.
 
@@ -209,7 +209,7 @@ What to submit: (**21 points**)
 
 - A video implementation along with a brief explanation of the code.
 - Your code.
-- Answer to questions
+- Answer to questions if any.
 
 **Objective:** In this class activity, we will explore how to control the speed and direction of a DC motor using the **L298N H-bridge motor driver IC**. The L298N is a powerful, **dual H-bridge driver** (it can control the speed and direction of two DC motors) designed to handle **larger current loads than the L293D** (it can handle currents up to 2A per channel), making it suitable for driving **a wide range of DC motors**. It operates at higher voltages, typically up to 46V. 
 
@@ -246,7 +246,7 @@ https://www.pololu.com/category/11/brushed-dc-motor-drivers
 What to submit: (**22 points**)
 - A video implementation along with a brief explanation of the code.
 - Your code.
-- Answer to questions
+- Answer to questions if any.
 
 Now get inspiration from the dimmable LED project and design a circuit to control the speed/direction of the DC motor using a potentiometer. Imagine what your motor should do when you turn the knob (its value changes between 0 and 1023 as you saw before) and design your own project.  Note that this method is applicable to many projects for example you can control the tone of a buzzer using this method as well. 
 
