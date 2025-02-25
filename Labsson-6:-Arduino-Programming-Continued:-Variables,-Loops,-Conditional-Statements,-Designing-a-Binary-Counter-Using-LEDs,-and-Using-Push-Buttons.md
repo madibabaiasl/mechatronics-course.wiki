@@ -444,7 +444,7 @@ Now, the logic should be that **when the previous state is different from the cu
 
 
 - Some notes: 
-  - You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video.
+  - You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video. You can also directly upload it to the assignment.
   - The code can be submitted as a separate file or as a GitHub link. 
 
 Good luck!
