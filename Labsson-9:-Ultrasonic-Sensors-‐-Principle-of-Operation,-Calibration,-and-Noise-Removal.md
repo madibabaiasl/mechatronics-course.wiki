@@ -100,7 +100,7 @@ Serial.print(",");
 Serial.println(measured_distance);
 
 // Add a delay before the next measurement
-delay(10); 
+delay(100); 
 ```
 **Step 2. Install Visual Studio Code (VS Code)**:
 - Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the installer for your operating system (Windows, macOS, Linux).
