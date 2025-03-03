@@ -97,7 +97,7 @@ And make sure to print it along with the distance (add comma between the time an
 ```C++
 Serial.print(currentTime);
 Serial.print(","); 
-Serial.print(measured_distance);
+Serial.println(measured_distance);
 
 // Add a delay before the next measurement
 delay(10); 
