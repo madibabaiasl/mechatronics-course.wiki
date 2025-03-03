@@ -56,6 +56,7 @@ In this class activity, you will be guided through the process of wiring your ul
 
 **What to submit: (points)**
 
+- A photo of your completed circuit.
 - A video implementation along with a brief explanation of the code.
 - Your code.
 - Answer to questions, if any.
