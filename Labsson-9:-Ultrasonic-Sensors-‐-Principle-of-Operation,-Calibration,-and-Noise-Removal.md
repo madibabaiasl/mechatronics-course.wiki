@@ -176,11 +176,11 @@ Don't forget to replace the `serial_port` variable's value in the Python script 
 **Device calibration** is the process of adjusting and fine-tuning the performance of a measuring or sensing device to ensure its **accuracy** and **reliability**. The primary **goal of calibration** is to **bring the measurements made by a device in line with known standards or reference values**. This ensures that the device provides **accurate and consistent results**, making it trustworthy for various applications.
 
 Key aspects of device calibration include:
-- **Accuracy Improvement:** Calibration helps **correct any systematic errors** or inaccuracies in the measurements made by a device. By **comparing the device's readings** with **a standard or reference**, adjustments can be made to improve its accuracy.
-- **Consistency:** Calibration ensures that a device consistently produces reliable results over time. It helps maintain the reliability of measurements and prevents variations that may occur due to wear and tear, environmental changes, or other factors.
-- **Traceability:** Calibrations are often traceable to national or international standards, providing a clear and documented chain of measurement accuracy. This traceability is crucial for quality assurance and compliance with standards in various industries.
-- **Compliance:** In regulated industries, certain devices must meet specific standards and guidelines. Calibration helps ensure that devices comply with regulatory requirements and quality standards.
-- **Instrument Adjustment:** During the calibration process, adjustments are made to the device to align its measurements with the reference values. These adjustments may involve tweaking settings, applying correction factors, or other means.
+- Calibration helps **correct any systematic errors** or inaccuracies in the measurements made by a device. By **comparing the device's readings** with **a standard or reference**, adjustments can be made to improve its **accuracy**.
+- Calibration ensures that a device **consistently** produces reliable results over time. It helps maintain the reliability of measurements and prevents variations that may occur due to wear and tear, environmental changes, or other factors.
+- Calibrations are often **traceable** to national or international standards that provide a clear and documented chain of measurement accuracy. This traceability is crucial for quality assurance and compliance with standards in various industries.
+- In regulated industries, certain devices must meet specific standards and guidelines. Calibration helps ensure that devices **comply** with regulatory requirements and quality standards.
+- During the calibration process, adjustments are made to the device to align its measurements with the reference values. These adjustments may involve tweaking settings, applying correction factors, or other means.
 
 ***
 
