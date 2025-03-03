@@ -244,7 +244,7 @@ $`R^2 = 1 - \frac{\sum\limits_{i=1}^{n} (y_i - \hat{y}_i)^2}{\sum\limits_{i=1}^{
 
 Where, $`y_i`$ represents the **actual values**, $`\hat{y}_i`$ denotes the **predicted values** based on the regression line, $`\bar{y}`$ is the mean of the actual values, and $`n`$ is the number of observations. $`R^2`$ ranges from 0 to 1, where **1 indicates a perfect fit**.
 
-- Step 5: **Update your code**. Apply the linear fit equation to the code to **change the uncalibrated reading to a calibrated reading**. Print and check to make sure that your sensor is acceptably calibrated. Show a screenshot as a proof. 
+- Step 5: **Update your code**. Apply the linear fit equation to the code to **change the uncalibrated reading to a calibrated reading**. Print and check to make sure that your sensor is acceptably calibrated. Show a screenshot as proof. 
 
 ## Noise Removal for Sensors and Applying it to the Ultrasonic Sensor Data
 
