@@ -58,7 +58,7 @@ In this class activity, you will be guided through the process of wiring your ul
 
 - A video implementation along with a brief explanation of the code.
 - Your code.
-- Answer to question,ns if any.
+- Answer to questions, if any.
 
 ***
 
