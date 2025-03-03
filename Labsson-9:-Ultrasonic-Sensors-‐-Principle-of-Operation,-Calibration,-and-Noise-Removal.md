@@ -54,14 +54,6 @@ Note that the division by 2 accounts for the **round trip of the ultrasonic puls
 
 In this class activity, you will be guided through the process of wiring your ultrasonic sensor to an Arduino and are given instructions for creating the Arduino code necessary to operate the sensor.
 
-**What to submit: (points)**
-
-Your report should include these besides the written text:
-
-- A photo of your completed circuit. 
-- Answers to questions with screenshots and codes if applicable. 
-- All calculations, data tables, and calbiratio procedure. 
-
 ***
 
 ### Wiring Instructions
@@ -384,6 +376,15 @@ void loop() {
 - **Collect and visualize your data using the method explained above** (**averaged** and **calibrated data** vs time) and see if the filter is actually working.  
 
 ## Guidelines for the lab report
+
+**What to submit: (points)**
+
+Your report should include these besides the written text:
+
+- A photo of your completed circuit. 
+- Answers to questions with screenshots and codes if applicable. 
+- All calculations, data tables, and calbiration procedure for each part.
+- Data visualizations 
 
 - The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
 - **Submit your code** as well. You can send a link to a GitHub repository or directly submit your Arduino code. 
