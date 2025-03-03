@@ -57,7 +57,7 @@ In this class activity, you will be guided through the process of wiring your ul
 **What to submit: (points)**
 
 - A photo of your completed circuit. 
-- 
+- Answers to questions with screenshots. 
 
 ***
 
@@ -76,7 +76,7 @@ In this class activity, you will be guided through the process of wiring your ul
 - Inside the `setup()` function, **begin serial communication** and **set the pin modes** for the trigger and echo pins (pay attention to which pin should be input and which one should be the output). 
 - In the `loop()` function:
   - start by **triggering the ultrasonic pulse** (as we said before, the Trig pin should be high at least for 10 microseconds to trigger the ultrasonic pulse). You can do this by setting the Trig pin to `LOW` briefly (use `delayMicroseconds()` function for delays in the order of microseconds), then `HIGH` for 10 microseconds, and back to `LOW`. What you did here, you exactly created the pulse depicted above and you wrote that pulse to the Trig pin. 
-  - Now that you created the ultrasonic pulse, you should read from the Echo pin (note that the Echo pin will stay `HIGH` as long as the Trig pin is high and goes back to `LOW` when the Trig pin goes to `LOW`). What you need to do is, you should **measure the the duration of the incoming echo signal**. For this, you can use `pulseIn(pin, state)` function. This function is used to measure the duration of a pulse on a pin. For example, in this case, you should measure how long the Echo pin stays in the `HIGH` state. Store this in a variable for duration (do not forget to declare and note that the measured time is in **microseconds**). Print out this number on Serial Monitor, place an object in front of the sensor and try to move it closer and farther and explain how this number changes. 
+  - Now that you created the ultrasonic pulse, you should read from the Echo pin (note that the Echo pin will stay `HIGH` as long as the Trig pin is high and goes back to `LOW` when the Trig pin goes to `LOW`). What you need to do is, you should **measure the the duration of the incoming echo signal**. For this, you can use `pulseIn(pin, state)` function. This function is used to measure the duration of a pulse on a pin. For example, in this case, you should measure how long the Echo pin stays in the `HIGH` state. Store this in a variable for duration (do not forget to declare and note that the measured time is in **microseconds**). Print out this number on Serial Monitor, place an object in front of the sensor and try to move it closer and farther and explain how this number changes with respect to the object's distance to the sensor. 
   - Now, **create a table** to record the time (as measured in microseconds by the `pulseIn` function) and the corresponding distance (use the **metric system** so that we all get the same answer) to an object (measured **manually** with a **ruler**). Move the object farther from the sensor and repeat the process until you have some data points (make sure to divide the time by 2 as it is the time that the ultrasonic pulse travels to the object and then goes back). Use Excel or any similar software to **visualize data** (distance-time) and then fit a line to the data points. Calculate the **slope** of the line. What does it represent? Compare it to a known value in the literature, are they the same?     
   - Next, calculate the distance and put the equation in your code. 
   - Finally, print the distance to the Serial Monitor, and do not forget to add a brief delay before the next measurement. 
