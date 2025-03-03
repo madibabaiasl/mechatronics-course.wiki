@@ -54,6 +54,12 @@ Note that the division by 2 accounts for the **round trip of the ultrasonic puls
 
 In this class activity, you will be guided through the process of wiring your ultrasonic sensor to an Arduino and are given instructions for creating the Arduino code necessary to operate the sensor.
 
+**What to submit: (points)**
+
+- A video implementation along with a brief explanation of the code.
+- Your code.
+- Answer to question,ns if any.
+
 ***
 
 ### Wiring Instructions
