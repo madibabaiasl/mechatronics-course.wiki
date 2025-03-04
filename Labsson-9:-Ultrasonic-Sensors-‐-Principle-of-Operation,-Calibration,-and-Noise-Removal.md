@@ -318,7 +318,7 @@ Now, apply this filter to the ultrasonic sensor's calibrated data (that you have
 - **Initialize variables.** Declare an **array to store recent distance readings** and **variables for the array index**, **the number of readings (Window Size)**, and for **calculating the sum and average of these readings**. Here is a guide on how to do this:
 
 ```C++
-int windowSize = 5; // The number of readings to smooth. This is your "window size."
+const int windowSize = 5; // The number of readings to smooth. This is your "window size."
 int distanceReadings[windowSize]; // Array to store recent distance readings.
 int readIndex = 0; // Index of the current reading in the array.
 long total = 0; // For calculating the sum of the window's readings.
