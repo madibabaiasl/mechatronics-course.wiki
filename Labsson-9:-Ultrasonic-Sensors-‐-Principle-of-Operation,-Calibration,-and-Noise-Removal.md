@@ -365,10 +365,10 @@ void loop() {
     readIndex = (readIndex + 1) % windowSize;
 
     // Calculate the average
-    average = (float)total / windowSize;
+    averageDist = (float)total / windowSize;
     
     // Print the moving average distance
-    Serial.println(average);
+    Serial.println(averageDist);
 
     // The rest of your loop code...
 }
