@@ -323,7 +323,7 @@ const int windowSize = 5; // The number of readings to smooth. This is your "win
 int distanceReadings[windowSize]; // Array to store recent distance readings.
 int readIndex = 0; // Index of the current reading in the array.
 long total = 0; // For calculating the sum of the window's readings.
-float average = 0; // For storing the calculated average distance.
+float averageDist = 0; // For storing the calculated average distance.
 ```
 
 Note that `distanceReadings[]` is an array that holds the last windowSize distance readings. The idea behind this is to keep track of a fixed number of recent readings (determined by windowSize) to calculate a moving average. Let's say you've chosen a windowSize of 5. This means your distanceReadings array will hold the last 5 distance measurements. In C++, when you see a declaration like `int distanceReadings[windowSize];`, it's declaring the entire array itself, with a size specified by windowSize. Therefore, `int distanceReadings[windowSize];` declares an array named `distanceReadings` that can hold windowSize number of int (integer) values.
@@ -349,7 +349,7 @@ void loop() {
     float calibDistance = /* The calibrated distance from the sensor */;
 
     // Subtract the oldest reading from total before adding the new one
-    float total = total - distanceReadings[readIndex];
+    total = total - distanceReadings[readIndex];
     // Store the new reading
     distanceReadings[readIndex] = calibDistance;
     // Add the new reading to the total
@@ -365,7 +365,7 @@ void loop() {
     readIndex = (readIndex + 1) % windowSize;
 
     // Calculate the average
-    float averageDist = total / windowSize;
+    averageDist = total / windowSize;
     
     // Print the moving average distance
     Serial.println(averageDist);
