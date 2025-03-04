@@ -315,7 +315,7 @@ https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.p
 
 Now, apply this filter to the ultrasonic sensor's calibrated data (that you have done in the previous step) to smooth out the readings. Here’s a simplified algorithm to guide you through the process:
 
-- **Initialize Variables:** Declare an **array to store recent distance readings** and **variables for the array index**, **the number of readings (Window Size)**, and for **calculating the sum and average of these readings**. Here is a guide on how to do this:
+- **Initialize variables.** Declare an **array to store recent distance readings** and **variables for the array index**, **the number of readings (Window Size)**, and for **calculating the sum and average of these readings**. Here is a guide on how to do this:
 
 ```C++
 const int windowSize = 5; // The number of readings to smooth. This is your "window size."
@@ -327,7 +327,7 @@ float average = 0; // For storing the calculated average distance.
 
 Note that `distanceReadings[]` is an array that holds the last windowSize distance readings. The idea behind this is to keep track of a fixed number of recent readings (determined by windowSize) to calculate a moving average. Let's say you've chosen a windowSize of 5. This means your distanceReadings array will hold the last 5 distance measurements. In C++, when you see a declaration like `int distanceReadings[windowSize];`, it's declaring the entire array itself, with a size specified by windowSize. Therefore, `int distanceReadings[windowSize];` declares an array named `distanceReadings` that can hold windowSize number of int (integer) values.
 
-- **Array Initialization:** Initialize the array with zeros to prepare it for storing distance readings. The code below helps you do this (put this in the `setup()` function as you want it to be executed only once):
+- **Initialize the array** with zeros to prepare it for storing distance readings. The code below helps you do this (put this in the `setup()` function as you want it to be executed only once):
 
 ```C++
 // Initialize all elements of the distanceReadings array to 0
@@ -336,9 +336,9 @@ for (int i = 0; i < windowSize; i++) {
 }
 ```
 - In the Main Loop, and after obtaining a new calibrated distance reading, apply the moving average filter as follows:
-  - **Store New Reading:** Insert the calibrated distance into the array at the current index.
-  - **Calculate Average:** Sum all readings in the array and divide by window size to get the average distance.
-  - **Update Index:** Increment the array index for the next reading. Ensure it wraps around when it reaches the end of the array (use modulus operation).
+  - **Store new reading.** Insert the calibrated distance into the array at the current index.
+  - **Calculate average.** Sum all readings in the array and divide by window size to get the average distance.
+  - **Update index.** Increment the array index for the next reading. Ensure it wraps around when it reaches the end of the array (use modulus operation).
   - Print the moving average distance to the Serial Monitor for observation.
 
 Code below can help you start with this:
