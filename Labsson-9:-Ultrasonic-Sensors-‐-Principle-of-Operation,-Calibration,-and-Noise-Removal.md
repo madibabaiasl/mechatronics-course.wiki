@@ -50,7 +50,7 @@ $`\text{Distance} = \text{Speed of Sound} \times \frac{\text{Time of Flight}}{2}
 
 Note that the division by 2 accounts for the **round trip of the ultrasonic pulse**.
 
-## Class Activity: Wiring Instructions and Arduino Code Instructions for Running the Ultrasonic Sensor
+## (14 points) Class Activity: Wiring Instructions and Arduino Code Instructions for Running the Ultrasonic Sensor
 
 In this class activity, you will be guided through the process of wiring your ultrasonic sensor to an Arduino and are given instructions for creating the Arduino code necessary to operate the sensor.
 
@@ -72,15 +72,15 @@ In this class activity, you will be guided through the process of wiring your ul
 - In the `loop()` function:
   - start by **triggering the ultrasonic pulse** (as we said before, the Trig pin should be high at least for 10 microseconds to trigger the ultrasonic pulse). You can do this by setting the Trig pin to `LOW` briefly (use `delayMicroseconds()` function for delays in the order of microseconds), then `HIGH` for 10 microseconds, and back to `LOW`. What you did here, you exactly created the pulse depicted above and you wrote that pulse to the Trig pin. 
   - Now that you created the ultrasonic pulse, you should read from the Echo pin (note that the Echo pin will stay `HIGH` as long as the Trig pin is high and goes back to `LOW` when the Trig pin goes to `LOW`). What you need to do is, you should **measure the the duration of the incoming echo signal**. For this, you can use `pulseIn(pin, state)` function. This function is used to measure the duration of a pulse on a pin. For example, in this case, you should measure how long the Echo pin stays in the `HIGH` state. Store this in a variable for duration (do not forget to declare and note that the measured time is in **microseconds**). Print out this number on Serial Monitor, place an object in front of the sensor and try to move it closer and farther and **explain** how this number changes with respect to the object's distance to the sensor. 
-  - Now, **create a table** in Excel to record the time (as measured in microseconds by the `pulseIn` function) and the corresponding distance (better to use the **metric system** so that we all get the same answer but not mandatory) to an object (measured **manually** with a **ruler**). Move the object farther from the sensor and repeat the process until you have some data points (make sure to divide the time by 2 as it is the time that the ultrasonic pulse travels to the object and then goes back). Use Excel or any similar software to **visualize data** (distance-time) and then fit a line to the data points. Calculate the **slope** of the line (pay attention to the unit). What does it represent? Compare it to a known value in the literature, are they the same?     
+  - (**14 points**) Now, **create a table** in Excel to record the time (as measured in microseconds by the `pulseIn` function) and the corresponding distance (better to use the **metric system** so that we all get the same answer but not mandatory) to an object (measured **manually** with a **ruler**). Move the object farther from the sensor and repeat the process until you have some data points (make sure to divide the time by 2 as it is the time that the ultrasonic pulse travels to the object and then goes back). Use Excel or any similar software to **visualize data** (distance-time) and then fit a line to the data points. Calculate the **slope** of the line (pay attention to the unit). What does it represent? Compare it to a known value in the literature, are they the same?     
   - Next, calculate the distance and put the equation in your code. 
   - Finally, print the distance to the Serial Monitor, and do not forget to add a brief delay before the next measurement.
 - Verify and upload your sketch to Arduino. 
-- Open the Serial Monitor, place objects at different distances in front of the ultrasonic sensor to see the distance measurements in the Serial Monitor. Get a ruler and measure to see if the real measurement matches the one that you see in Serial Monitor. In case they don't explain why? Do you see a lot of fluctuations in data? Explain what this fluctuation is. 
+- (**14 points**) Open the Serial Monitor, place objects at different distances in front of the ultrasonic sensor to see the distance measurements in the Serial Monitor. Get a ruler and measure to see if the real measurement matches the one that you see in Serial Monitor. In case they don't explain why? Do you see a lot of fluctuations in data? Explain what this fluctuation is. 
 
 ***
 
-### Visualizing Sensor Data
+### (14 points) Visualizing Sensor Data
 
 Let's now **visualize data** (measured **distance** by the sensor **vs. time**) and figure out the **nature of the noise**. Depending on the nature of the noise, you should decide whether you should do the noise removal first or calibration first. If the noise is a lot such that it is obscuring the actual data, then you need to remove noise first but if it is just some random noise, then do the calibration first. 
 
@@ -171,7 +171,7 @@ Don't forget to replace the `serial_port` variable's value in the Python script 
 
 **Note:** The above analysis of the noise is the **visual inspection** but for comprehensive analysis you can perform **statistical analysis**, and **frequency analysis** (performing Fourier Transform (FFT) on your data to convert it from the time domain to the frequency domain to see specific frequencies that dominate the noise) to further identify the noise that is out of the scope of this labsson but feel free to explore them as I know that you have encountered the theory in **Engineering Experimentation**. 
 
-## Sensor Data Calibration and Applying it to the Ultrasonic Sensor Data
+## (16 points) Sensor Data Calibration and Applying it to the Ultrasonic Sensor Data
 
 **Device calibration** is the process of adjusting and fine-tuning the performance of a measuring or sensing device to ensure its **accuracy** and **reliability**. The primary **goal of calibration** is to **bring the measurements made by a device in line with known standards or reference values**. This ensures that the device provides **accurate and consistent results**, making it trustworthy for various applications.
 
@@ -246,7 +246,7 @@ Where, $`y_i`$ represents the **actual values**, $`\hat{y}_i`$ denotes the **pre
 
 - Step 5: **Update your code**. Apply the linear fit equation to the code to **change the uncalibrated reading to a calibrated reading**. Print and check to make sure that your sensor is acceptably calibrated. Show a screenshot as proof. 
 
-## Noise Removal for Sensors and Applying it to the Ultrasonic Sensor Data
+## (13 points) Noise Removal for Sensors and Applying it to the Ultrasonic Sensor Data
 
 When working with ultrasonic sensor, for distance measurement, you may notice that the readings **fluctuate** unexpectedly, even if the object's distance from the sensor hasn't changed. This **fluctuation** is what we refer to as **noise**. Noise can come from various sources, such as **electrical interference**, **air currents**, or even **slight changes in the angle of the reflected ultrasonic wave**.
 
