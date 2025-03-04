@@ -346,12 +346,12 @@ Code below can help you start with this:
 
 ```C++
 void loop() {
-    float newDistance = /* The calibrated distance from the sensor */;
+    float calibDistance = /* The calibrated distance from the sensor */;
 
     // Subtract the oldest reading from total before adding the new one
     total = total - distanceReadings[readIndex];
     // Store the new reading
-    distanceReadings[readIndex] = newDistance;
+    distanceReadings[readIndex] = calibDistance;
     // Add the new reading to the total
     total = total + distanceReadings[readIndex];
 
