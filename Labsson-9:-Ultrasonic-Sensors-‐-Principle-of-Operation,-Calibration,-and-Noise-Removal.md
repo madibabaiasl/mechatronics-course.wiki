@@ -378,11 +378,11 @@ void loop() {
 
 ## Guidelines for the labsson 9 report
 
-- The grading criteria are as follows:
-  - Abstract (5 points)
-  - Each activity and question according to respective points mentioned throughout the text (total = 85 points)
-  - A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
-  - References (disclose the use of AI) (5 points)
+**The grading criteria are as follows:**
+- Abstract (5 points)
+- Each activity and question according to respective points mentioned throughout the text (total = 85 points)
+- A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
+- References (disclose the use of AI) (5 points)
 
 **What to submit:**
 
