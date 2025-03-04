@@ -376,18 +376,21 @@ void loop() {
 
 - **Collect and visualize your data using the method explained above** (**averaged** and **calibrated data** vs time) and see if the filter is actually working.  
 
-## Guidelines for the lab report
+## Guidelines for the labsson 9 report
 
-**What to submit: (points)**
+- The grading criteria are as follows:
+  - Abstract (5 points)
+  - Each activity and question according to respective points mentioned throughout the text (total = 85 points)
+  - A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
+  - References (disclose the use of AI) (5 points)
+
+**What to submit:**
 
 Your report should include these besides the written text:
 
-- A photo of your completed circuit. 
+- a photo of your completed circuit. 
 - Answers to questions with screenshots and codes if applicable. 
-- All calculations, data tables, and calbiration procedure for each part.
-- Data visualizations 
-
-- The guidelines and report format is pretty much like the previous lab reports but you should also **submit videos** showing that the implementation of the projects work. Creative twists have extra credits as always. 
-- **Submit your code** as well. You can send a link to a GitHub repository or directly submit your Arduino code. 
+- All calculations, data tables, and calibration procedures for each part.
+- Data visualizations
 
 Good luck!
