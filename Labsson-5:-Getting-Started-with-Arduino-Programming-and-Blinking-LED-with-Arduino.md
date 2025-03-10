@@ -6,6 +6,8 @@ https://youtube.com/shorts/KEW3cNmSJ9A
 
 https://youtube.com/shorts/ZwG3kRXMjIs
 
+https://youtube.com/shorts/_ebHNPbQmW8
+
 ## List of hardware and software needed
 - Arduino UNO board with USB cable
 - a Computer with the Arduino IDE installed
