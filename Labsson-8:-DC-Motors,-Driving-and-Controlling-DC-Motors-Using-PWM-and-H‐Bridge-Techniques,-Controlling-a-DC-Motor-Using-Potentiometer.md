@@ -4,6 +4,13 @@ In the [previous labsson](https://github.com/madibabaiasl/mechatronics-course/wi
 
 Building upon this foundational knowledge, in this labsson, we aim to further study the applications of PWM in more advanced scenarios, such as **controlling the speed of DC motors**. In this labsson, we will study DC motors, how they operate, and how we can drive and control them using PWM and H-Bridge techniques. We will also explore the use of a potentiometer for intuitive control of a DC motor's operational parameters. 
 
+Some of the cool implementations by students for this labsson:
+
+https://youtube.com/shorts/3c20TWYq5H0
+
+https://youtube.com/shorts/Sxm4KX5aF7o
+
+
 ## Warm-Up Activity: Controlling DC Motor Speed and Direction
 
 **What to submit: (21 points)**
