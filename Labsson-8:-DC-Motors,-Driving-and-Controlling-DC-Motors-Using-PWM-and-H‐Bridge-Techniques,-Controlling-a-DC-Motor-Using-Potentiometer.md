@@ -10,6 +10,7 @@ https://youtube.com/shorts/3c20TWYq5H0
 
 https://youtube.com/shorts/Sxm4KX5aF7o
 
+https://youtube.com/shorts/22psM5gzM_M
 
 ## Warm-Up Activity: Controlling DC Motor Speed and Direction
 
