@@ -2,6 +2,10 @@
 
 In this labsson, we will become familiar with **Pulse Width Modulation (PWM)** with a focus on **controlling LED brightness**, **modulating speaker volume and pitch**, and **reading analog signals in Arduino**. This labsson provides an understanding of how PWM enables precise **control over digital outputs to simulate analog behavior**.
 
+Some of the cool implementations by students for this labsson:
+
+https://youtube.com/shorts/gSQCX_N4ciU
+
 ## PWM Warmup Activity: `analogWrite()` in Arduino
 
 `analogWrite()` is used to output a **simulated analog value** using Pulse Width Modulation (PWM) (we'll see what it is in a bit) on a specified **digital pin**. Unlike `digitalWrite()`, which can only output a `HIGH` or `LOW` state, `analogWrite()` can simulate **varying levels of voltage** by **rapidly switching the output between `HIGH` and `LOW` at a duty cycle corresponding to the desired analog value**. This is particularly useful for controlling the **brightness of LEDs** or **the speed of motors**.
