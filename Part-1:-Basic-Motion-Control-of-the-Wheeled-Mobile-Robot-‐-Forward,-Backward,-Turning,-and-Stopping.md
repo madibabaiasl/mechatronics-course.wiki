@@ -278,7 +278,7 @@ while(1==1){
  
 - Test the program and verify that this time no matter what the desired speed is, the robot will go the requested distance. Make sure to record for your report.  
 - Now do the **same calibration for the backward motion**. Be creative here and **think about a shorter path** instead of doing all the steps all over again.  
-- Save this code as `programmingGuide4.ino` and do not forget to check off this part with me again. 
+- Save this code as `programmingGuide4.ino`. 
 
 ***
   
