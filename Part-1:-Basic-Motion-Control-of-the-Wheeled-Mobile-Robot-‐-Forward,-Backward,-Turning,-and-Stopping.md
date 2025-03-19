@@ -244,7 +244,7 @@ In the previous guide, you saw that when you passed `distance` parameter to the 
 - From the above relationship between the distance and time, **rewrite** the equation **in terms of time** and **update** your **forward** function in the code to reflect this change. Pass this time to the **delay** function, and do not forget to multiply it by 1000 to convert it to milliseconds.
 - At the end, call the `forward` function in the `loop` and command the robot to go to your desired distance. Verify that it is calibrated correctly. Don't forget to get a photo for your report.   
 - Now, change the value of `PWMA` and `PWMB` that you already set to 255, to something in between, say 125. Again, call the `forward` function in the `loop` and command the robot to go to your desired distance. **What is the problem?** This problem arises from the fact that you calibrated your distance at the robot's maximum speed and by changing the speed, your calibration is not valid anymore. Follow along to the next guide to solve this issue.
-- Save this code as `programmingGuide3.ino` and do not forget to check off this part with me. 
+- Save this code as `programmingGuide3.ino`. 
 
 ***
 
