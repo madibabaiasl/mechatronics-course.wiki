@@ -367,13 +367,13 @@ To **overcome these limitations**, **closed-loop control** is often employed. In
 
 Some common techniques used in closed-loop control for wheeled robots include:
 
-- **Encoders:** Encoders attached to the wheels or motors provide information about the **actual rotation or distance traveled**. This feedback is used to compare with the desired motion and make necessary adjustments.
+- **Encoders** attached to the wheels or motors provide information about the **actual rotation or distance traveled**. This feedback is used to compare with the desired motion and make necessary adjustments.
 
-- **Inertial Measurement Units (IMUs):** IMUs, consisting of **accelerometers** and **gyroscopes**, provide information about the robot's **orientation**, **acceleration**, and **angular velocity**. This data can be used to **estimate the robot's position and orientation** and correct for any deviations.
+- **Inertial Measurement Units (IMUs) consisting of **accelerometers** and **gyroscopes**, provide information about the robot's **orientation**, **acceleration**, and **angular velocity**. This data can be used to **estimate the robot's position and orientation** and correct for any deviations.
 
-- **Visual Odometry:** By **analyzing images from cameras**, visual odometry techniques can estimate the robot's motion and position based on the changes in the visual features of the environment.
+- **Visual Odometry.** By **analyzing images from cameras**, visual odometry techniques can estimate the robot's motion and position based on the changes in the visual features of the environment.
 
-- **Sensor Fusion:** Combining data from **multiple sensors**, such as **encoders**, **IMUs**, and **cameras**, through sensor fusion techniques can provide a more robust and accurate estimate of the robot's motion and position.
+- **Sensor Fusion.** Combining data from **multiple sensors**, such as **encoders**, **IMUs**, and **cameras**, through sensor fusion techniques can provide a more robust and accurate estimate of the robot's motion and position.
 
 ## Guidelines for the part 1 report
 
