@@ -355,11 +355,11 @@ The **calibration accuracy** can be influenced by several factors:
 
 Note that what you have done here is **called open-loop control**. In open-loop control, the robot's motion is controlled based on predetermined commands or calibrations **without any feedback** from **sensors** to **correct or adjust the motion in real-time**. Open-loop control can be effective for **just simple tasks** and **well-defined environments**. Here are its limitations:
 
-- **Sensitivity to disturbances:** Open-loop control does not account for external disturbances or changes in the environment. If the robot encounters obstacles, uneven surfaces, or variations in load, it may deviate from the expected motion without any corrective measures.
+- **Sensitivity to disturbances.** Open-loop control does not account for external disturbances or changes in the environment. If the robot encounters obstacles, uneven surfaces, or variations in load, it may deviate from the expected motion without any corrective measures.
 
-- **Accumulation of errors:** Since there is no **feedback** to **correct errors**, any inaccuracies in the calibration or variations in the robot's performance can accumulate over time, leading to significant deviations from the desired motion.
+- **Accumulation of errors.** Since there is no **feedback** to **correct errors**, any inaccuracies in the calibration or variations in the robot's performance can accumulate over time, which leads to significant deviations from the desired motion.
 
-- **Lack of adaptability:** Open-loop control relies on predefined commands and does not adapt to changes in the robot's dynamics or the environment. If the robot's characteristics change (e.g., due to wear and tear or modifications), the calibration may become less accurate.
+- **Lack of adaptability.** Open-loop control relies on predefined commands and does not adapt to changes in the robot's dynamics or the environment. If the robot's characteristics change (e.g., due to wear and tear or modifications), the calibration may become less accurate.
 
 ### To overcome these limitations, closed-loop control is often employed
 
