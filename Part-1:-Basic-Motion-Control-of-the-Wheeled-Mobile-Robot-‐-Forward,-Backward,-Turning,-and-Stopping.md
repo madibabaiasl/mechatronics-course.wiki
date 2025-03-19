@@ -163,7 +163,7 @@ Based on what you have learned about motor control in labsson 8, use the informa
 - Make sure to **test each motion** before writing the other motion to make sure that the robot is doing what it's supposed to do. While testing, **hold the robot in the air** as for example if you just write the forward motion without the backward one and put the robot on the ground, it will go and **crash** somewhere and you will not be able to catch it. 
 - Use table above to implement the motions. 
 - Save this code as `programmingGuide1.ino`.
-- Don't forget to record the video for report submission. 
+- Don't forget to record the progress for your report and presentation. 
 
 ***
 
@@ -220,7 +220,7 @@ Now based on the above instructions:
 - Note that at this stage, pass the function parameters, `distance`, or `angle` to the `delay()` function in each function. This way, when you call the function in the `loop()` function, it will run the motors for `distance` or `angle` milliseconds. Obviously this is **not distance** but you will calibrate the car in the next steps and then your car can move or rotate exactly the amount of distance or angle that you want. 
 - Call each function in the `loop()` function, and make sure that they are working correctly. Add the function that you wrote for stopping the car at the end of the commands in the `loop()` function, so that the commands do not run forever. 
 - Save this code as `programmingGuide2.ino`.
-- Don't forget to record the video for report submission. 
+- Don't forget to record the progress for your report and presentation. 
 
 ***
 
@@ -242,7 +242,7 @@ In the previous guide, you saw that when you passed `distance` parameter to the 
 - Now, in the `loop()` function, command the robot to **move forward at maximum speed** **for different set durations**. **Don't forget to stop the car after moving forward for that amount of time**. Test and upload the code to robot's control board, then **set a starting point** on the ground and put the robot on the ground, turn it on, and let it go the distance in the amount of time that you specified. Measure the actual distance and write down this distance for that specified time. Repeat this action for different times and write down the measured distance in the table above. 
 - Now, input these data in Excel, and find the linear **trend line**. The trend line will give you the relationship between distance and time in this format that I am sure you **have encountered in your physics courses for 1D motion**: $`x = vt+x_0`$. The value for $`v`$ will give you **the maximum velocity of the robot (since you already set the PWM pins to 255)**. 
 - From the above relationship between the distance and time, **rewrite** the equation **in terms of time** and **update** your **forward** function in the code to reflect this change. Pass this time to the **delay** function, and do not forget to multiply it by 1000 to convert it to milliseconds.
-- At the end, call the `forward` function in the `loop` and command the robot to go to your desired distance. Verify that it is calibrated correctly. Don't forget to get a photo for your report.   
+- At the end, call the `forward` function in the `loop` and command the robot to go to your desired distance. Verify that it is calibrated correctly. Don't forget to get a photo for your report and presentation.   
 - Now, change the value of `PWMA` and `PWMB` that you already set to 255, to something in between, say 125. Again, call the `forward` function in the `loop` and command the robot to go to your desired distance. **What is the problem?** This problem arises from the fact that you calibrated your distance at the robot's maximum speed and by changing the speed, your calibration is not valid anymore. Follow along to the next guide to solve this issue.
 - Save this code as `programmingGuide3.ino`. 
 
@@ -276,7 +276,7 @@ while(1==1){
 }
 ```
  
-- Test the program and verify that this time no matter what the desired speed is, the robot will go the requested distance. Make sure to record for your report.  
+- Test the program and verify that this time, no matter what the desired speed is, the robot will go the requested distance. Make sure to record the progress for your report and presentation.  
 - Now do the **same calibration for the backward motion**. Be creative here and **think about a shorter path** instead of doing all the steps all over again.  
 - Save this code as `programmingGuide4.ino`. 
 
@@ -325,11 +325,11 @@ Similar to the issue with linear motion calibration at different speeds, your ro
 - Call the `rightTurn` function in the `loop` function and **command the robot to rotate a certain angle at your desired angular speed**. **Don't forget to stop the car and add the code to avoid the loop running forever**, as you did in Programming Guide #4.
 - Test the program and verify that it is functioning correctly. 
 - Repeat this for the `leftTurn` (think about a shorter path). 
-- Save this code as programmingGuide5.ino, and don't forget to record your progress for the report.
+- Save this code as programmingGuide5.ino, and don't forget to record the progress for your report and presentation.
 
 ***
 
-**Congratulations**! You have now **calibrated your wheeled robot for precise linear and angular motion at variable speeds**. Now do the following task. 
+**Congratulations**! You have now **calibrated your wheeled robot for precise linear and angular motion at variable speeds**. Now do the following task (make sure to record the progress for your report and presentation). 
 
 ## Practical Task: Navigating an Obstacle Course
 
