@@ -11,7 +11,7 @@ Let's take a step back to [Lesson 0](https://github.com/madibabaiasl/mechatronic
 
 In this project, we want to start to see how these individual parts - actuators, sensors, and controls - all work in tandem to create a **complete Mechatronics system** like a wheeled mobile robot that we have. By the end of this part you should have completed the following tasks:
 
-- **Assemble** the mobile robot and fully **charge** its battery
+- **Assemble** the mobile robot (ELEGOO Smart Robot Car Kit V4.0) and fully **charge** its battery
 - Gain a basic understanding of **how the wheeled robot move**
 - Program and calibrate the robot for **basic movements** (moving **forward**, moving **backward**, turning **left**, turning **right**, and coming to a **stop**)
 
