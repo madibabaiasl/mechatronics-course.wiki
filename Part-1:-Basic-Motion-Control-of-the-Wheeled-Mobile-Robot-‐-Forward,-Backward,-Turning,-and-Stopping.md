@@ -97,7 +97,7 @@ This is how you can program them:
 </p>
 </figure>
 
-To **stop the robot**, both right wheels and left wheels should be stopped: Since the mobile robot that we have uses a motor driver that has inverter in it, you cannot set all the inout pins to `LOW`, thus to stop the robot you show set the enable pins (PWMA, and PWMB) to `LOW`.
+To **stop the robot**, both right wheels and left wheels should be stopped: Since the mobile robot that we have uses a motor driver that has inverter in it (meaning that only for example one of in1 or in2 can be controlled and the other is set using an inverter), you cannot set all the inout pins to `LOW`, thus to stop the robot you show set the enable pins (PWMA, and PWMB) to `LOW`.
 
 ## Guidance on How to Program the Basic Movements of Your Wheeled Robot  
 
