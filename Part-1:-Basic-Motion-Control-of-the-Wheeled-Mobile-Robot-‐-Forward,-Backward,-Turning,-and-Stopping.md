@@ -220,8 +220,8 @@ Now based on the above instructions:
 - Note that at this stage, pass the function parameters, `distance`, or `angle` to the `delay()` function in each function. This way, when you call the function in the `loop()` function, it will run the motors for `distance` or `angle` milliseconds. Obviously this is **not distance** but you will calibrate the car in the next steps and then your car can move or rotate exactly the amount of distance or angle that you want. 
 - Call each function in the `loop()` function, and make sure that they are working correctly. Add the function that you wrote for stopping the car at the end of the commands in the `loop()` function, so that the commands do not run forever. 
 - Save this code as `programmingGuide2.ino`.
+- Don't forget to record the video for report submission. 
 
-**Don't forget to show me that you have completed this step to check off this part as well.**
 ***
 
 ### Programming Guide #3: Calibration of the Wheeled Robot for Precise Distance
