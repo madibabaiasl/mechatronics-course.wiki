@@ -343,13 +343,13 @@ Use the calibrated forward, backward, right turn, and left turn movements to nav
 
 The **calibration accuracy** can be influenced by several factors:
 
-- **Battery charge:** As the battery charge level changes, the **voltage supplied to the motors** may vary, affecting the **robot's speed and performance**. It's important to ensure that the battery is fully charged or at a consistent charge level during calibration and operation to maintain accuracy.
+- As the **battery charge** level changes, the **voltage supplied to the motors** may vary, which affects the **robot's speed and performance**. It's important to ensure that the **battery is fully charged** or at a consistent charge level during calibration and operation to maintain accuracy.
 
-- **Assuming linearity:** The calibration process often assumes a **linear** **relationship** between the control variables (such as PWM values or time) and the resulting motion (distance or angle). However, in reality, the relationship may **not be perfectly linear** due to factors like motor characteristics, friction, and load variations. It's essential to be aware of these nonlinearities and consider them when interpreting the calibration results.
+- The calibration process often assumes a **linear** **relationship** between the control variables (such as PWM values or time) and the resulting motion (distance or angle). However, in reality, the relationship may **not be perfectly linear** due to factors like motor characteristics, friction, and load variations. It's essential to be aware of these nonlinearities and consider them when interpreting the calibration results.
 
-- **Tire slipping:** Depending on the surface conditions and the robot's weight distribution, the tires may experience slipping during motion. Slipping can occur when the robot accelerates, decelerates, or navigates on low-traction surfaces. Slipping introduces errors in the distance and angle measurements, affecting the calibration accuracy. To mitigate this, ensure that the tires have sufficient traction. For future, you may also consider using encoders or other sensors to compensate for slippage.
+- Depending on the surface conditions and the robot's weight distribution, the **tires may experience slipping during motion**. Slipping can occur when the robot accelerates, decelerates, or navigates on low-traction surfaces. Slipping introduces errors in the distance and angle measurements, which affect the calibration accuracy. To mitigate this, ensure that the tires have sufficient traction. In the future, you may also consider using encoders or other sensors to compensate for the slippage (using a closed-loop control).
 
-- **Tire wobble:** Uneven or loose mounting of the tires can cause wobbling during rotation. Wobbling tires introduce variations in the distance traveled and the angle rotated, leading to inaccuracies in the calibration. Regularly check the tire mounting and ensure that they are securely attached and aligned to minimize wobbling.
+- Uneven or loose mounting of the **tires can cause wobbling** during rotation. **Wobbling** tires introduce variations in the distance traveled and the angle rotated, which leads to inaccuracies in the calibration. Regularly check the tire mounting and ensure that they are securely attached and aligned to minimize wobbling.
 
 ### What you have done here is called open-loop control
 
