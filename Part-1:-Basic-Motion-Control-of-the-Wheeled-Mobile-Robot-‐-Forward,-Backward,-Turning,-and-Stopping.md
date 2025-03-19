@@ -250,7 +250,7 @@ In the previous guide, you saw that when you passed `distance` parameter to the 
 
 ### Programming Guide #4: Calibrating for Variable Speeds
 
-As noted in Programming Guide #3, **your robot's distance calibration was accurate at a specific speed (maximum speed, with PWM set to 255)**. To enable **precise distance movement at variable speeds**, you'll need to **calibrate the robot across a range of speeds**. This ensures that your distance commands remain accurate regardless of the speed at which your command the robot to move. **Here, the objective is to find the relationship between PWM number and the actual speed of the robot**. 
+As noted in Programming Guide #3, **your robot's distance calibration was accurate at a specific speed (maximum speed, with PWM set to 255)**. To enable **precise distance movement at variable speeds**, you'll need to **calibrate the robot across a range of speeds**. This ensures that your distance commands remain accurate regardless of the speed at which you command the robot to move. **Here, the objective is to find the relationship between PWM number and the actual speed of the robot**. 
 
 - Create similar tables as the previous step, but this time for **different PWM values** to find the relationship between PWM values and the robot's actual speed:
 
