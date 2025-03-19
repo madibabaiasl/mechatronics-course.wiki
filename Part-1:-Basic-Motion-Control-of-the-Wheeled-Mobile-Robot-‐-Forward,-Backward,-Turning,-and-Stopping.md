@@ -163,8 +163,8 @@ Based on what you have learned about motor control in labsson 8, use the informa
 - Make sure to **test each motion** before writing the other motion to make sure that the robot is doing what it's supposed to do. While testing, **hold the robot in the air** as for example if you just write the forward motion without the backward one and put the robot on the ground, it will go and **crash** somewhere and you will not be able to catch it. 
 - Use table above to implement the motions. 
 - Save this code as `programmingGuide1.ino`.
+- Don't forget to record the video for report submission. 
 
-**Make sure to show me that you have completed this step to check off this part.**
 ***
 
 ### Programming Guide #2
