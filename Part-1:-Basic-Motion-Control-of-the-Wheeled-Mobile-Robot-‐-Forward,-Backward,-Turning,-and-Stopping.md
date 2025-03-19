@@ -18,7 +18,7 @@ In this project, we want to start to see how these individual parts - actuators,
 ## Assemble the Robot and Charge the Battery
 
 Before everything else, you should do the following tasks first:
-1. **Assemble the Mobile Robot:** Using the **manual** provided with your Elegoo Smart Car kit, assemble the robot (do this on a desk as it has many small parts that can be lost easily and there are no spare parts). Pay close attention to the assembly instructions, ensuring that each part is correctly installed (also pay attention to **orientation** of the robot and which side is the front and which side is the back).
+1. **Assemble the Mobile Robot.** Using the **manual** provided with your Elegoo Smart Car kit, assemble the robot (do this on a desk as it has many small parts that can be lost easily and there are no spare parts). Pay close attention to the assembly instructions, ensuring that each part is correctly installed (also pay attention to **orientation** of the robot and which side is the front and which side is the back).
 2. **Fully Charge the Battery.** 
 3. Get familiar with different parts of the robot. 
 4. Put the switch on the shield in "upload" mode as we will program everything from scratch and need to be able to upload our own code. 
