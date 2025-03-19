@@ -325,7 +325,7 @@ Similar to the issue with linear motion calibration at different speeds, your ro
 - Call the `rightTurn` function in the `loop` function and **command the robot to rotate a certain angle at your desired angular speed**. **Don't forget to stop the car and add the code to avoid the loop running forever**, as you did in Programming Guide #4.
 - Test the program and verify that it is functioning correctly. 
 - Repeat this for the `leftTurn` (think about a shorter path). 
-- Save this code as programmingGuide5.ino and check off this part with me.
+- Save this code as programmingGuide5.ino, and don't forget to record your progress for the report.
 
 ***
 
