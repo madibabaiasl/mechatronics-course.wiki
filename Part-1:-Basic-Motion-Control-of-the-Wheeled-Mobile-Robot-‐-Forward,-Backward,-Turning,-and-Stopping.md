@@ -216,7 +216,7 @@ void loop() {
 
 Now based on the above instructions:
 - Create several functions after the `void loop()`, for the basic movements of the car. Create one function for **moving forward** (call it `void forward()`) and pass a variable to it (`float distance`) that specifies the amount of **distance** that the car should move forward.
-- Write similar functions for **moving backward**, **turning right**, **turning left**, and **stopping the car**. Note that for turning right and left the **parameter** should be the **amount of angle** that the robot should rotate. 
+- Write similar functions for **moving backward**, **turning right**, **turning left**, and **stopping the car**. Note that for turning right and left the **parameter** should be the **amount of angle** that the robot should rotate (instead of distance, you should use angle). 
 - Note that at this stage, pass the function parameters, `distance`, or `angle` to the `delay()` function in each function. This way, when you call the function in the `loop()` function, it will run the motors for `distance` or `angle` milliseconds. Obviously this is **not distance** but you will calibrate the car in the next steps and then your car can move or rotate exactly the amount of distance or angle that you want. 
 - Call each function in the `loop()` function, and make sure that they are working correctly. Add the function that you wrote for stopping the car at the end of the commands in the `loop()` function, so that the commands do not run forever. 
 - Save this code as `programmingGuide2.ino`.
