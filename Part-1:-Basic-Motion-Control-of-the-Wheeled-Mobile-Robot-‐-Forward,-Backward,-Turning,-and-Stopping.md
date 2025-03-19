@@ -369,7 +369,7 @@ Some common techniques used in closed-loop control for wheeled robots include:
 
 - **Encoders** attached to the wheels or motors provide information about the **actual rotation or distance traveled**. This feedback is used to compare with the desired motion and make necessary adjustments.
 
-- **Inertial Measurement Units (IMUs) consisting of **accelerometers** and **gyroscopes**, provide information about the robot's **orientation**, **acceleration**, and **angular velocity**. This data can be used to **estimate the robot's position and orientation** and correct for any deviations.
+- **Inertial Measurement Units (IMUs)** consisting of **accelerometers** and **gyroscopes**, provide information about the robot's **orientation**, **acceleration**, and **angular velocity**. This data can be used to **estimate the robot's position and orientation** and correct for any deviations.
 
 - **Visual Odometry.** By **analyzing images from cameras**, visual odometry techniques can estimate the robot's motion and position based on the changes in the visual features of the environment.
 
