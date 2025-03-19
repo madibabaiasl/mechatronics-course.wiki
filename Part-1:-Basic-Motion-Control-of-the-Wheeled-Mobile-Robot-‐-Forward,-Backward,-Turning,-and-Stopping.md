@@ -159,7 +159,7 @@ Table below shows how you can control the basic motion of this robot:
 ***
 ### Programming Guide #1
 Based on what you have learned about motor control in labsson 8, use the information above and write an Arduino program where the car goes forward and then backward, then turns right and finally turns left (**do not test this on the ground** and read the important information below). For this part, do not worry about the speed control and set the PWM pins to `HIGH` in the `setup()` (or `analogWrite` 255 to them). Here are some important notes:
-- Do not forget to set `STBY` pin to `HIGH` to activate the driver to provide current to motors. 
+- Do not forget to set `STBY` pin to `HIGH` to activate the driver to provide current to motors. You can do this once in the `setup()`. 
 - Make sure to **test each motion** before writing the other motion to make sure that the robot is doing what it's supposed to do. While testing, **hold the robot in the air** as for example if you just write the forward motion without the backward one and put the robot on the ground, it will go and **crash** somewhere and you will not be able to catch it. 
 - Use table above to implement the motions. 
 - Save this code as `programmingGuide1.ino`.
