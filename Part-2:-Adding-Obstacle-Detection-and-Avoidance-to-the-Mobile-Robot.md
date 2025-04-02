@@ -98,8 +98,7 @@ Before starting the obstacle avoidance project, first include pin declarations a
 ```cpp
 #include <Servo.h> 
  
-// Driving settings 
-// include the direction, PWM and STBY pins here 
+// Driving settings. Include the direction, PWM, and STBY pins here 
  
 
 // Scanner settings 
