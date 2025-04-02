@@ -246,9 +246,10 @@ void loop() {
 
 ## Guidelines for the part 2 report
 
-- Submit your **code** (note that your code should be written modular according to the above modules), a **good video** of your robot actively moving through an obstacle course avoiding them, and your presentation. You can submit one video per group but each group member should be able to answer questions when being asked. 
-- Feel free to change how your robot does obstacle avoidance and your own twists. 
-- I will ask questions from each group member about different parts of the project and they should be able to explain how things work. 
-- No need for a written report. 
+- The presentation is similar to part 1's format. 
+- A **good video** of your robot actively moving through an obstacle course, avoiding the obstacles. 
+- Submit your completed code that works. AI policy is same as part 1. Note that your code should be written modular according to the above modules. 
+- Submit a reflection report (one per group) and your presentation slides.
+- Feel free to change how your robot does obstacle avoidance and add your own twists. 
   
 Good luck!
