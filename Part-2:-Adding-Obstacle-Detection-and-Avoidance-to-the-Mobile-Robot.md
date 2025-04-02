@@ -64,7 +64,7 @@ Servo servoMotor;
 
 // Define the servo pin
 // Note that the pin should be one of Arduino's PWM pins
-const int servoPin = 9;
+int servoPin = 9;
 
 void setup() {
   // Attach the servo to the pin
