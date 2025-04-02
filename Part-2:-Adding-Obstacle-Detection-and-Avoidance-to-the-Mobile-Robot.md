@@ -99,18 +99,15 @@ Before starting the obstacle avoidance project, first include pin declarations a
 #include <Servo.h> 
  
 // Driving settings 
-int AIN1 = 7; 
-int BIN1 = 8;  
-int PWMA = 5; 
-int PWMB = 6; 
-int STBY = 3;  
+// include the direction, PWM and STBY pins here 
  
+
 // Scanner settings 
 Servo myservo; // servo object 
-int servoPin = 10; // servo pin (look at where the wires from servo go on the shield)
+int servoPin = // servo pin (look at where the wires from servo go on the shield)
 int rotation_delay = 2; // Servo scanning delay in milliseconds 
-int echoPin = 12; // Echo pin connected (verify this by checking the pins on the shield)
-int trigPin = 13; // Trig pin connected (verify this by checking the pins on the shield)
+int echoPin = // Echo pin connected (find this pin by looking at the pins on the shield)
+int trigPin = // Trig pin connected (find this pin by looking at the pins on the shield))
 float m = [include your own from calibration]; // Linear fit slope (following calibration of ultrasonic sensor) 
 float b = [include your own from calibration]; // Linear fit offset (following calibration of ultrasonic sensor) 
 float max_dist = 60; // Maximum detectable distance by ultrasonic sensor (in cm for my robot). Make sure to adjust this. 
@@ -118,24 +115,24 @@ float max_dist = 60; // Maximum detectable distance by ultrasonic sensor (in cm 
 
 ### Setup Module
 
-The setup module sets the pin modes, initializes the car state to be stationary and brings the servo motor to the default position at 90 degrees (facing forward direction), as follows (**again this is a quick code to just get inspiration from**):
+The setup module sets the pin modes, initializes the car state to be stationary, and brings the servo motor to the default position at 90 degrees (facing forward direction), as follows:
 
 ```cpp
 void setup() { 
   // Driving setup 
-  pinMode(AIN1,OUTPUT);  
-  pinMode(BIN1,OUTPUT);  
-  pinMode(PWMA,OUTPUT);  
-  pinMode(PWMB,OUTPUT);  
-  pinMode(STBY,OUTPUT); 
+  pinMode(AIN1, );  
+  pinMode(BIN1, );  
+  pinMode(PWMA, );  
+  pinMode(PWMB, );  
+  pinMode(STBY, ); 
   digitalWrite(STBY,HIGH); 
   stopCar(); 
  
   // Scanner setup 
   myservo.attach(servoPin); // Attach the servo to the pin 
-  myservo.write(90);  // Default servo position which is the forward direction
-  pinMode(trigPin, OUTPUT); // Attach ultrasonic trigger pin 
-  pinMode(echoPin, INPUT); // Attach ultrasonic echo pin  
+  myservo.write(90);  // Default servo position, which is the forward direction
+  pinMode(trigPin, ); // Attach ultrasonic trigger pin 
+  pinMode(echoPin, ); // Attach ultrasonic echo pin  
 } 
 ```
 
