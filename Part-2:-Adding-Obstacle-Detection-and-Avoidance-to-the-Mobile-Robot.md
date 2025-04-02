@@ -107,13 +107,13 @@ int STBY = 3;
  
 // Scanner settings 
 Servo myservo; // servo object 
-const int servoPin = 10; // servo pin (look at where the wires from servo go on the shield)
+int servoPin = 10; // servo pin (look at where the wires from servo go on the shield)
 int rotation_delay = 2; // Servo scanning delay in milliseconds 
-const int echoPin = 12; // Echo pin connected (verify this by checking the pins on the shield)
-const int trigPin = 13; // Trig pin connected (verify this by checking the pins on the shield)
-const float m = [include your own from calibration]; // Linear fit slope (following calibration of ultrasonic sensor) 
-const float b = [include your own from calibration]; // Linear fit offset (following calibration of ultrasonic sensor) 
-const float max_dist = 60; // Maximum detectable distance by ultrasonic sensor (in cm for my robot). Make sure to adjust this. 
+int echoPin = 12; // Echo pin connected (verify this by checking the pins on the shield)
+int trigPin = 13; // Trig pin connected (verify this by checking the pins on the shield)
+float m = [include your own from calibration]; // Linear fit slope (following calibration of ultrasonic sensor) 
+float b = [include your own from calibration]; // Linear fit offset (following calibration of ultrasonic sensor) 
+float max_dist = 60; // Maximum detectable distance by ultrasonic sensor (in cm for my robot). Make sure to adjust this. 
 ```
 
 ### Setup Module
