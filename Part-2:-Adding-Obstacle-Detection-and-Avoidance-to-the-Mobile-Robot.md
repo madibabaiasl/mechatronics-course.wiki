@@ -1,6 +1,6 @@
 Some of the cool implementations by students for this labsson:
 
-
+***
 
 In [part 1 of the project](https://github.com/madibabaiasl/mechatronics-course/wiki/Part-1:-Basic-Motion-Control-of-the-Wheeled-Mobile-Robot-%E2%80%90-Forward,-Backward,-Turning,-and-Stopping), you understood the **basic motion control** of your wheeled mobile robot and you have **calibrated** it for **precise distance, turn angle, and variable linear and rotational speeds**. In [labsson 9](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-9:-Ultrasonic-Sensors-%E2%80%90-Principle-of-Operation,-Calibration,-and-Noise-Removal), you learned about **ultrasonic sensors** and you **calibrated** and **denoised** your own ultrasonic sensor. 
 
