@@ -1,5 +1,8 @@
 ## Introduction
 
+Some of the cool implementations by students for this labsson:
+https://youtu.be/YSayMMf6Gyg
+
 Let's take a step back to [Lesson 0](https://github.com/madibabaiasl/mechatronics-course/wiki/Lesson-0:-What-is-Mechatronics-Engineering%3F), where we were first introduced to the following diagram that shows different components of a Mechatronics System (that we have discussed in previous labssons): 
 
 <figure>
