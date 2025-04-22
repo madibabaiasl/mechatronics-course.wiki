@@ -65,9 +65,9 @@ OpenCV, short for **Open Source Computer Vision Library**, is an **open-source c
 
 - **Cross-Platform Support.** OpenCV is **written in C++**, but it has **interfaces for Python**, **Java**, and **other languages**, making it accessible and usable across various platforms and programming environments.
 
-- **Community and Documentation.** OpenCV has a large and active community of developers and users who contribute to its development and provide support through forums, documentation, tutorials, and sample code. The library is well-documented, with comprehensive API references and tutorials to help users get started and learn how to use its features.
+- OpenCV has a large and active **community** of developers and users who contribute to its development and provide **support** through forums, documentation, tutorials, and sample code. The library is well-documented, with comprehensive API references and tutorials to help users get started and learn how to use its features.
 
-- **Machine Learning and Deep Learning Integration.** OpenCV **integrates with popular machine learning and deep learning libraries** such as **TensorFlow**, **PyTorch**, and **scikit-learn**, enabling users to **combine traditional computer vision techniques** with **modern machine learning approaches**.
+- OpenCV **integrates with popular machine learning and deep learning libraries** such as **TensorFlow**, **PyTorch**, and **scikit-learn**, enabling users to **combine traditional computer vision techniques** with **modern machine learning approaches**.
 
 ***
 
