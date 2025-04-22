@@ -546,7 +546,7 @@ while 1:
     cv.waitKey(1)
 ```
 
-In this code, I used the processing region that we left blank earlier to add our face detection code. I started by **converting the image to grayscale**, then I used **the loaded classifier whose weights have been imported** from the previously mentioned .xml file to **detect faces** in each and every frame captured by the camera. I then displayed the **total number of detected faces** and use a for loop to draw a bounding box around each face detected in the frame.
+In this code, I used the processing region that we left blank earlier to add our face detection code. I started by **converting the image to grayscale**, then I used **the loaded classifier whose weights have been imported** from the previously mentioned .xml file to **detect faces** in each and every frame captured by the camera. I then displayed the **total number of detected faces** and used a for loop to draw a bounding box around each face detected in the frame.
 
 ## Suggestions for Ongoing Project
 
