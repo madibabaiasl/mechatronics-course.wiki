@@ -560,7 +560,8 @@ For the future, you can also experiment with **object detection and color tracki
 
 ## Guidelines for the part 3 report
 
-- Screenshots for the machine vision part (put them in order in text editor with suitable titles for each figure), and a video of the face detection part is the submission for this part. 
+- The presentation is similar to part 2's format.
+- Include screenshots for the machine vision part (put them in order in your report with suitable titles for each figure), and a video of the face detection part. 
 - The network connection between the computer and Arduino is not required for this project due to time limitations but if you ended up doing that even with Serial communication and could control the robot movement based on the vision input, you can get **extra credit** for that. Here is a schematic of what to do for the Serial communication:
 
 <figure>
