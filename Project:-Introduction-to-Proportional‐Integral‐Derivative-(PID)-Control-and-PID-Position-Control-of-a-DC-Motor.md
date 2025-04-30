@@ -140,15 +140,15 @@ The motor that you have for this part has a **Hall Effect encoder** (which is a 
 </figure>
 
 Here are the components and functionalities of a **Hall Effect encoder**:
-- **Magnetic Disk:** Instead of **a disk with slots** as found in **optical encoders**, a Hall Effect encoder typically uses a disk with **magnetic poles** (north and south) arranged around its circumference. This disk is attached to the motor's rotating shaft. I opened our motor and you can see the magnetic disk in the video below:
+- **Magnetic Disk.** Instead of **a disk with slots** as found in **optical encoders**, a Hall Effect encoder typically uses a disk with **magnetic poles** (north and south) arranged around its circumference. This disk is attached to the motor's rotating shaft. I opened our motor and you can see the magnetic disk in the video below:
 
 ![magnetic_disk_hall_effect_sensor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/01a7d9cc-e027-4484-ae09-f30774832fa5)
 
-- **Hall Effect Sensors:** These sensors **detect the magnetic field changes** as the magnetic poles on the disk pass by them. Hall sensors are semiconductor devices that generate a voltage when exposed to a magnetic field, thus sensing the presence and polarity of a magnetic field (you can see this sensor in front of the magnetic disk in the video above).
+- **Hall Effect Sensors.** These sensors **detect the magnetic field changes** as the magnetic poles on the disk pass by them. Hall sensors are semiconductor devices that generate a voltage when exposed to a magnetic field, thus sensing the presence and polarity of a magnetic field (you can see this sensor in front of the magnetic disk in the video above).
 
-- **Signal Conditioning Electronics:** The output from Hall sensors is usually a **small voltage** that varies with **magnetic field** strength and direction. Signal conditioning electronics amplify, filter, and convert this analog signal into digital pulses that can be easily interpreted by a microcontroller or other digital system.
+- **Signal Conditioning Electronics.** The output from Hall sensors is usually a **small voltage** that varies with **magnetic field** strength and direction. Signal conditioning electronics amplify, filter, and convert this analog signal into digital pulses that can be easily interpreted by a microcontroller or other digital system.
 
-- **Output Signals:** Hall Effect encoders provide **two output signals**, typically known as **channels A and B** (like optical encoders). These signals are **phase-shifted**, usually by 90 degrees, to allow determination of both **the speed and direction of rotation**. The direction can be discerned by observing the order in which the signals change (similar to optical encoders again).
+- **Output Signals.** Hall Effect encoders provide **two output signals**, typically known as **channels A and B** (like optical encoders). These signals are **phase-shifted**, usually by 90 degrees, to allow determination of both **the speed and direction of rotation**. The direction can be discerned by observing the order in which the signals change (similar to optical encoders again).
 
 ***
 
