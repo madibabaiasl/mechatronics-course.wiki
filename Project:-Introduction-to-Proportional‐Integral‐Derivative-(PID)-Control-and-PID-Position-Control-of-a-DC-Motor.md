@@ -369,7 +369,7 @@ $`u = k_p e`$
 
 If the proportional controller gain is set **too high**, the system will begin **oscillating** and become **unstable**. If the proportional controller gain is set **too low**, then it will not respond adequately to **disturbances** or **set point changes**. Using proportional only control has the **drawback** of **offset** which is the **steady state error** that **cannot be eliminated by proportional control alone**. 
 
-**TODO**: Show these with your motor (visualize the target position and position vs time using the Python code). 
+**TODO**: Show these with your motor (visualize the target position and position vs time using the Python code we used for reading the Serial port before). 
 
 ***
 
