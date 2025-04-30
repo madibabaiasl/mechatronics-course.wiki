@@ -397,8 +397,8 @@ https://www.youtube.com/playlist?list=PLn8PRpmsu08pQBgjxYFXSsODEF3Jqmm-y
 
 ## Guidelines for the report
 
-Submit the following either via Canvas or email:
-- the complete code of the project
+Submit the following either via Canvas:
+- The complete code of the project
 - a video demonstration 
 - a written report showing the results for each part
 
