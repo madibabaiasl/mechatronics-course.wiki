@@ -402,4 +402,6 @@ Submit the following either via Canvas:
 - a video demonstration 
 - a written report showing the results for each part
 
+Note: It will have a group presentation as well.
+
 Good luck!
