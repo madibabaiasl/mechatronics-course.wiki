@@ -1,3 +1,9 @@
+Some of the cool implementations by students for this project:
+
+https://youtube.com/shorts/U_SiCTU-zH8
+
+***
+
 ## Introduction to PID Control
 
 For a short motivation behind the PID control, watch the video below first (part of the lesson and only two minutes):
