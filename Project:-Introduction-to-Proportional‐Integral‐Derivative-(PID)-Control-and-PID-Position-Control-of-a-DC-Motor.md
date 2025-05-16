@@ -2,6 +2,8 @@ Some of the cool implementations by students for this project:
 
 https://youtube.com/shorts/U_SiCTU-zH8
 
+https://youtube.com/shorts/pJToTp7yYZk
+
 ***
 
 ## Introduction to PID Control
