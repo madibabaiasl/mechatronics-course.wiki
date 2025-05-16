@@ -1,4 +1,4 @@
-Some of the cool implementations by students for this labsson:
+Some of the cool implementations by students for this part of the project:
 
 https://youtu.be/dECNnuqQnCM
 
