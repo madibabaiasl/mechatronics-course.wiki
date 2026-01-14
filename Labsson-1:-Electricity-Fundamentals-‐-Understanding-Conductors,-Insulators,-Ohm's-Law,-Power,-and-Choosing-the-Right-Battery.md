@@ -17,7 +17,7 @@ Note here that there is no such thing as a **perfect non-conductor** of electric
 
 **Materials needed:** 
 - Safety goggles
-- Two containers 
+- Two containers (like two cups) 
 - Pure water
 - Table salt
 - a spoon for stirring
