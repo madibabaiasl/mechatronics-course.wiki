@@ -10,7 +10,7 @@ Note here that there is no such thing as a **perfect non-conductor** of electric
 
 ---
 
-**Question:** What about **water**? Is water a conductor or an insulator? 
+**Question:** What about **water**? Is water a conductor or an insulator (find out by doing the experiment below)? 
 
 ---
 ### Class Activity: Conductivity of Water and Saltwater (all points: 17, summary of what is done: 5 points)
