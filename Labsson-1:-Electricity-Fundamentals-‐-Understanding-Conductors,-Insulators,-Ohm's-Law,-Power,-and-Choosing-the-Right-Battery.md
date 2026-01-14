@@ -46,6 +46,8 @@ These two measurements are interconnected by **Ohm's Law**, which states that $`
 
 **Resistance** in an electrical circuit can be likened to **friction** in a mechanical system. Just as friction opposes the motion of objects moving across a surface, electrical resistance opposes the flow of electrons through a material. It's a measure of how much a material resists the flow of electric current.
 
+As you see in the animation below, the 1k resistor resists the flow of electrons more. 
+
 ![voltage-current-resistor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/84d738e9-9fb8-4c66-9199-e99e0c08de2b)
 
 ### Class activity: Voltage, Current, and Batteries (34 points in total) 
