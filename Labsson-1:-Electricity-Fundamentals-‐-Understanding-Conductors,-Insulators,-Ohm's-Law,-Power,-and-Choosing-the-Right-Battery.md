@@ -8,8 +8,11 @@ These electrons can jump from one atom to another, a process known as electron t
 
 Note here that there is no such thing as a **perfect non-conductor** of electricity. While materials commonly referred to as insulators, such as rubber, glass, and plastic, **significantly resist the flow of electrons**, they are not absolute barriers to electrical conductivity. Under certain conditions, such as **extremely high voltages**, even these materials can conduct electricity to some extent.
 
-What about **water**? Is water a conductor or an insulator? 
+---
 
+Question: What about **water**? Is water a conductor or an insulator? 
+
+---
 ### Class Activity: Conductivity of Water and Saltwater (all points: 17, summary of what is done: 5 points)
 
 **Materials needed:** 
