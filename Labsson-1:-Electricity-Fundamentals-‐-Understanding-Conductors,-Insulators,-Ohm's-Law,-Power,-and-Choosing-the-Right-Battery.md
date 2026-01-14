@@ -53,7 +53,8 @@ As you see in the animation below, the 1k resistor resists the flow of electrons
 ---
 
 ### Activity: Voltage, Current, and Batteries (34 points in total) 
-- How much is the voltage that pushes the electrons in an AA and AAA battery? (**2 points**)
+
+- How much is the voltage that pushes the electrons in an AA and AAA battery (use your multimeter to measure and make sure to take pictures to include in the report)? (**2 points**)
 
 - Now get your multimeter (set it to **DC voltage** setting) and measure the voltage of both AA and AAA batteries. Are the numbers the same as your speculation? (**2 points**)
 
