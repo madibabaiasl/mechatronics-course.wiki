@@ -29,8 +29,8 @@ Note here that there is no such thing as a **perfect non-conductor** of electric
 
 **Now measure Conductivity:**
 - Set the digital multimeter to measure resistance.
-- Record the resistance for distilled water (**4 points**).
-- Repeat the same process with the saltwater solution (**4 points**).
+- Record (take a picture to use in the report) the resistance for distilled water (**4 points**).
+- Repeat the same process with the saltwater solution and take a picture to use in the report (**4 points**).
 
 What is the difference between pure water resistance and saltwater resistance? What do you conclude? (**4 points**) 
 
