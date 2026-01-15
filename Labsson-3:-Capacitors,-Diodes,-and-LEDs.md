@@ -282,7 +282,7 @@ The diode in your kit is the **rectifier diode 1N4007** depicted in the figure b
 
 Zener diodes are a type of semiconductor diode that allow current to flow **not only** from its **anode to its cathode**, like **a typical diode**, but also in **the reverse direction** when the voltage across its terminals exceeds a certain value known as the "**Zener breakdown voltage**." This unique feature makes Zener diodes particularly useful for **voltage regulation purposes**. Therefore, Zener diodes are specifically designed to work in **reverse bias**. They are also designed to break down at the same voltage every time. 
 
-When the voltage across a Zener diode is below the breakdown voltage, it behaves like a normal diode – it blocks reverse current. However, once the voltage exceeds this threshold, the Zener diode allows a significant reverse current to flow. This ability to maintain a relatively constant voltage across its terminals (even with changes in load current or supply voltage) makes it an invaluable component in circuits that require stable voltage supply, such as **power supplies** and voltage reference circuits.
+When the voltage across a Zener diode is below the breakdown voltage, it behaves like a normal diode, and blocks reverse current. However, once the voltage exceeds this threshold, the Zener diode allows a significant reverse current to flow. This ability to maintain a relatively constant voltage across its terminals (even with changes in load current or supply voltage) makes it an invaluable component in circuits that require stable voltage supply, such as **power supplies** and voltage reference circuits.
 
 The schematic drawing of a zener diode is like as follows:
 
