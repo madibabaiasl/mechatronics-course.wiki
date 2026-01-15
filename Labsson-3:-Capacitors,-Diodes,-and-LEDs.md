@@ -218,7 +218,7 @@ Diodes are the simplest type of **semiconductor devices** (they are **semiconduc
 
 ---
 
-### Warm-up Activity: Measuring Forward Bias Voltage of a Silicon Diode and an LED (7 points - provide photos and values of the measurements)
+### Warm-up Activity: Measuring Forward Bias Voltage of a Silicon Diode and an LED (7 points)
 
 In this activity, we want to measure the **forward bias voltage** of a **silicon diode** and a **Light Emitting Diode (LED)** using a multimeter. 
 
