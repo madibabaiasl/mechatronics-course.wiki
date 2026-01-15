@@ -170,7 +170,7 @@ The above ratings are important ratings of the capacitors, but there are other r
 
 ---
 
-**Activity:** Review several capacitors' datasheets from the link below and make sure that you understand their key ratings. Discuss how these ratings would affect the capacitor's performance in different circuit applications (**7 points**).
+**Activity:** Review several capacitors' datasheets from the link below and make sure that you understand their key ratings. Explain what each rating means (**7 points**).
 
 https://www.digikey.com/en/products/category/capacitors/3
 
