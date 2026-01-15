@@ -121,7 +121,7 @@ In a Direct Current (DC) system, power (P) is calculated as the product of volta
 
 ---
 
-**Activity:** Consider a 24W device that is powered by a 12V battery with a capacity of 24 ampere-hours (Ah). Based on these specifications, calculate how long the device could theoretically run on a full charge. (**2 points**)
+**Activity:** Consider a 24W device that is powered by a 12V battery with a capacity of 24 ampere-hours (Ah). Based on these specifications, calculate how long the device could theoretically run on a full charge. Explain your answer. (**2 points**)
 
 ---
 
