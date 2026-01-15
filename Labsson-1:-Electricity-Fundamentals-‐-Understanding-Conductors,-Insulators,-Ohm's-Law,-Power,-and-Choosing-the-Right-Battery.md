@@ -92,7 +92,7 @@ While the **voltage** of the battery is **increased** by this series configurati
 
 - How does the **current draw** of a device affect the duration a battery will last, and what happens to the battery's depletion rate when the current draw is higher? (**3 points**)
 
-- Get one of your LEDs and try to light it up using one AAA battery. Can you do that? Why? Now take two AAA batteries and connect them in series. How about now? Read (or measure with a multimeter) the forward voltage requirement for the LED and answer based on that voltage. (**3 points**) 
+- Get one of your LEDs and try to light it up using one AAA battery. Can you do that? Why? Now take two AAA batteries and connect them in series (you can use Aligator clips that we have in the cabinets for doing this). How about now? Read (or measure with a multimeter) the forward voltage requirement for the LED (**make sure to set it in the diode test mode**) and answer based on that voltage. Don't forget to take photos for your report. (**3 points**) 
 
 - Based on what you have learned thus far, summarize **how to choose the best battery** for a specific application. What are the **two important factors** that you should consider when choosing a battery for your application? (**3 points**) 
 
