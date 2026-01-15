@@ -241,6 +241,8 @@ To measure the current, you need to **connect the multimeter in series with the 
 
 **End of the note about measuring the current using the multimeter**
 
+----
+
 - Suppose you need a $`1k\Omega`$ resistor but you have two $`2k\Omega`$ resistors. What would you do (**2 points**)?
 
 ## Important Ratings for Resistors (All points: 5.5, Summary: 2 points, Each question according to the below points)
