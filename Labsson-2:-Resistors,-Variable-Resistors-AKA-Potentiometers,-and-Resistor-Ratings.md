@@ -239,7 +239,7 @@ To measure the current, you need to **connect the multimeter in series with the 
 - **Never try to measure current directly across a power source like a battery or a power supply**; this **will create a direct short** and could damage the multimeter or cause injury.
 -  Always **turn off the multimeter** after use to **conserve battery life** and prevent accidental damage to the multimeter or the circuit you're testing. 
 
-The figure below shows how you can measure DC currents up to 400mA (note that if you measure more than this you will blow up the fuse, for larger currents, use the 10A side):
+The figure below (left) shows how you can measure DC currents up to 400mA (note that if you measure more than this, you will blow up the fuse; for larger currents, use the 10A side):
 
 <figure>
 <p align="center">
