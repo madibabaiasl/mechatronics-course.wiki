@@ -30,7 +30,7 @@ In this activity, you will construct a **simple capacitor** using **everyday mat
 **Safety Notes:**
 - Be **careful** when handling the **aluminum foil** to avoid **cuts**.
 
-**What you will need:**
+**What you will need (we have all of them in cabinets):**
 - Aluminum foil (two sheets)
 - Parchment paper (two sheets): they must be **longer** and **wider** than aluminum foils to avoid the foils touching each other
 - Two electrical leads
