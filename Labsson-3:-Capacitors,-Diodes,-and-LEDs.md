@@ -341,6 +341,8 @@ You have an LED and you want to design an **appropriate resistor** to protect it
 
 - Measure the current and verify that it is less than the LED's forward current. **Make sure that you choose the right range for current on your multimeter. You should plug the red probe into the correct port based on the current range or else you will burn the fuse** (**15 points**). 
 
+---
+
 ### Passive vs. Active Components
 
 **Passive components**, like **resistors and capacitors**, have **fixed values**. For example, a 10k resistor will consistently present 10k resistance, irrespective of the applied voltage. 
