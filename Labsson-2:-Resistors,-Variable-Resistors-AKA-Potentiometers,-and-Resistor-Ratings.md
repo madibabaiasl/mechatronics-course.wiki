@@ -16,7 +16,7 @@ Understanding **resistors** and their **variable** counterparts is crucial in de
 Before we dive into the details, let's do a quick activity to study the effect of resistors on the flow of electricity (current) in a simple circuit. 
 
 - First go to https://www.tinkercad.com/ and sign up and open up circuit simulation. 
-- Design a very simple circuit using a **breadboard**, a **fixed resistor**, a red **LED**, and a **power supply** (**3.5 points**). The electrical current should go **through the resistor**, then **through the LED**, and finally go back to the power supply. For now, take the value of the resistor to be $`1K\Omega`$ and the power supply should **supply 5 V** to the circuit. Notice the light of the LED. **Calculate the current** by hand using **Ohm's law** (**suppose that the red LED drops 1.89 V**) and **verify** it with the current that the power supply shows (**3.5 points**). 
+- Design a very simple circuit using a **breadboard**, a **fixed resistor**, a red **LED**, and a **power supply** (**3.5 points**). The electrical current should go **through the resistor**, then **through the LED**, and finally go back to the power supply. For now, take the value of the resistor to be $`1K\Omega`$ and the power supply should **supply 5 V** to the circuit. Notice the light of the LED. **Calculate the current** by hand using **Ohm's law** (**suppose that the red LED drops 1.89 V**) and **verify** it with the current that the power supply shows. Make sure to get screenshots for your report (**3.5 points**). 
 
 **Start of the note about breadboards** 
 
