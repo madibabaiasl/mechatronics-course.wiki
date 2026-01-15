@@ -424,10 +424,13 @@ Note that in practice, we also use **another fixed resistor** to protect the LED
 - The grading criteria are as follows:
   - each activity and question according to respective points mentioned throughout the text (total = 90 points)
   - a conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
-  - references (disclose the use of AI) (5 points)
+  - references (disclose the use of AI according to instances allowed in the Syllabus) (5 points)
+  - Please also include two copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) in your report as well. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of three grades: your labsson report, your self-feedback score, and the feedback of your lab partner about you.  
 
 - Some useful notes:
   - Keep it concise and to the point.
   - You can use any text editing software that you are comfortable with, like **Google Docs** or **Latex**. 
-  - make sure to provide photos of the activities done when needed
-  - include the labsson title and your name in the report 
+  - Make sure to provide photos of the activities done when needed.
+  - include the labsson title and your name in the report. 
+
+Good Luck!
