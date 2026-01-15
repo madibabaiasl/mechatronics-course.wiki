@@ -382,7 +382,7 @@ For example if the wiper is in this position:
 
 Then the **resistance between the middle pin and the left pin** is **lower** than the **resistance between the middle pin and the right pin** because you guessed it right there is **less resistive material**. The **resistance between two outer pins** is the **max resistance** and it is **equal to the value of the pot**. 
 
-In **linear Potentiometers**, the resistance changes **linearly** with the movement of the wiper, and **logarithmic Potentiometers** change resistance **logarithmically**, often used in **audio for volume control** as the human ear perceives sound logarithmically. For example, if you have a 10kΩ linear potentiometer and the wiper is at the midway point, the resistance from one terminal to the wiper and from the wiper to the other terminal is 5kΩ each. **Ohm's Law** (V = IR) is still **valid** here. 
+In **linear Potentiometers**, the resistance changes **linearly** with the movement of the wiper, and **logarithmic Potentiometers** change resistance **logarithmically**, often used in **audio for volume control** as the human ear perceives sound logarithmically. For example, if you have a 10kΩ linear potentiometer and the wiper is at the midway point, the resistance from one terminal to the wiper and from the wiper to the other terminal is 5kΩ each for the linear pot. **Ohm's Law** (V = IR) is still **valid** here. 
 
 The wiring digram for a Pot can be depicted as the figure below:
 
