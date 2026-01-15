@@ -243,7 +243,7 @@ The figure below shows how you can measure DC currents up to 400mA (note that if
 
 <figure>
 <p align="center">
-<img width="371" alt="resistors in parallel" src="https://github.com/user-attachments/assets/d37514ac-346e-4311-93b8-32b52f25950a">
+<img width="557" alt="resistors in parallel" src="https://github.com/user-attachments/assets/d37514ac-346e-4311-93b8-32b52f25950a">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
