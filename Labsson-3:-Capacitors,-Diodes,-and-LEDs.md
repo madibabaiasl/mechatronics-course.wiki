@@ -313,7 +313,7 @@ A **resistor** is often used in series with an LED to limit the current to a saf
 
 Choosing the correct **current-limiting resistor** for an LED is crucial to ensure it operates safely and efficiently. Here are the steps to choose a current-limiting resistor for an LED: 
 
-- Identify the LED's **forward voltage** ($`V_f`$) by measuring it using the **diode test** of the multimeter or alternatively read it from its information **sheet**. 
+- Identify the LED's **forward voltage** ($`V_f`$) by measuring it using the **diode test** of the multimeter. 
 - Determine the LED's **forward current** ($`I_f`$) which is the **recommended operating current** ($`I_f`$) from the LED's **datasheet**. Standard small LEDs usually operate **around 10 to 20 mA**. This is the **absolute maximum current**. You should **avoid the max current** but also the current should be **high enough** to make the LED bright.
 - Now use Ohm’s Law to calculate the **resistance**. The voltage drop across the resistor ($`V_r`$) is the supply voltage minus the LED's forward voltage: $`V_r = V_s - V_f`$.
 - The **current through the resistor** will be the **same** as the **current through the LED** ($`I_f`$). 
