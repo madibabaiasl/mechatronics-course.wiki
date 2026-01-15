@@ -179,7 +179,7 @@ The **voltage drop** across each resistor in series is different and **depends o
 
 <!--Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.--> 
  
-- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe? Make sure to prove mathematically what you see on the multimeter (**3.5 points**).
+- Connect the resistors to a **power supply of 5 V** and calculate and verify the **voltage drop** by each resistor. What do you observe? Make sure to prove mathematically what you see on the virtual multimeter (**3.5 points**).
 
 ---
 
