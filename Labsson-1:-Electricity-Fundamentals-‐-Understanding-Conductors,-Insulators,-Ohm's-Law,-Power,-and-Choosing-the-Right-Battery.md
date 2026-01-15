@@ -138,7 +138,9 @@ In a Direct Current (DC) system, power (P) is calculated as the product of volta
 </p>
 </figure>
 
-**Class Activity:** Your laptop has a power adapter that specifies an output of say 19 volts and 3.42 amperes. Using this information, calculate the power draw of the laptop in Watts (**4 points**). Additionally, discuss how the laptop's power consumption might vary under different usage conditions, such as when it's performing intensive tasks compared to when it's in idle mode (**2 points**).
+---
+
+**Activity:** Your laptop has a power adapter that specifies an output of say 19 volts and 3.42 amperes. Using this information, calculate the power draw of the laptop in Watts (**4 points**). Additionally, discuss how the laptop's power consumption might vary under different usage conditions, such as when it's performing intensive tasks compared to when it's in idle mode (**2 points**).
 
 Now let's see what the two fundamental types of electricity are. 
 
