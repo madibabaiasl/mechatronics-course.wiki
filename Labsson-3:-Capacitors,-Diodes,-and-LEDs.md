@@ -39,7 +39,7 @@ In this activity, you will construct a **simple capacitor** using **everyday mat
 
 **What you should do:**
 - Cut two rectangular pieces of **aluminum foil**, each measuring about 55 cm long. These will act as the **capacitor plates**.
-- Cut two pieces of **parchment paper** slightly **larger** than the foil. The parchment papers will act as the **dielectric** – the insulating layer between the two conductive plates.
+- Cut two pieces of **parchment paper** slightly **larger** than the foil. The parchment papers will act as the **dielectric** (the insulating layer between the two conductive plates).
 - Place the parchment paper on a flat surface.
 - Lay one piece of aluminum foil on top of the parchment paper.
 - Place the second piece of parchment paper over the first foil sheet, ensuring it fully covers it.
