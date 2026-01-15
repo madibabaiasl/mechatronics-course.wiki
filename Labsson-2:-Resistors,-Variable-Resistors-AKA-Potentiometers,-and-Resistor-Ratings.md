@@ -175,7 +175,7 @@ The **voltage drop** across each resistor in series is different and **depends o
 
 **Activity: Series resistors**
 
-- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in series in Tinkercad and read the resulting resistance using a multimeter (**3.5 points**). 
+- Simulate two resistors of the values of $`1k\Omega`$ and $`2k\Omega`$ in series in Tinkercad and read the resulting resistance using a virtual multimeter (**3.5 points**). 
 
 <!--Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.--> 
  
