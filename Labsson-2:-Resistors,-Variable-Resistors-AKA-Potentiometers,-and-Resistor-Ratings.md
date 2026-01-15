@@ -11,6 +11,12 @@ Understanding **resistors** and their **variable** counterparts is crucial in de
 - The role of **variable resistors** and how they differ from their fixed counterparts.
 - The crucial factors to consider when **selecting resistors** for different applications.
 
+---
+
+**Note: In all activities, do not forget to take photos and screenshots to include in your report.**
+
+---
+
 ## Warm-Up Activity #1: The Effect of Resistance on the Flow of Electricity (All points: 16, Summary: 2 points, Each question according to the below points)
 
 Before we dive into the details, let's do a quick activity to study the effect of resistors on the flow of electricity (current) in a simple circuit. 
