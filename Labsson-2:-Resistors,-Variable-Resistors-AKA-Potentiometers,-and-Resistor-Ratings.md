@@ -225,11 +225,11 @@ The **total current** entering the parallel combination (total current drawn) is
 
 <!---Implement the same with a bunch of resistors on your breadboard and verify the simulation result with your multimeter as well.---> 
 
-- Connect the resistors to a power supply of 5 V and **calculate and verify (using a multimeter)** the **current** passing through the **combination** of two resistors (**3.5 points**). Now calculate and verify using a multimeter the current passing through **each** resistor. What do you observe (**4 points**)? 
+- Connect the resistors to a power supply of 5 V and **calculate and verify (using the virtual multimeter)** the **current** passing through the **combination** of two resistors (**3.5 points**). Now calculate and verify using a multimeter the current passing through **each** resistor. What do you observe (**4 points**)? **See note below if you do not know how to measure current using a multimeter**. 
 
 ---
 
-**Note about measuring the current using the multimeter**
+**Note about measuring the current using the multimeter:**
 
 To measure the current, you need to **connect the multimeter in series with the circuit component**. This means you have to **open the circuit** and insert the multimeter such that the **current flows through the multimeter**.
 
