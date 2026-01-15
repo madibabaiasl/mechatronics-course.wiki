@@ -224,6 +224,6 @@ Based on these:
   - You can use any text editing software that you are comfortable with, like **Google Docs** or **Latex**. 
   - Make sure to include sections and subsections to make your report readable. 
   - Make sure to provide photos of the activities done when needed.
-  - include the labsson title and your name in the report.
+  - Include the labsson title and your name in the report.
 
 Good Luck!
