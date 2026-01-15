@@ -100,7 +100,13 @@ Here is an animation of what happens (note that here the dielectric material is 
 **Some Useful math about capacitors:**
 - The amount of **charge** $`Q`$ on the capacitor is **directly proportional to the voltage** $`V`$ across it. Mathematically, $`Q = CV`$, where $`C`$ is the **capacitance** of the capacitor (usually measured in Farads (micro or nano)).
 - The **energy** $`E`$ stored in a capacitor is given by $`E = \frac{1}{2}CV^2`$. 
+
+---
+
 - The **current** $`I`$ through the capacitor during **charging or discharging** can be expressed as $`I = C \frac{dV}{dt}`$, where $`\frac{dV}{dt}`$ is the rate of change of voltage across the capacitor. Based on the above formula for the voltage of capacitor during discharging, **find an equation for the current during discharging** (**7 points**). 
+
+---
+
 - In an RC circuit (a circuit with a resistor and a capacitor), the time constant $`\tau`$ is a crucial factor. It is given by $`\tau = RC`$, where $`R`$ is the resistance and $`C`$ is the capacitance. The time constant represents the time it takes for the voltage across the capacitor to reach approximately 63.2% of its final value during charging, or to drop to about 36.8% of its initial value during discharging. Prove this (**7 points**). 
 
 **Frequency Response:**
