@@ -198,6 +198,8 @@ The power source supplies 15 v but we want the **max voltage going to the comput
 
 **Note:** This circuit is called a **voltage divider** where we divided the incoming voltage into usable pieces. 
 
+---
+
 ### Parallel Resistors
 
 In a parallel circuit, resistors are connected across the same two points, and each resistor has the **same voltage** across it ($`V_{source} = V_1 = V_2 = .... = V_n`$).
