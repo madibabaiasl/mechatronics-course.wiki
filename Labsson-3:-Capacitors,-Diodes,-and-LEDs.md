@@ -109,6 +109,8 @@ Here is an animation of what happens (note that here the dielectric material is 
 
 - In an RC circuit (a circuit with a resistor and a capacitor), the time constant $`\tau`$ is a crucial factor. It is given by $`\tau = RC`$, where $`R`$ is the resistance and $`C`$ is the capacitance. The time constant represents the time it takes for the voltage across the capacitor to reach approximately 63.2% of its final value during charging, or to drop to about 36.8% of its initial value during discharging. Prove this (**7 points**). 
 
+---
+
 **Frequency Response:**
 
 Capacitors respond **differently** to **DC and AC** electricity. When a capacitor is connected to a DC power source like a **battery**, it starts accumulating charge. The current is **initially high** as the **voltage** difference between the uncharged capacitor and the battery is **maximum**. As the capacitor charges, this **voltage difference decreases**, leading to a **decrease in the charging current**. When the capacitor is **disconnected** from the power source and connected to a load (like a resistor), it releases its stored energy. The discharging current initially is high and decreases over time as the capacitor loses its charge (as we saw above). From here, we can conclude that **DC cannot pass through the capacitor** as it gets **blocked**. 
