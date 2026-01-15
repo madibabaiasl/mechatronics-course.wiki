@@ -337,7 +337,14 @@ So, with the above explanation about our current power supply, we can see the im
 
 ---
 
-**Activity:** Connect the power cord of your power supply if it is not already done, and become familiar with it. **IMPORTANT:** Never touch the AC side of the power supply as there is a risk of electric shock.  
+**Activity:** Connect the power cord of your power supply if it is not already done, and become familiar with it. **IMPORTANT:** Never touch the AC side of the power supply as there is a risk of electric shock. Your connections should look like this, and when using the power supply, make sure that the plastic lid is closed:
+
+<figure>
+<p align="center">
+<img width="405" alt="power_supply" src="https://github.com/user-attachments/assets/456186ec-9897-4b2c-b158-b9232e9742e5">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
 
 ---
 ## Variable Resistors (Potentiometers or Pots) (All points: 16, Summary: 2 points, Each question according to the below points)
