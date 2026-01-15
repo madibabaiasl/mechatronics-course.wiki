@@ -62,6 +62,8 @@ My **fancy** capacitor looked something like this:
 - What is the role of the **dielectric** material (**3 points**)?
 - How might the **thickness** and **type** of **dielectric** material affect the capacitance (**3 points**)?
 
+---
+
 Now let's see how a capacitor works. 
 
 ### How a Capacitor Works
