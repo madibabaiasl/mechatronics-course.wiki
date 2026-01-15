@@ -58,7 +58,7 @@ Pencil lead, being made of **graphite**, a form of carbon, is an excellent mater
 ---
 
 - Get your pencil and create a **strip of carbon** with pencil lead drawn back and forth. This will create a resistive path using the graphite from the pencil, which acts as a form of variable resistor (**3.5 points**).
-- Now get your **multimeter** and put it in the **Ohm setting**. **Measure the resistance** of this strip **at different points** along it. What is your observation (**3.5 points**)?
+- Now get your **multimeter** and put it in the **Ohm setting**. **Measure the resistance** of this strip **at different points** along it. What is your observation? How does the resistance change as you put more carbon between the multimeter probes (**3.5 points**)?
 
 ---
 
