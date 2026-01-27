@@ -316,15 +316,21 @@ You have now successfully downloaded and installed the Arduino IDE on your compu
 
 ## Some Extra Resources
 
-- [1] Arduino website. "https://www.arduino.cc/education." *Arduino Education*, 2024.
-- [2] Internet of things website. "https://bdavison.napier.ac.uk/iot/Notes/microprocessors/arduino/.", 2024.
+- [1] Arduino website. "https://www.arduino.cc/education." *Arduino Education*, 2026.
+- [2] Internet of things website. "https://bdavison.napier.ac.uk/iot/Notes/microprocessors/arduino/.", 2026.
 
 ## Guidelines for the labsson 4 report
 
 - The grading criteria are as follows:
-  - Abstract (5 points)
-  - Each activity and question according to respective points mentioned throughout the text (total = 85 points)
-  - A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
-  - References (disclose the use of AI) (5 points)
+  - Abstract (**5 points**)
+  - Each activity and question according to the respective points mentioned throughout the text (**total = 85 points**)
+  - A conclusion paragraph that talks about what challenges you had and how you solved those (**5 points**) 
+  - References (disclose the use of AI according to instances allowed in the Syllabus) (5 points)
+  - Please also include two electronic copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) in your report as well. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of three grades: your labsson report, your self-feedback score, and the feedback of your lab partner about you. If you do not submit a score about yourself or your partner, that score will be considered zero and 100, respectively.
 
-Good luck!
+- Some useful notes:
+  - Keep it concise and to the point.
+  - You can use any text editing software that you are comfortable with, like **Google Docs** or **Latex**. 
+  - Include the labsson title and your name in the report 
+
+Good luck
