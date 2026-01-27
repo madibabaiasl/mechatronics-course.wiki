@@ -386,6 +386,6 @@ Hence, a **diode's resistance varies dynamically** with the **applied voltage**,
   - Keep it concise and to the point.
   - You can use any text editing software that you are comfortable with, like **Google Docs** or **Latex**. 
   - Make sure to provide photos of the activities done when needed
-  - include the labsson title and your name in the report 
+  - Include the labsson title and your name in the report 
 
 Good luck
