@@ -118,6 +118,8 @@ The **decimal value of each bit** in this case is:
 
 In **serial communication**, the timing of each bit is crucial for accurately transmitting and receiving data. Unlike parallel communication, where multiple bits are sent simultaneously across several wires, serial communication **sends bits one after another** over a single wire or channel. This **sequential transmission** means that the **sender and receiver must precisely synchronize** their clocks or agree on a timing protocol to interpret the data correctly.
 
+https://github.com/user-attachments/assets/470c4fc4-effd-45e5-b7e3-27110ddcab1e
+
 Serial communication relies on **pre-agreed timing settings** (**baud rate**) between the sender and receiver to ensure that both interpret the start and end of each bit correctly. The data stream is organized into **packets**, with each packet beginning with **a start bit**, followed by **the data bits**, and one or more **stop bits** to signal the end of the packet. Start bit signals the **beginning of a new data packet**. It's usually a transition from a high voltage (idle state) to a low voltage. Data bits are the actual binary data being transmitted. The number of data bits can vary, but **8 bits** (1 byte) is common. Stop bits mark the **end of the data packet**. There can be **one or more stop bits**, indicating the line is returning to the idle state (usually high voltage) and ready for the next packet.
 
 <figure>
