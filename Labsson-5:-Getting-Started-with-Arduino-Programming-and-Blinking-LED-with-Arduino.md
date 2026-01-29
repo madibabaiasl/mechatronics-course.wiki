@@ -29,7 +29,7 @@ First, let's open the **Arduino IDE** to familiarize ourselves with its interfac
 
 By default, Arduino uses a **C++-ish programming language**. In Arduino programming, the `void setup()` and `void loop()` functions play crucial roles in controlling the behavior of the microcontroller. These functions are part of the Arduino sketch, which is the program you write and upload to the Arduino board. Let's take a closer look at each of these functions:
 
-**void setup():** The **setup() function** is called once when the Arduino board starts running the program. It is typically used for **initializing variables**, **configuring pins**, and **performing any setup tasks** that need to be executed **only once**. Here's a basic structure of the setup() function:
+**void setup():** The **setup() function** is called once when the Arduino board starts running the program. It is typically used for **configuring pins**, and **performing any setup tasks** that need to be executed **only once**. Here's a basic structure of the setup() function:
 
 ```C++
 void setup() {
