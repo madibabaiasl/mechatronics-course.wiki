@@ -12,7 +12,7 @@ https://youtube.com/shorts/jIB7f3NLiIc
 
 ## Arduino C++ Variables
 
-In Labsson 5, we saw that by defining the LED pin number as an **integer variable** (`int LED_PIN = 13;`), we only need to change this line of code in case we needed to change the pin that controlled the LED. This exemplifies the fundamental concept of **variables** as **placeholders for data** that can be modified and reused throughout the program. Variables enhance the flexibility and readability of our code, making it easier to update, maintain, and understand. You also saw that we set these variables at the beginning of the code before the `void setup()`. 
+In [Labsson 5](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-5:-Getting-Started-with-Arduino-Programming-and-Blinking-LED-with-Arduino), we saw that by defining the LED pin number as an **integer variable** (`int LED_PIN = 13;`), we only need to change this line of code in case we needed to change the pin that controlled the LED. This exemplifies the fundamental concept of **variables** as **placeholders for data** that can be modified and reused throughout the program. Variables enhance the flexibility and readability of our code, making it easier to update, maintain, and understand. You also saw that we set these variables at the beginning of the code before the `void setup()`. 
 
 In Arduino programming, variables are used to **store and manipulate data**. Here are the basic types of variables in Arduino:
 
