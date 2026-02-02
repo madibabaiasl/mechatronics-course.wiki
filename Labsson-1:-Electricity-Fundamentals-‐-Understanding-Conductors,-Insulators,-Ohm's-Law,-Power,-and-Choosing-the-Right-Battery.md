@@ -227,5 +227,6 @@ Based on these:
   - Make sure to include sections and subsections to make your report readable. 
   - Make sure to provide photos of the activities done when needed.
   - Include the labsson title and your name in the report.
+  - Please submit all in one integrated PDF, not separate files. 
 
 Good Luck!
