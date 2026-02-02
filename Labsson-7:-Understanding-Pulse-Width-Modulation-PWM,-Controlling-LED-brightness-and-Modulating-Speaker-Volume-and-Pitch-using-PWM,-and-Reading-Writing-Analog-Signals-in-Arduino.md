@@ -113,6 +113,8 @@ What if we write `analogWrite(pin, 127)` (127 is half of 255)? We may expect the
 
 Because as we discussed, it is a **simulated analog signal** out of the **digital pin**. If you look at the signal above, you see that it is **simulating 2.5 volts** by averaging the time spent in the `HIGH` state (5 volts) and the `LOW` state (0 volts) across the pulse width modulation (PWM) cycle. This is achieved by setting the duty cycle to 50%, meaning the signal is `HIGH` for half the time and `LOW` for the other half within each PWM cycle. By rapidly **switching between these two states** and leveraging the inertia of electrical components and human perception, the PWM signal **effectively mimics a constant voltage of 2.5 volts**. **This principle allows digital systems, which can only output full-on or full-off states, to control devices in a way that appears analog that enables the fine adjustment of LED brightness, motor speeds, and speaker volumes, among other applications.**
 
+**Summary Note:** Arduino uses **hardware timers** that generate a fast, fixed-frequency square wave, and `analogWrite()` just sets how long it stays HIGH each cycle. The average voltage looks lower (like 2.5 V), but the pin is always switching between 0 V and 5 V.
+
 ***
 
 Given our discussion on PWM above, if we write the `analogWrite(pin, 20)` command, what would be the **waveform** of the PWM signal produced by the digital pin, and what **analog voltage level** is it effectively **simulating**? How about `analogWrite(pin, 200)`? Make sure to calculate the duty cycles and effective voltages. On Tinkercard, use an Arduino and an oscilloscope to visualize these waveforms.(**10 points**)
