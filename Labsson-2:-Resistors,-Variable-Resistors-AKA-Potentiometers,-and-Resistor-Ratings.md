@@ -439,5 +439,6 @@ Note that in practice, we also use **another fixed resistor** to protect the LED
   - You can use any text editing software that you are comfortable with, like **Google Docs** or **Latex**. 
   - Make sure to provide photos of the activities done when needed.
   - Include the labsson title and your name in the report. 
+  - Please submit all in one integrated PDF, not separate files. 
 
 Good Luck!
