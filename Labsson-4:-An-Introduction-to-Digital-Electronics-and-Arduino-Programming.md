@@ -330,5 +330,6 @@ You have now successfully downloaded and installed the Arduino IDE on your compu
   - Keep it concise and to the point.
   - You can use any text editing software that you are comfortable with, like **Google Docs** or **Latex**. 
   - Include the labsson title and your name in the report 
+  - Please submit all in one integrated PDF, not separate files. 
 
 Good luck
