@@ -295,7 +295,7 @@ Binary addition is similar to decimal addition, but with simpler rules:
 - Use **variables** whenever possible to make code modification easy.
 
 **What to submit:**
-- submit your code and make sure that you add enough comments on what each line will do (**5 points**)
+- submit your code and make sure that you add enough comments on what each line will do (**5 points**). **Important note:** the codes should follow the structures that we see in class and progressively over the labssons. Any fully AI-generated code (fun fact: it is very obvious) will get 0 according to the syllabus. 
 - submit a video first showing that your binary counter works and then showing the code and briefly explaining what each line of code does (**5 points**)
 ***
 
