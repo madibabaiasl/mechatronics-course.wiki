@@ -441,14 +441,17 @@ Now, the logic should be that **when the previous state is different from the cu
 ## Guidelines for the labsson 6 report
 
 - The grading criteria are as follows:
-  - Abstract (5 points)
-  - Each activity and question according to respective points mentioned throughout the text (total = 85 points)
-  - A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
-  - References (disclose the use of AI) (5 points)
+  - Abstract (**5 points**)
+  - Each activity and question according to the respective points mentioned throughout the text (**total = 85 points**)
+  - A conclusion paragraph that talks about what challenges you had and how you solved those (**5 points**) 
+  - References (disclose the use of AI according to instances allowed in the Syllabus) (**5 points**)
+  - Please also include two electronic copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) in your report as well. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of three grades: your labsson report, your self-feedback score, and the feedback of your lab partner about you. If you do not submit a score about yourself or your partner, that score will be considered zero and 100, respectively.
+  - Please submit all in one integrated PDF, not separate files. 
+  - Put all video files in your **SLU OneDrive** in a folder named Labsson 5 videos and submit one link in your report. Make sure to reference the respective videos by name in your report so the TA knows which video and name belong to which part. Make sure to give me and the TA access to view and download your videos. If we cannot access your video files or do not have permission to do so, you will lose credits for the video submission parts. 
 
-
-- Some notes: 
-  - You can upload the video to your SLU OneDrive and put a link to it in the report. Make sure to give me and the TA access to the video. You can also directly upload it to the assignment.
-  - The code can be submitted as a separate file or as a GitHub link. 
+- Some notes:
+  - Please submit all in one integrated PDF, not separate files. 
+  - Put all video files in your **SLU OneDrive** in a folder named Labsson 5 videos and submit one link in your report. Make sure to reference the respective videos by name in your report so the TA knows which video and name belong to which part. Make sure to give me and the TA access to view and download your videos. If we cannot access your video files or do not have permission to do so, you will lose credits for the video submission parts. 
+  - For short codes (like the codes of this labsson), take a screenshot and put it in your report (do not copy and paste the code). 
 
 Good luck!
