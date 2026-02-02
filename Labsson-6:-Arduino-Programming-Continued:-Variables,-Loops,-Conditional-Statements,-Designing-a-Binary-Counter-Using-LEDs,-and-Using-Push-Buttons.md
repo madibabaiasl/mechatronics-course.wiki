@@ -409,7 +409,7 @@ With the push button now operational and the **Arduino accurately interpreting i
 
 **Objective 3:** Implementing a **Toggle Switch** Using a Push button to Control an LED. 
 
-Here, we want to enable **a single button press** to toggle the LED’s state between on and off, rather than requiring the button to be held down for continuous illumination. Note that when the push button was not pressed, the digital pin read a `HIGH` signal due to the pull-up resistor configuration and when the push button is pressed, the digital pin read a `LOW` signal as you also saw on serial monitor:
+Here, we want to enable **a single button press** to toggle the LED’s state between on and off, rather than requiring the button to be held down for continuous illumination. Note that when the push button was not pressed, the digital pin reads a `HIGH` signal due to the pull-up resistor configuration, and when the push button is pressed, the digital pin reads a `LOW` signal, as you also saw on the serial monitor:
 
 <figure>
 <p align="center">
