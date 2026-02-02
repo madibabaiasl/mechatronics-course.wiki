@@ -449,7 +449,7 @@ Now, the logic should be that **when the previous state is different from the cu
 
 - Some notes:
   - Please submit all in one integrated PDF, not separate files. 
-  - Put all video files in your **SLU OneDrive** in a folder named Labsson 5 videos and submit one link in your report. Make sure to reference the respective videos by name in your report so the TA knows which video and name belong to which part. Make sure to give me and the TA access to view and download your videos. If we cannot access your video files or do not have permission to do so, you will lose credits for the video submission parts. 
+  - Put all video files in your **SLU OneDrive** in a folder named Labsson 6 videos and submit one link in your report. Make sure to reference the respective videos by name in your report so the TA knows which video and name belong to which part. Make sure to give me and the TA access to view and download your videos. If we cannot access your video files or do not have permission to do so, you will lose credits for the video submission parts. 
   - For short codes (like the codes of this labsson), take a screenshot and put it in your report (do not copy and paste the code). 
 
 Good luck!
