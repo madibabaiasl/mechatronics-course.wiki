@@ -285,7 +285,7 @@ In the previous labsson, we could read a digital voltage (0 or 1) from a pushbut
 
 **What to submit:** A photo of your implementation, your code, calculations, screenshots of serial monitor and answers to questions
 
-Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-2:-Resistors,-Variable-Resistors-AKA-Potentiometers,-and-Resistor-Ratings) and implement the voltage divider circuit. Then do the following:
+Go back to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki/Labsson-2:-Resistors,-Variable-Resistors-AKA-Potentiometers,-and-Resistor-Ratings) and implement the voltage divider circuit (note: you do not need to connect it to 15v or use exact resistor values - just implement the circuit). Then do the following:
 
 - Connect the **junction between the two resistors** to one of the **Arduino's analog input pins (A0 through A5)**, and also connect the VCC and GND for the circuit.
 - Open the Arduino IDE and create a new sketch.
