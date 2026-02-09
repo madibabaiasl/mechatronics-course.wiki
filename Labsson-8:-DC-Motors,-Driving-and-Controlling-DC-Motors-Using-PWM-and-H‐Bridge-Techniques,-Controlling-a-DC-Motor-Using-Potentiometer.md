@@ -51,7 +51,7 @@ The first step to control the speed and direction of your DC motor is to build t
 
 1. Put the power supply module, and the L293D IC on the breadboard. Pay attention to the positive and negative pins of the power supply and make sure that they are corresponding to those of the breadboard. 
 2. Note that the jumpers on the power supply module can be hooked to pins on either side and they can control whether the output voltage is 5 v or 3.3 v. Choose where the jumpers should be based on the requirements. 
-3. Make the ground connection: make sure that your Arduino, power supply module, and the motor controller all have a common ground
+3. Make the ground connection (**without this, your circuit will not work**): make sure that your Arduino, power supply module, and the motor controller all have a common ground
 4. Get familiar with the L293D IC pins:
 
 <figure>
