@@ -315,7 +315,13 @@ Again go to [Labsson 2](https://github.com/madibabaiasl/mechatronics-course/wiki
 3. What is the potentiometer's role here? 
 
 - Now use this measured voltage from the potentiometer to control an LED's state. Implement a code segment that lights up the LED `if` the voltage surpasses a specific threshold (say 4 volts). Don't forget to use a current limiting resistor for the LED, initialize the LED pin, and also turn off the LED `if` the voltage is below 4 volts. Feel free to play around with different conditions for the `if` statement. Provide your circuit, code, and a video of your implementation with a brief explanation of the code. 
-- Now, see if you can use the read values from the analog input to create a Dimmable LED where the LED's brightness is gradually changing. Note that Arduino changes the voltage read from the analog input (using `analogRead()` command) to a number between 0 and 1023. However, when you want to `analogWrite()` to an LED, the range will be between 0 and 255.  So, the value read from the analog input needs to be **mapped from a range of 0 to 1023 to a range of 0 to 255**. Submit your calculation, code, and a video of the implementation with a brief explanation of the code. 
+- Now, see if you can use the read values from the analog input to create a Dimmable LED where the LED's brightness is gradually changing. Note that Arduino changes the voltage read from the analog input (using `analogRead()` command) to a number between 0 and 1023. However, when you want to `analogWrite()` to an LED, the range will be between 0 and 255.  So, the value read from the analog input needs to be **mapped from a range of 0 to 1023 to a range of 0 to 255**:
+
+<img width="654" height="404" alt="mapping" src="https://github.com/user-attachments/assets/a9d7992a-b2ef-4aef-be34-172259d505a9" />
+
+
+Submit your calculation, code, and a video of the implementation with a brief explanation of the code. 
+
 - Now use the potentiometer to control speaker volume through PWM (either use the amplifier to drive the pot or use a current limiting resistor). Explain why at 255, the speaker has no sound. Submit code, video and answer to the question.  
 
 ***
