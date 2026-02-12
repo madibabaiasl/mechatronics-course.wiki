@@ -112,7 +112,7 @@ Now, let's see how some of these principles are used to generate **rotational mo
 
 ![lorenz_force_dc_motor](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/2413e3cf-293b-4f81-99cc-bd5b9c6d960e)
 
-But there is an odd thing in the above animation. When the conductor is at a **90-degree angle** to the magnetic field lines (perpendicular), the torque (the force that causes rotation) on the coil becomes zero (the direction of the force is up at the top and down at the bottom). This causes the conductor to lock in vertical position. So, **what can we do to solve this issue?** Let's talk about this in the next section. 
+But there is an odd thing in the above animation (Note that the rotation isn’t continuous, the motion you’re seeing is simply the GIF rewinding on GitHub). When the conductor is at a **90-degree angle** to the magnetic field lines (perpendicular), the torque (the force that causes rotation) on the coil becomes zero (the direction of the force is up at the top and down at the bottom). This causes the conductor to lock in vertical position. So, **what can we do to solve this issue?** Let's talk about this in the next section. 
 
 ### Physics Behind Brushed DC Motors
 
