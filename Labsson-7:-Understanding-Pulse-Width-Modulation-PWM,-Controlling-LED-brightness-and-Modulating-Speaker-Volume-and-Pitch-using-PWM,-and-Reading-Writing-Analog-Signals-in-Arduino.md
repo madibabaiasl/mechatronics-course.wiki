@@ -333,7 +333,7 @@ Submit your calculation, code, and a video of the implementation with a brief ex
   - Each activity and question according to respective points mentioned throughout the text (**total = 85 points**)
   - A conclusion paragraph that talks about what challenges you had and how you solved those (**5 points**) 
   - References (disclose the use of AI according to instances allowed in the Syllabus) (**5 points**)
-  - Please also include two electronic copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) in your report as well. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of three grades: your labsson report, your self-feedback score, and the feedback of your lab partner about you. If you do not submit a score about yourself or your partner, that score will be considered zero and 100, respectively.
+  - Please also include two electronic copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) in your report as well. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of two grades: your labsson report, and the average of your self-feedback score and the feedback of your lab partner about you. If you do not submit a score about yourself or your partner, that score will be considered zero and 100, respectively.
 
 - Some notes:
   - Please submit all in one integrated PDF, not separate files. 
