@@ -142,7 +142,7 @@ The more coils you add, the smoother the rotation will be:
 
 **Here is the photo of the inside of the brushed DC motor that you have in your kit (can you identify the different parts?):**
 
-<img width="751" height="605" alt="brushed_dc_motor" src="https://github.com/user-attachments/assets/43096748-4e78-4d3b-baa5-daae6b6c15f5" />
+<img width="1051" height="609" alt="brushed_dc_motor" src="https://github.com/user-attachments/assets/d7eae99d-665a-4056-9490-f4bb9b0b0977" />
 
 ***
 
