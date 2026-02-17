@@ -389,18 +389,24 @@ void loop() {
 ## Guidelines for the labsson 9 report
 
 **The grading criteria are as follows:**
-- Abstract (5 points)
-- Each activity and question according to respective points mentioned throughout the text (total = 85 points)
-- A conclusion paragraph that talks about what challenges you had and how you solved those (5 points) 
-- References (disclose the use of AI) (5 points)
+- Abstract (**5 points**)
+- Each activity and question according to the respective points mentioned throughout the text (**total = 85 points**)
+- A conclusion paragraph that talks about what challenges you had and how you solved those (**5 points**) 
+- References (disclose the use of AI according to instances allowed in the Syllabus) (**5 points**)
+- Please also include two electronic copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) in your report as well. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of two grades: your labsson report, and the average of your self-feedback score and the feedback of your lab partner about you. If you do not submit a score about yourself or your partner, that score will be considered zero and 100, respectively.
+
 
 **What to submit:**
 
-Your report should include these besides the written text:
+Your report should include these, besides the written text, according to the above instructions:
 
 - a photo of your completed circuit. 
 - Answers to questions with screenshots and codes if applicable. 
 - All calculations, data tables, and calibration procedures for each part.
-- Data visualizations
+- Data visualizations.
+
+**Some notes:**
+  - Please submit all in one integrated PDF, not separate files. 
+  - Put all code files in your **SLU OneDrive** in a folder named Labsson 9 codes and submit one link in your report. Make sure to reference the respective codes by name in your report so the TA knows which code and name belong to which part. Make sure to give me and the TA access to view and download your codes. If we cannot access your code files or do not have permission to do so, you will lose credits for the code submission parts. 
 
 Good luck!
