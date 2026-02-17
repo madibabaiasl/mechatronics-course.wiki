@@ -74,7 +74,7 @@ In this class activity, you will be guided through the process of wiring your ul
 
 <figure>
 <p align="center">
-<img width="738" alt="ultrasonic_sensor_oulse" src="https://github.com/user-attachments/assets/5e5c8529-22b3-4068-9dd7-2dba9570655f">
+<img width="369" alt="ultrasonic_sensor_oulse" src="https://github.com/user-attachments/assets/5e5c8529-22b3-4068-9dd7-2dba9570655f">
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
