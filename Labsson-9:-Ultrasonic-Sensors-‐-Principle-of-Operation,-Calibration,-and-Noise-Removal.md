@@ -398,7 +398,7 @@ void loop() {
 
 **What to submit:**
 
-Your report should include these, besides the written text, according to the above instructions:
+Your report should include these, besides the written text (according to the above instructions):
 
 - a photo of your completed circuit. 
 - Answers to questions with screenshots and codes if applicable. 
