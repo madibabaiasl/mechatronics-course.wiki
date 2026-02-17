@@ -254,6 +254,8 @@ Where, $`y_i`$ represents the **actual values**, $`\hat{y}_i`$ denotes the **pre
 
 - Step 5: **Update your code**. Apply the linear fit equation to the code to **change the uncalibrated reading to a calibrated reading**. Print and check to make sure that your sensor is acceptably calibrated. Show a screenshot as proof. 
 
+**Note: You can find this fit using software such as Excel that uses the above procedure to find the best fit.**
+
 ## (13 points) Noise Removal for Sensors and Applying it to the Ultrasonic Sensor Data
 
 When working with ultrasonic sensor, for distance measurement, you may notice that the readings **fluctuate** unexpectedly, even if the object's distance from the sensor hasn't changed. This **fluctuation** is what we refer to as **noise**. Noise can come from various sources, such as **electrical interference**, **air currents**, or even **slight changes in the angle of the reflected ultrasonic wave**.
