@@ -352,7 +352,21 @@ Use the calibrated forward, backward, right turn, and left turn movements to nav
 - Mark the start and finish lines, and clearly define the path and turning points.
 - Get creative and design whatever that comes to mind. 
 
-## Some Important Notes about Calibration
+## Creating Value: Identifying a Real-World Problem (Initial Proposal)
+
+Now that you understand the basic capabilities of your robot, calibrated motion, precise turns, and programmed sequences, start thinking bigger. Your team's final deliverable for this project (**due at the end of Part 3**) will be a proof-of-concept demonstration where your robot addresses a real problem that creates value for real people. For this part (part 1), **present and then submit** an initial proposal (3 page maximum per group) that includes the following:
+
+- **Problem Statement**. Identify a **real-world problem** where a small autonomous mobile robot could create value. Talk to people outside this class based on your problem, such as a nurse, a warehouse worker, a farmer, a parent, a librarian, or a building manager, etc., and find out what tedious, repetitive, or dangerous physical tasks they face. The problem should be specific and scoped, not "robots can help in healthcare" but something like "nurses at a clinic spend 15 minutes per shift walking supplies between rooms."
+
+- **Stakeholder Identification.** Who experiences this problem? Who would benefit from a solution? Who else is affected? Think beyond the obvious. If a robot delivers supplies in a hospital, the stakeholders aren't just nurses but also patients, maintenance staff, hospital administrators, and visitors in the hallways.
+
+- **Initial Solution Concept.** Given what you know right now (calibrated forward/backward motion, precise turns, open-loop control), sketch a rough idea of how your robot might address this problem. Be honest about what your current capabilities can and cannot do. Note that this is just a starting point. Your solution will evolve as you gain **new capabilities in Parts 2 and 3**.
+
+- **What's Missing.** Identify at least two limitations of your current approach. What would you need the robot to do that it can't do yet? This will prime your thinking for the next parts.
+
+- Revise your proposal after feedback during the first presentation. 
+
+## Some Notes to know about Calibration
 
 The **calibration accuracy** can be influenced by several factors:
 
