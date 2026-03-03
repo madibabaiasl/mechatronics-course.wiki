@@ -419,11 +419,11 @@ Either format works. Choose whichever your group is more comfortable with.
 
 **What to Include in Your Presentation**
 
-- Part A - Programming Tasks (5 tasks): Just briefly show the results for each part and explain them briefly (**maximum 2 minutes, 50% of grade**). 
+- Part A - Programming Tasks (5 tasks): Just briefly show the results for each part and explain them briefly (**maximum 2 minutes, 50%**). 
 
-- Part B - Obstacle Course Design: Show a maximum 1-minute video of your designed course (**30% of the grade**) 
+- Part B - Obstacle Course Design: Show a maximum 1-minute video of your designed course (**30%**) 
 
-- Part C - Creating Value: Initial Proposal (maximum 2 minutes, **20% of grade with 10% extra if you meet all the requirements and write a good proposal**)
+- Part C - Creating Value: Initial Proposal (maximum 2 minutes, **20%**)
 
 ### Report
 
@@ -434,13 +434,24 @@ Each group submits one report. You also have two options for the report format:
 
 **What to Include in Your Report:**
 
-- Part A - Programming Tasks:
-  - fff
+- Part A - Programming Tasks (**40%**):
+  - Introduction. Briefly explain the objectives for part A (**5%**)
+  - Methodology. What you have done in each task. Explain your code briefly (**20%**). 
+  - Results. Briefly explain and show (videos) the results for each task (**15%**). 
+
+- Part B - Obstacle Course: Include a video of the robot navigation results (**20%**).
+
+- Part C - Creating Value: Initial Proposal: Include your proposal according to the given format above (**30%**). 
+
+- Part D - Reflection: Discuss what you learned, what challenges you faced, what you would do differently, and your firsthand experience with the limitations of open-loop control (**10%**).
+
+### What to Submit
+
+- Your presentation (slides if live, or video link if pre-recorded, embedded with implementation videos)
+- Your report (written document or video report embedded with implementation video links)
+- Your code files (either separately through OneDrive link or embedded in the report)
 
 
-
-
-### 
 
 
 
