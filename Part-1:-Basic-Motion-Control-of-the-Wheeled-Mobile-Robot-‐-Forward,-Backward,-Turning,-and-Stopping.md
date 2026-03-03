@@ -404,8 +404,32 @@ Now that you understand the basic capabilities of your robot, calibrated motion,
 
 - Revise your proposal after feedback during the first presentation. 
 
+**Note: You can earn up to 10% extra points by meeting the requirements for this part. Judgement will be based on satisfying the requirements and not on the problem/project chosen. That means that all groups can get this 10% extra if they come up with a good proposal that includes the above components.**
 
-## Guidelines for the part 1 report and presentation
+## Guidelines for the Part 1 report and presentation
+
+### Presentation
+
+Each group will present their work for Part 1 to the class. You have two options:
+
+- **Live presentation.** Present in person during class. Be prepared to answer questions (both conceptual and practical) from the instructor and independent reviewers.
+
+- **Pre-recorded presentation**. Record a video presentation if you prefer not do it live. The video should be clear, well-organized, and cover the same content as a live presentation would.
+
+Either format works. Choose whichever your group is more comfortable with.
+
+### Report
+
+Each group submits one report. You also have two options for the report format:
+
+- **Written report.** A traditional written document (PDF, Word, or similar) with text, figures, code, and explanations.
+
+- **Video report**. A recorded video where you talk over and show each part of your work, walk through your code, demonstrate your results, and explain your reasoning as you go. This should be equivalent in depth and detail to a written report.
+
+
+
+
+
 
 - The presentation is in the capstone project format, and you will use PowerPoint to present your work to the class. Be prepared to answer questions (both conceptual and practical).
 - Submit videos of your results.
