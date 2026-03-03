@@ -421,9 +421,9 @@ Either format works. Choose whichever your group is more comfortable with.
 
 - Part A - Programming Tasks (5 tasks): Just briefly show the results for each part and explain them briefly (**maximum 2 minutes, 50%**). 
 
-- Part B - Obstacle Course Design: Show a maximum 1-minute video of your designed course (**30%**) 
+- Part B - Obstacle Course Design: Show a maximum 1-minute video of your designed course (**20%**) 
 
-- Part C - Creating Value: Initial Proposal (maximum 2 minutes, **20%**)
+- Part C - Creating Value: Initial Proposal (maximum 2 minutes, **30%**)
 
 ### Report
 
@@ -445,14 +445,28 @@ Each group submits one report. You also have two options for the report format:
 
 - Part D - Reflection: Discuss what you learned, what challenges you faced, what you would do differently, and your firsthand experience with the limitations of open-loop control (**10%**).
 
-### What to Submit
+### What to Submit after presentation
 
 - Your presentation (slides if live, or video link if pre-recorded, embedded with implementation videos)
 - Your report (written document or video report embedded with implementation video links)
 - Your code files (either separately through OneDrive link or embedded in the report)
 
 
+### Creating Value Extra Credit (up to +10%)
 
+Groups that meet the above requirements for Part C with a strong, well-thought-out proposal can earn up to 10% extra credit for the whole grade of this section. Judgment is based on satisfying the requirements, and not on the specific problem or project you choose. This means all groups can earn this extra credit if they deliver a thoughtful proposal with all the components above.
+
+### How the Final Score for Part 1 will be Calculated
+
+Your presentation score is the average of two scores:
+- the score you receive based on the percentages above
+- the average of 
+
+
+
+Your score for each be average of two scores:
+
+- the score that you get from completing the activities above according to their respective scores
 
 
 
