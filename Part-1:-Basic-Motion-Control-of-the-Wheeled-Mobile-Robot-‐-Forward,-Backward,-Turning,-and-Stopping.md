@@ -408,16 +408,22 @@ Now that you understand the basic capabilities of your robot, calibrated motion,
 
 ## Guidelines for the Part 1 report and presentation
 
-### Presentation
+### Presentation (maximum 5 minutes - please do not go over the allotted time.)
 
-Each group will present their work for Part 1 to the class. You have two options:
+Each group will present its work for Part 1 to the class. You have two options (each should be a maximum of 5 minutes):
 
 - **Live presentation.** Present in person during class. Be prepared to answer questions (both conceptual and practical) from the instructor and independent reviewers.
 - **Pre-recorded presentation**. Record a video presentation if you prefer not do it live. The video should be clear, well-organized, and cover the same content as a live presentation would.
 
 Either format works. Choose whichever your group is more comfortable with.
 
+**What to Include in Your Presentation**
 
+- Part A - Programming Tasks (5 tasks): Just briefly show the results for each part and explain them briefly (**maximum 2 minutes, 50% of grade**). 
+
+- Part B - Obstacle Course Design: Show a maximum 1-minute video of your designed course (**30% of the grade**) 
+
+- Part C - Creating Value: Initial Proposal (maximum 2 minutes, **20% of grade with 10% extra if you meet all the requirements and write a good proposal**)
 
 ### Report
 
@@ -425,6 +431,14 @@ Each group submits one report. You also have two options for the report format:
 
 - **Written report.** A traditional written document (PDF, Word, or similar) with text, figures, code, and explanations.
 - **Video report**. A recorded video where you talk over and show each part of your work, walk through your code, demonstrate your results, and explain your reasoning as you go. This should be equivalent in depth and detail to a written report.
+
+**What to Include in Your Report:**
+
+- Part A - Programming Tasks:
+  - fff
+
+
+
 
 ### 
 
