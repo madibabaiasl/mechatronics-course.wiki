@@ -344,28 +344,6 @@ Similar to the issue with linear motion calibration at different speeds, your ro
 
 **Congratulations**! You have now **calibrated your wheeled robot for precise linear and angular motion at variable speeds**. Now do the following task (make sure to record the progress for your report and presentation). 
 
-## Practical Task: Navigating an Obstacle Course
-
-Use the calibrated forward, backward, right turn, and left turn movements to navigate the robot through a predefined obstacle course:
-
-- Lay out a course that requires the robot to move straight, turn at specific angles, and navigate around obstacles. For example, the course could start with a straight path, followed by a 90-degree turn, a straight section, another turn, and a final straight path to the finish line.
-- Mark the start and finish lines, and clearly define the path and turning points.
-- Get creative and design whatever that comes to mind. 
-
-## Creating Value: Identifying a Real-World Problem (Initial Proposal)
-
-Now that you understand the basic capabilities of your robot, calibrated motion, precise turns, and programmed sequences, start thinking bigger. Your team's final deliverable for this project (**due at the end of Part 3**) will be a proof-of-concept demonstration where your robot addresses a real problem that creates value for real people. For this part (part 1), **present and then submit** an initial proposal (3 page maximum per group) that includes the following:
-
-- **Problem Statement**. Identify a **real-world problem** where a small autonomous mobile robot could create value. Talk to people outside this class based on your problem, such as a nurse, a warehouse worker, a farmer, a parent, a librarian, or a building manager, etc., and find out what tedious, repetitive, or dangerous physical tasks they face. The problem should be specific and scoped, not "robots can help in healthcare" but something like "nurses at a clinic spend 15 minutes per shift walking supplies between rooms."
-
-- **Stakeholder Identification.** Who experiences this problem? Who would benefit from a solution? Who else is affected? Think beyond the obvious. If a robot delivers supplies in a hospital, the stakeholders aren't just nurses but also patients, maintenance staff, hospital administrators, and visitors in the hallways.
-
-- **Initial Solution Concept.** Given what you know right now (calibrated forward/backward motion, precise turns, open-loop control), sketch a rough idea of how your robot might address this problem. Be honest about what your current capabilities can and cannot do. Note that this is just a starting point. Your solution will evolve as you gain **new capabilities in Parts 2 and 3**.
-
-- **What's Missing.** Identify at least two limitations of your current approach. What would you need the robot to do that it can't do yet? This will prime your thinking for the next parts.
-
-- Revise your proposal after feedback during the first presentation. 
-
 ## Some Notes to know about Calibration
 
 The **calibration accuracy** can be influenced by several factors:
@@ -401,6 +379,29 @@ Some common techniques used in closed-loop control for wheeled robots include:
 - **Visual Odometry.** By **analyzing images from cameras**, visual odometry techniques can estimate the robot's motion and position based on the changes in the visual features of the environment.
 
 - **Sensor Fusion.** Combining data from **multiple sensors**, such as **encoders**, **IMUs**, and **cameras**, through sensor fusion techniques can provide a more robust and accurate estimate of the robot's motion and position.
+
+## Practical Task: Navigating an Obstacle Course
+
+Use the calibrated forward, backward, right turn, and left turn movements to navigate the robot through a predefined obstacle course:
+
+- Lay out a course that requires the robot to move straight, turn at specific angles, and navigate around obstacles. For example, the course could start with a straight path, followed by a 90-degree turn, a straight section, another turn, and a final straight path to the finish line.
+- Mark the start and finish lines, and clearly define the path and turning points.
+- Get creative and design whatever that comes to mind. 
+
+## Creating Value: Identifying a Real-World Problem (Initial Proposal)
+
+Now that you understand the basic capabilities of your robot, calibrated motion, precise turns, and programmed sequences, start thinking bigger. Your team's final deliverable for this project (**due at the end of Part 3**) will be a proof-of-concept demonstration where your robot addresses a real problem that creates value for real people. For this part (part 1), **present and then submit** an initial proposal (3 page maximum per group) that includes the following:
+
+- **Problem Statement**. Identify a **real-world problem** where a small autonomous mobile robot could create value. Talk to people outside this class based on your problem, such as a nurse, a warehouse worker, a farmer, a parent, a librarian, or a building manager, etc., and find out what tedious, repetitive, or dangerous physical tasks they face. The problem should be specific and scoped, not "robots can help in healthcare" but something like "nurses at a clinic spend 15 minutes per shift walking supplies between rooms."
+
+- **Stakeholder Identification.** Who experiences this problem? Who would benefit from a solution? Who else is affected? Think beyond the obvious. If a robot delivers supplies in a hospital, the stakeholders aren't just nurses but also patients, maintenance staff, hospital administrators, and visitors in the hallways.
+
+- **Initial Solution Concept.** Given what you know right now (calibrated forward/backward motion, precise turns, open-loop control), sketch a rough idea of how your robot might address this problem. Be honest about what your current capabilities can and cannot do. Note that this is just a starting point. Your solution will evolve as you gain **new capabilities in Parts 2 and 3**.
+
+- **What's Missing.** Identify at least two limitations of your current approach. What would you need the robot to do that it can't do yet? This will prime your thinking for the next parts.
+
+- Revise your proposal after feedback during the first presentation. 
+
 
 ## Guidelines for the part 1 report and presentation
 
