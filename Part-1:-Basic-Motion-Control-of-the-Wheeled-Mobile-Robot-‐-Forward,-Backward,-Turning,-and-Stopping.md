@@ -356,7 +356,7 @@ The **calibration accuracy** can be influenced by several factors:
 
 - Uneven or loose mounting of the **tires can cause wobbling** during rotation. **Wobbling** tires introduce variations in the distance traveled and the angle rotated, which leads to inaccuracies in the calibration. Regularly check the tire mounting and ensure that they are securely attached and aligned to minimize wobbling.
 
-### What you have done here is called open-loop control
+## What you have done here is called open-loop control
 
 Note that what you have done here is **called open-loop control**. In open-loop control, the robot's motion is controlled based on predetermined commands or calibrations **without any feedback** from **sensors** to **correct or adjust the motion in real-time**. Open-loop control can be effective for **just simple tasks** and **well-defined environments**. Here are its limitations:
 
