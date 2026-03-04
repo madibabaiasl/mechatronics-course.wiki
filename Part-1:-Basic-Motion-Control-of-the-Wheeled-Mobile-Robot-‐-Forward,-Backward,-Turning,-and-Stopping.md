@@ -421,7 +421,7 @@ Either format works. Choose whichever your group is more comfortable with.
 
 **What to Include in Your Presentation**
 
-- Part A - Programming Tasks (5 tasks): Just briefly show the results for each part and explain them briefly (**maximum 2 minutes, 50%**). 
+- Part A - Programming Tasks (5 tasks): Short introduction and briefly show the results for each part and explain them briefly (**maximum 2 minutes, 50%**). 
 
 - Part B - Obstacle Course Design: Show a maximum 1-minute video of your designed course (**20%**) 
 
