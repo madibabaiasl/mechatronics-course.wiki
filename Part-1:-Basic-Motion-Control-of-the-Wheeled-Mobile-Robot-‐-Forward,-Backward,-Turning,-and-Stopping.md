@@ -436,6 +436,8 @@ Each group submits one report. You also have two options for the report format:
 - **Written report.** A traditional written document (PDF, Word, or similar) with text, figures, code, and explanations.
 - **Video report**. A recorded video where you talk over and show each part of your work, walk through your code, demonstrate your results, and explain your reasoning as you go. This should be equivalent in depth and detail to a written report.
 
+---
+
 **What to Include in Your Report:**
 
 - Part A - Programming Tasks (**40%**):
