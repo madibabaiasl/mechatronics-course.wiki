@@ -453,6 +453,8 @@ Each group submits one report. You also have two options for the report format:
 
 Also include two electronic copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) in your report as well. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of two grades: your grade for the above parts, and the average of your self-feedback score and the feedback of your lab partner about you. If you do not submit a score about yourself or your partner, that score will be considered zero and 100, respectively.
 
+---
+
 ### What to Submit after presentation
 
 - Your presentation (slides if live, or video link if pre-recorded, embedded with implementation videos)
