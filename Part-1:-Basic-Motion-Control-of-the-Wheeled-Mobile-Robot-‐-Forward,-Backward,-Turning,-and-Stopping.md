@@ -402,7 +402,7 @@ Now that you understand the basic capabilities of your robot, calibrated motion,
 
 - **What's Missing.** Identify at least two limitations of your current approach. What would you need the robot to do that it can't do yet? This will prime your thinking for the next parts.
 
-- Revise your proposal after feedback during the first presentation. 
+- Revise your proposal after the feedback you receive on your report. 
 
 **Note: You can earn up to 10% extra points by meeting the requirements for this part. Judgement will be based on satisfying the requirements and not on the problem/project chosen. That means that all groups can get this 10% extra if they come up with a good proposal that includes the above components.**
 
