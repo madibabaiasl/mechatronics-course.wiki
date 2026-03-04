@@ -427,6 +427,8 @@ Either format works. Choose whichever your group is more comfortable with.
 
 - Part C - Creating Value: Initial Proposal (maximum 2 minutes, **30%**)
 
+---
+
 ### Report
 
 Each group submits one report. You also have two options for the report format:
