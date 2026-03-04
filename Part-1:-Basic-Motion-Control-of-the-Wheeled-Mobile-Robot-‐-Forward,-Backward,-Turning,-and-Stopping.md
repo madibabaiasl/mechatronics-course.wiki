@@ -445,7 +445,7 @@ Each group submits one report. You also have two options for the report format:
   - Methodology. What you have done in each task. Explain your code briefly (**20%**). 
   - Results. Briefly explain and show (videos) the results for each task (**15%**). 
 
-- Part B - Obstacle Course: Include a video of the robot navigation results (**20%**).
+- Part B - Obstacle Course: Include a video of the robot navigation results and briefly explain your design (**20%**).
 
 - Part C - Creating Value: Initial Proposal: Include your proposal according to the given format above (**30%**). 
 
