@@ -417,6 +417,8 @@ Each group will present its work for Part 1 to the class. You have two options (
 
 Either format works. Choose whichever your group is more comfortable with.
 
+---
+
 **What to Include in Your Presentation**
 
 - Part A - Programming Tasks (5 tasks): Just briefly show the results for each part and explain them briefly (**maximum 2 minutes, 50%**). 
