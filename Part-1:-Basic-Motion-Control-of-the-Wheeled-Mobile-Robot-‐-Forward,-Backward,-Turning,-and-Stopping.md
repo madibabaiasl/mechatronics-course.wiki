@@ -461,10 +461,13 @@ Also include two electronic copies of [THIS FORM](https://docs.google.com/docume
 - Your report (written document or video report embedded with implementation video links)
 - Your code files (either separately through OneDrive link or embedded in the report)
 
+---
 
 ### Creating Value Extra Credit (up to +10%)
 
 Groups that meet the above requirements for Part C with a strong, well-thought-out proposal can earn up to 10% extra credit for the whole grade of this section. Judgment is based on satisfying the requirements, and not on the specific problem or project you choose. This means all groups can earn this extra credit if they deliver a thoughtful proposal with all the components above.
+
+---
 
 ### How the Final Score for Part 1 will be Calculated
 
