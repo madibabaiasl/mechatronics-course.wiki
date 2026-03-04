@@ -445,6 +445,8 @@ Each group submits one report. You also have two options for the report format:
 
 - Part D - Reflection: Discuss what you learned, what challenges you faced, what you would do differently, and your firsthand experience with the limitations of open-loop control (**10%**).
 
+Also include two electronic copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) in your report as well. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of two grades: your grade for the above parts, and the average of your self-feedback score and the feedback of your lab partner about you. If you do not submit a score about yourself or your partner, that score will be considered zero and 100, respectively.
+
 ### What to Submit after presentation
 
 - Your presentation (slides if live, or video link if pre-recorded, embedded with implementation videos)
@@ -458,9 +460,13 @@ Groups that meet the above requirements for Part C with a strong, well-thought-o
 
 ### How the Final Score for Part 1 will be Calculated
 
-Your presentation score is the average of two scores:
-- the score you receive based on the percentages above
-- the average of 
+The final score will be the average of the following scores:
+
+- average of the score given by Dr. Madi and the TA for the presentation part
+
+- average of the report grade and the combined average of peer and self-feedback.
+
+
 
 
 
