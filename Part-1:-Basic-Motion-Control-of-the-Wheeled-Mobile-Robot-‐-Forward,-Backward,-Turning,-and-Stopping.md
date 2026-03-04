@@ -392,7 +392,7 @@ Use the calibrated forward, backward, right turn, and left turn movements to nav
 
 ## Creating Value: Identifying a Real-World Problem (Initial Proposal)
 
-Now that you understand the basic capabilities of your robot, calibrated motion, precise turns, and programmed sequences, start thinking bigger. Your team's final deliverable for this project (**due at the end of Part 3**) will be a proof-of-concept demonstration where your robot addresses a real problem that creates value for real people. For this part (part 1), **present and then submit** an initial proposal (3 page maximum per group) that includes the following:
+Now that you understand the basic capabilities of your robot, calibrated motion, precise turns, and programmed sequences, start thinking bigger. Your team's final deliverable for this project (**due at the end of Part 3**) will be a proof-of-concept demonstration where your robot addresses a real problem that creates value for real people. For this part (part 1), **present and then submit** an initial proposal (**3 page maximum per group if you chose to do the written report, for the video report up to 3 minutes**) that includes the following:
 
 - **Problem Statement**. Identify a **real-world problem** where a small autonomous mobile robot could create value. Talk to people outside this class based on your problem, such as a nurse, a warehouse worker, a farmer, a parent, a librarian, or a building manager, etc., and find out what tedious, repetitive, or dangerous physical tasks they face. The problem should be specific and scoped, not "robots can help in healthcare" but something like "nurses at a clinic spend 15 minutes per shift walking supplies between rooms."
 
