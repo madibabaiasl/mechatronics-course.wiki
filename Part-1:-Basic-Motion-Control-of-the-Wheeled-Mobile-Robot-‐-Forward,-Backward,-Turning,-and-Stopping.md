@@ -433,7 +433,7 @@ Either format works. Choose whichever your group is more comfortable with.
 
 Each group submits one report. You also have two options for the report format:
 
-- **Written report.** A traditional written document (PDF, Word, or similar) with text, figures, code, and explanations.
+- **Written report.** A traditional written document (PDF, Word, or similar) with text, figures, code, and explanations, and a link to OneDrive videos.
 - **Video report**. A recorded video where you talk over and show each part of your work, walk through your code, demonstrate your results, and explain your reasoning as you go. This should be equivalent in depth and detail to a written report.
 
 ---
