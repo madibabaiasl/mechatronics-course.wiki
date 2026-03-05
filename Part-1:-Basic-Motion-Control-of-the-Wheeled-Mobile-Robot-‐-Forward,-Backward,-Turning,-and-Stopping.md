@@ -458,7 +458,7 @@ Also include two electronic copies of [THIS FORM](https://docs.google.com/docume
 ### What to Submit after presentation
 
 - Your presentation (slides if live, or video link if pre-recorded, embedded with implementation videos)
-- Your report (written document or video report embedded with implementation video links)
+- Your report (written document or video report embedded with implementation videos)
 - Your code files (either separately through OneDrive link or embedded in the report)
 
 ---
