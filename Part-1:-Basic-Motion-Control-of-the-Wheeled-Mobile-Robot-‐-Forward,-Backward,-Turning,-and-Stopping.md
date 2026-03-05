@@ -38,7 +38,7 @@ Before everything else, you should do the following tasks first:
 
 Assembly instructions can be found in the PDF below as well:
 
-[Assembly_Instructions_mobile_robot.pdf](https://github.com/madibabaiasl/mechatronics-course-private/files/14744831/Assembly_Instructions_mobile_robot.pdf)
+[Assembly_Instructions_mobile_robot.pdf](https://github.com/user-attachments/files/25780251/Assembly_Instructions_mobile_robot.pdf)
 
 ## Motion Control Basics of the Wheeled Robot 
 
