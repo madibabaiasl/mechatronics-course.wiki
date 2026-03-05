@@ -412,7 +412,7 @@ Now that you understand the basic capabilities of your robot, calibrated motion,
 
 Each group will present its work for Part 1 to the class. You have two options (each should be a maximum of 5 minutes):
 
-- **Live presentation.** Present in person during class. Be prepared to answer questions (both conceptual and practical) from the instructor and independent reviewers.
+- **Live presentation.** Present in person during class. 
 - **Pre-recorded presentation**. Record a video presentation if you prefer not do it live. The video should be clear, well-organized, and cover the same content as a live presentation would.
 
 Either format works. Choose whichever your group is more comfortable with.
