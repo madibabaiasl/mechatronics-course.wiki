@@ -61,15 +61,13 @@ Apart from image formation, there's another term called **image sensing**. In th
 
 OpenCV, short for **Open Source Computer Vision Library**, is an **open-source computer vision and machine learning software library**. It's designed to provide a **common infrastructure for computer vision applications** and to accelerate the development of **vision-based projects**. OpenCV offers the following utilities:
 
-- **Image Processing and Computer Vision Algorithms.** OpenCV provides a vast array of functions for image processing and computer vision tasks. These include basic operations like **reading**, **writing**, and **displaying images**, as well as more advanced functionalities such as **edge detection**, **image segmentation**, **feature detection**, **object recognition**, and **camera calibration**.
+- **Image Processing and Computer Vision Algorithms:** OpenCV provides a vast array of functions for image processing and computer vision tasks. These include basic operations like **reading**, **writing**, and **displaying images**, as well as more advanced functionalities such as **edge detection**, **image segmentation**, **feature detection**, **object recognition**, and **camera calibration**.
 
-- **Cross-Platform Support.** OpenCV is **written in C++**, but it has **interfaces for Python**, **Java**, and **other languages**, making it accessible and usable across various platforms and programming environments.
+- **Cross-Platform Support:** OpenCV is **written in C++**, but it has **interfaces for Python**, **Java**, and **other languages**, making it accessible and usable across various platforms and programming environments.
 
-- OpenCV has a large and active **community** of developers and users who contribute to its development and provide **support** through forums, documentation, tutorials, and sample code. The library is well-documented, with comprehensive API references and tutorials to help users get started and learn how to use its features.
+- **Community and Documentation:** OpenCV has a large and active community of developers and users who contribute to its development and provide support through forums, documentation, tutorials, and sample code. The library is well-documented, with comprehensive API references and tutorials to help users get started and learn how to use its features.
 
-- OpenCV **integrates with popular machine learning and deep learning libraries** such as **TensorFlow**, **PyTorch**, and **scikit-learn**, which enables users to **combine traditional computer vision techniques** with **modern machine learning approaches**.
-
-***
+- **Machine Learning and Deep Learning Integration:** OpenCV **integrates with popular machine learning and deep learning libraries** such as **TensorFlow**, **PyTorch**, and **scikit-learn**, enabling users to **combine traditional computer vision techniques** with **modern machine learning approaches**.
 
 ### Installing OpenCV
 
@@ -78,8 +76,6 @@ You have already **installed Python** (you can check the current version by typi
 The standard Python libraries are pre-installed in your Python environment, but OpenCV is not one of those libraries. Copy the command `pip3 install opencv-contrib-python` into your command prompt (or terminal on MAC) and hit 'Enter'. Now OpenCV should be part of your Python environment. 
 
 After that, create a **folder** to store the python scripts that you are going to test in this part, call it something like 'CV basics' or anything you want. You can place this folder in any directory you like as well.
-
-***
 
 ### Reading images using OpenCV
 
@@ -91,12 +87,12 @@ After that, create a **folder** to store the python scripts that you are going t
 ```python
 import cv2 as cv
 
-img = cv.imread('name.png') # Read the image from png format to an array of 8-bit integers 
-cv.imshow('name', img) # Show the image in window, given the image variable that has been stored
+img = cv.imread('Lena.png') # Read the image from png format to an array of 8-bit integers 
+cv.imshow('Lena', img) # Show the image in window, given the image variable that has been stored
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
-This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had an image called 'name.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
+This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had a classic image in computer vision called 'Lena.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
 
 Now in order to see the size of the `img` variable in the code above do the following: You can use the `.shape` attribute to get the dimensions of the matrix. For example for the `img` matrix: `print(img.shape)` 
 
@@ -110,8 +106,6 @@ The figure below shows a **3x3 region from an image**, showing the individual co
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
-
-***
 
 ### Resizing and scaling using OpenCV
 
@@ -133,66 +127,58 @@ def rescale(image, scale = 0.5):
     # Return a resized version of the image, given the new dimensions
     return cv.resize(image, dimensions, interpolation = cv.INTER_AREA)
 
-img = cv.imread('name.png') # Read the image from png format to an array of 8-bit integers 
-cv.imshow('name', img) # Show the image in window, given the image variable that has been stored
-cv.imshow('name_rescaled', rescale(img))
+img = cv.imread('Lena.png') # Read the image from png format to an array of 8-bit integers 
+cv.imshow('Lena', img) # Show the image in window, given the image variable that has been stored
+cv.imshow('Lena_rescaled', rescale(img))
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
 What this code does is that it implements a rescaling function called `rescale()`. This function takes a **copy of the image**, **counts the number of rows and columns**, then **multiplies that number by the scale** (set to 0.5 by default). The new size is **rounded to an integer**, because all image sizes have to be integer. A tuple is a container which contains the **new dimensions (width, height)**. OpenCV's built-in function `resize()` to **resize the image given the new dimensions** was used. Then the interpolation argument `INTER_AREA` for resizing is used. For more information about this API, you can refer to OpenCV's documentation. 
 
-***
-
 ### Drawing shapes and writing text
 
-In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I used a picture 'name' and I used this code to draw a green rectangular mask on the face. Then I drew a bounding box on the face along with a text label that says: 'Face'. **The following code pieces will do these for you. Make sure to run the parts independently to see what each part actually does and give your own twist to the code.**
+In this part, you will learn how to **draw simple geometric shapes** and **write text on an image**. Things you used to do on paint as a kid, but this time you understand the **computerized description of an image** and can draw these shapes more accurately. I used a classic picture 'Lena' that is usually used in computer vision lessons and I used this code to draw a green rectangular mask on her face. Then I drew a bounding box on her face along with a text label that says: 'Face'. **The following code pieces will do these for you. Make sure to run the parts independently to see what each part actually does.**
 
 ```python
 import cv2 as cv
 import copy
 
 # Let's read the image again
-img = cv.imread('name.png')
-cv.imshow('name', img) # Show the original image
+img = cv.imread('Lena.png')
+cv.imshow('Lena', img) # Show the original image
 
 # 1. Let's change the color for a range of pixels (a rectangle on a character's face)
 # Note: Here, I'm covering the character's face by manually selecting face pixels
 img_face_mask = copy.deepcopy(img) # Make a deep copy of the original image
 img_face_mask[200:400, 200:350] = 0,255,0 # Change a range of pixels to green value
-cv.imshow('name_Face_Mask', img_face_mask) # Show the image with the green face rectangular mask
+cv.imshow('Lena_Face_Mask', img_face_mask) # Show the image with the green face rectangular mask
 
-# 2. Let's instead draw a bounding box on name's face
+# 2. Let's instead draw a bounding box on Lena's face
 # Note: Here, we will use OpenCV's rectangle drawing utility
 image_face_bound = copy.deepcopy(img) # Make a deep copy of the original image
 cv.rectangle(image_face_bound, (200,200), (350, 400), (0,255,0), thickness=3)
         # Draw a rectangle around the character's face with a thickness of three pixels
-cv.imshow('name_Face_Bounded', image_face_bound) # Show the image with the bounding box
+cv.imshow('Lena_Face_Bounded', image_face_bound) # Show the image with the bounding box
 
 # 3. Finally, let's write some text. For example, a label for the character's face
 # Note: We use putText OpenCV API to achieve that (check the documentation)
 cv.putText(image_face_bound, 'Face', (225,225), cv.FONT_HERSHEY_TRIPLEX, 1.0, (0,255,0), 2)
-cv.imshow('name_Face_Bounded_Text', image_face_bound)
+cv.imshow('Lena_Face_Bounded_Text', image_face_bound)
   
 cv.waitKey(0)
 cv.destroyAllWindows() # Close all show windows
 ```
-In this code, we start by importing OpenCV library for Python and another library called 'copy'. The copy library will be used to obtain deep copies of a variable that could be manipulated without changing the value of the original variable. First, we start by reading and showing the original image. Next, we manipulate the **values of a range of pixels** that forms a rectangle and change them to green (change the color if you like by changing the RGB values). In this code, I again used the image named "name", and I manually defined the indices and dimensions of that rectangle to cover the face (**from pixel number 199 to pixel number 399 (height), and pixel number 199 to pixel number 349 (width)**). Feel free to find the proper array indices for your own image of choice. I then displayed the face-covered image. Then I decided to draw a bounding box over the same region of thickness 3 pixels, instead of covering the whole face (This is what is done automatically in face detection scripts, but here I did it manually). Finally, I used the `puText()` API to write a label on a specific region in the image included within the bounding box. The index (225,225) defines where the first letter of the text should show up. You can check the documentation of the used API's here: https://www.geeksforgeeks.org/python-opencv-cv2-rectangle-method/ and here: https://www.geeksforgeeks.org/python-opencv-cv2-puttext-method/. 
-
-***
+In this code, we start by importing OpenCV library for Python and another library called 'copy'. The copy library will be used to obtain deep copies of a variable that could be manipulated without changing the value of the original variable. First, we start by reading and showing the original image. Next, we manipulate the **values of a range of pixels** that forms a rectangle and change them to green (change the color if your like by changing the RGB values). In this code, I again used the image of a classic model called Lena, and I manually defined the indices and dimensions of that rectangle to cover her face (**from pixel number 199 to pixel number 399 (height), and pixel number 199 to pixel number 349 (width)**). Feel free to find the proper array indices for your own image of choice. I then displayed the face-covered image. Then I decided to draw a bounding box over the same region of thickness 3 pixels, instead of covering the whole face (This is what is done automatically in face detection scripts, but here I did it manually). Finally, I used the `puText()` API to write a label on a specific region in the image included within the bounding box. The index (225,225) defines where the first letter of the text should show up. You can check the documentation of the used API's here: https://www.geeksforgeeks.org/python-opencv-cv2-rectangle-method/ and here: https://www.geeksforgeeks.org/python-opencv-cv2-puttext-method/. 
 
 ### Basic functionalities in OpenCV
 
-***
-
 **Conversion from the BGR color representation to the grayscale representation:**
 
-Now, let's introduce some of the very basic APIs that are almost used in every OpenCV script. I will first explain the theory behind these operations, then write a code to achieve them. The most famous function is the **conversion from the BGR color representation to the grayscale representation**. This is done when we're not interested in the image colors, but mostly interested in other geometric features like **edges**. The **BGR color space** is a common representation of color images in computer vision and image processing, especially in libraries like OpenCV. In BGR, each pixel is represented by three color channels: Blue (B), Green (G), and Red (R). Converting from BGR to grayscale involves reducing the color information of each pixel to a **single intensity value**. This is typically achieved by combining the color channels in a weighted average, where the weights are chosen to reflect the human perception of brightness. The resulting intensity value represents the brightness of the pixel. One common method for **converting from BGR to grayscale** is to use the following formula:
+Now, let's introduce some of the very basic API's that are almost used in every OpenCV script. I will first explain the theory behind these operations, then write a code to achieve them. The most famous function is the **conversion from the BGR color representation to the grayscale representation**. This is done when we're not interested in the image colors, but mostly interested in other geometric features like **edges**. The **BGR color space** is a common representation of color images in computer vision and image processing, especially in libraries like OpenCV. In BGR, each pixel is represented by three color channels: Blue (B), Green (G), and Red (R). Converting from BGR to grayscale involves reducing the color information of each pixel to a **single intensity value**. This is typically achieved by combining the color channels in a weighted average, where the weights are chosen to reflect the human perception of brightness. The resulting intensity value represents the brightness of the pixel. One common method for **converting from BGR to grayscale** is to use the following formula:
 
 $`Gray=0.299Red+0.587Green+0.114Blue`$
 
 This formula is based on the **luminance formula**, which takes into account the **different sensitivities of the human eye to different colors**. The coefficients 0.299, 0.587, and 0.114 represent the **perceived brightness** of the red, green, and blue components, respectively. **Alternatively**, OpenCV provides a more efficient method for converting from BGR to grayscale using the `cv2.cvtColor()` function with the conversion code `cv2.COLOR_BGR2GRAY`. This function **internally performs the weighted average calculation** and handles any necessary data conversions.
-
-***
 
 **Blurring function:**
 
@@ -206,7 +192,7 @@ The standard deviation, $`(\sigma)`$, significantly influences the **blur's inte
 
 In essence, **Gaussian blur** **using kernels** harnesses the **Gaussian distribution's properties** to achieve noise reduction and detail smoothing in images. By modulating the Gaussian kernel's standard deviation, one can tailor the blur's intensity to suit specific image processing requirements.
 
-The figure below shows the concept. You see that there's a 3x3 grid representing a small section of an image, with the central pixel highlighted. In the center, there's another 3x3 grid that represents the **convolution kernel that we sometimes call a filter or mask**. On the right, there's a single highlighted cell which shows the **new value** for the **central pixel** after **applying the convolution operation**. **The operation involves multiplying each element of the kernel with the corresponding pixel value from the image and then summing all these products together to produce a single output pixel value.**
+The figure below shows the concept. You see that there's a 3x3 grid representing a small section of an image, with the central pixel highlighted. In the center, there's another 3x3 grid that represents the **convolution kernel that we sometimes call a filter or mask**. On the right, there's a single highlighted cell which shows the **new value** for the **central pixel** after **applying the convolution operation**. **The operation involves multiplying each element of the kernel with the corresponding pixel value from the image and then summing all these products together to produce a single output pixel value. **
 
 <figure>
 <p align="center">
@@ -214,8 +200,6 @@ The figure below shows the concept. You see that there's a 3x3 grid representing
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
-
-***
 
 **Image Features Extraction:**
 
@@ -254,29 +238,29 @@ Now we need to apply all of these operations in OpenCV using one-line commands. 
 import cv2 as cv
 
 # Read in an image
-img = cv.imread('name.png')
-cv.imshow('name', img)
+img = cv.imread('Lena.png')
+cv.imshow('Lena', img)
 
 # Converting from BGR to grayscale
 gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY)
-cv.imshow('name_Gray', gray)
+cv.imshow('Lena_Gray', gray)
 
 # Blur 
 # Kernel size is 7*7, increasing size increases blurring
 blur = cv.GaussianBlur(img, (7,7), cv.BORDER_DEFAULT)
-cv.imshow('name_Blur', blur)
+cv.imshow('Lena_Blur', blur)
 
 # Edge Cascade (documentation: https://docs.opencv.org/4.x/dd/d1a/group__imgproc__feature.html#ga04723e007ed888ddf11d9ba04e2232de)
 canny = cv.Canny(blur, 125, 175)
-cv.imshow('name_Canny Edges', canny)
+cv.imshow('Lena_Canny Edges', canny)
 
 # Dilating the image (kernel size = 7*7, number of iterations = 3)
 dilated = cv.dilate(canny, (7,7), iterations=3)
-cv.imshow('name_Edges_Dilated', dilated)
+cv.imshow('Lena_Edges_Dilated', dilated)
 
 # Eroding (kernel size = 7*7, number of iterations = 3)
 eroded = cv.erode(dilated, (7,7), iterations=3)
-cv.imshow('name_Edges_Dilated_Eroded', eroded)
+cv.imshow('Lena_Edges_Dilated_Eroded', eroded)
 
 cv.waitKey(0)
 cv.destroyAllWindows() # Close all show windows
@@ -286,8 +270,6 @@ cv.destroyAllWindows() # Close all show windows
 ### Image transformations
 
 Sometimes, we need to change the **view of the image using homogeneous transformations** such as **translation and rotation**. A **transformation matrix** is a mathematical concept used to **rotate/translate different objects** with respect to some frame and is heavily used in **robotics**.
-
-***
 
 **2D Translation Matrix**:
 
@@ -317,8 +299,6 @@ y\\
 
 The resulting point $`(x',y')`$ represents the **translated coordinates of the original point** $`(x,y)`$ after applying the translation.
 
-***
-
 **2D Rotation Matrix**:
 
 A **2D rotation matrix** is used to **rotate a point or object around the origin in a 2D coordinate system**. It is represented as a 2x2 matrix, where the elements of the matrix correspond to the **cosine and sine of the rotation angle**. The rotation matrix is typically denoted as:
@@ -326,7 +306,7 @@ A **2D rotation matrix** is used to **rotate a point or object around the origin
 $`R = \begin{pmatrix}
 cos\theta & -sin\theta \\
 sin\theta & cos\theta
-\end{pmatrix}`$
+\end{pmatrix}
 
 Where $`(\theta)`$ is the **rotation angle in radians**. To apply the rotation matrix to a point $`(x,y)`$, we use **matrix multiplication**:
 
@@ -349,8 +329,8 @@ Write the following **image transformation code** to your VS code and view the o
 import cv2 as cv
 import numpy as np # This library is used for matrix operations
 
-img = cv.imread('name.png')
-cv.imshow('name', img) # original image
+img = cv.imread('Lena.png')
+cv.imshow('Lena ', img) # original image
 
 # Translation function
 def translate(img, x, y):
@@ -388,9 +368,6 @@ cv.imshow('Rotated Rotated', rotated_rotated)
 cv.waitKey(0)
 cv.destroyAllWindows()
 ```
-
-***
-
 ### Masking
 
 One of the basic operations frequently used in OpenCV is to use a **mask image** to **cover some parts of an original image** while showing some other parts. This is called **masking**, because a mask basically covers some parts of the face while showing others. This operation can simply be done using **logic operations** such as `AND` and `OR`. Write the following code into your code editor and see how it functions:
@@ -399,8 +376,8 @@ One of the basic operations frequently used in OpenCV is to use a **mask image**
 import cv2 as cv
 import numpy as np
 
-img = cv.imread('name.png')
-cv.imshow('name', img) # original image
+img = cv.imread('Lena.png')
+cv.imshow('Lena', img) # original image
 
 # Create a white circle in a blank image
 blank = np.zeros(img.shape[:2], dtype='uint8') # new blank image (same size as original )
@@ -409,13 +386,11 @@ circle = cv.circle(blank.copy(), (img.shape[1]//2 + 45,img.shape[0]//2), 100, 25
 
 # Use masking API to show only the character's face (using the blank image mask)
 masked = cv.bitwise_and(img,img,mask=circle)
-cv.imshow('name_Masked', masked)
+cv.imshow('Lena_Masked', masked)
 
 cv.waitKey(0)
 cv.destroyAllWindows()
 ```
-
-***
 
 ### More on edge detection
 
@@ -445,11 +420,11 @@ This kernel calculates the Laplacian at each pixel by taking a weighted sum of i
 import cv2 as cv
 import numpy as np
 
-img = cv.imread('name.png')
-cv.imshow('name', img) # Original image
+img = cv.imread('Lena.png')
+cv.imshow('Lena', img) # Original image
 
 gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY)
-cv.imshow('name_Gray', gray) # Gray scale image
+cv.imshow('Lena_Gray', gray) # Gray scale image
 
 # Apply Gaussian blur to reduce noise
 blurred = cv.GaussianBlur(gray, (3, 3), 0)
@@ -546,7 +521,7 @@ while 1:
     cv.waitKey(1)
 ```
 
-In this code, I used the processing region that we left blank earlier to add our face detection code. I started by **converting the image to grayscale**, then I used **the loaded classifier whose weights have been imported** from the previously mentioned .xml file to **detect faces** in each and every frame captured by the camera. I then displayed the **total number of detected faces** and used a for loop to draw a bounding box around each face detected in the frame.
+In this code, I used the processing region that we left blank earlier to add our face detection code. I started by **converting the image to grayscale**, then I used **the loaded classifier whose weights have been imported** from the previously mentioned .xml file to **detect faces** in each and every frame captured by the camera. I then displayed the **total number of detected faces** and use a for loop to draw a bounding box around each face detected in the frame.
 
 ## Suggestions for Ongoing Project
 
@@ -560,8 +535,7 @@ For the future, you can also experiment with **object detection and color tracki
 
 ## Guidelines for the part 3 report
 
-- The presentation is similar to part 2's format.
-- Include screenshots for the machine vision part (put them in order in your report with suitable titles for each figure), and a video of the face detection part. 
+- Screenshots for the machine vision part (put them in order in text editor with suitable titles for each figure), and a video of the face detection part is the submission for this part. 
 - The network connection between the computer and Arduino is not required for this project due to time limitations but if you ended up doing that even with Serial communication and could control the robot movement based on the vision input, you can get **extra credit** for that. Here is a schematic of what to do for the Serial communication:
 
 <figure>
