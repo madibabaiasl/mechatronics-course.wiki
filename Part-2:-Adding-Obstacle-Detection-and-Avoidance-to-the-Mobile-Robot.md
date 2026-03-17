@@ -257,6 +257,23 @@ void loop() {
     }
 ```
 
+## Creating Value: Revised Proposal
+
+Now that your robot can detect and avoid obstacles autonomously, revisit your initial proposal from Part 1. Submit a revised solution according to the same format and instructions of part 1. Make sure to gather stakeholder feedback on your solution and include it as well. 
+
+If your original problem no longer makes sense, you may pivot, but explain why.
+ 
+
+
+
+
+
+
+
+
+
+
+
 ## Guidelines for the part 2 report
 
 - The presentation is similar to part 1's format. 
