@@ -263,23 +263,14 @@ Now that your robot can detect and avoid obstacles autonomously, revisit your in
 
 If your original problem no longer makes sense, you may pivot, but explain why.
  
+## Guidelines for the Part 2 report and presentation
 
+The **presentation** guidelines are exactly like part 1, and this time you can include:
 
+- Part A - Your robot's decision-making logic (**30%**) 
+- Part B - Obstacle course where you show that the robot is avoiding obstacles (**40%**) 
+- Part C - Revised proposal (**30%**)
 
-
-
-
-
-
-
-
-
-## Guidelines for the part 2 report
-
-- The presentation is similar to part 1's format. 
-- A **good video** of your robot actively moving through an obstacle course, avoiding the obstacles. 
-- Submit your completed code that works. AI policy is same as part 1. Note that your code should be written modular according to the above modules. 
-- Submit a reflection report (one per group) and your presentation slides.
-- Feel free to change how your robot does obstacle avoidance and add your own twists. 
+The report guidelines, what to submit, and how the grade will be calculated are also like part 1. 
   
 Good luck!
