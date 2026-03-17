@@ -198,7 +198,7 @@ int ServoScan() {
 
 ### Main Module
 
-The main module is the `void loop` function. As explained before, the car would continuously monitor the ultrasonic sensor's output. If the output indicates an obstacle, the car would stop, **call** the `ServoScan` function and turn around to achieve the optimal angle. Following the turning around period, the car would move forward again. The following is an skeleton code to start with. Note that you should change this code and make it more optimal. The **numbers for distance, angle, and speed should also change based on your calibration (they are random numbers)**:
+The main module is the `void loop` function. As explained before, the car would continuously monitor the ultrasonic sensor's output. If the output indicates an obstacle, the car would stop, **call** the `ServoScan` function and turn around to achieve the optimal angle. Following the turning around period, the car would move forward again. The following is an skeleton code to start with. Note that you should change this code and make it more optimal. The **numbers for distance, angle, and speed should also change based on your calibration (they are random numbers currently)**:
 
 ```cpp
 void loop() { 
