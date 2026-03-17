@@ -473,7 +473,7 @@ Groups that meet the above requirements for Part C with a strong, well-thought-o
 
 The final score will be the average of the following scores + 10% extra credit explained above:
 
-- average of the score given by Dr. Madi and the TA for the presentation part
+- average of the score given by Dr. Madi and the TA (and potentially more independent reviewers to make it less biased) for the presentation part
 
 - average of the report grade and the combined average of peer and self-feedback.
 
