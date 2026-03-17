@@ -342,7 +342,7 @@ Similar to the issue with linear motion calibration at different speeds, your ro
 
 ***
 
-**Congratulations**! You have now **calibrated your wheeled robot for precise linear and angular motion at variable speeds**. Now do the following task (make sure to record the progress for your report and presentation). 
+**Congratulations**! You have now **calibrated your wheeled robot for precise linear and angular motion at variable speeds**. Do not forget to continue to the next sections as some parts of the project are left (make sure to record the progress for your report and presentation). 
 
 ## Some Notes to know about Calibration
 
