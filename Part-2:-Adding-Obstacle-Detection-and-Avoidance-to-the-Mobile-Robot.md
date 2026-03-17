@@ -183,6 +183,7 @@ int ServoScan() {
  
     // Scan the direction and declare new distance as optimal if met with least obstacles 
     float dist = Ultrasonic(); // Capture a new distance reading 
+// Pick the direction with the longest distance, and if tied, choose the one closest to straight ahead (90°).
     if (dist > optimal_dist || (dist==optimal_dist && abs(angle-90)<abs(optimal_angle-90))){ 
         optimal_dist = dist; // The new discovered distance is optimal distance 
         optimal_angle = angle;  
