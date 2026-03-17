@@ -533,10 +533,7 @@ To facilitate **communication between the computer vision system and your robot*
 
 For the future, you can also experiment with **object detection and color tracking** to further enhance the robot's capabilities. By implementing object detection, the robot can recognize and interact with a variety of items **beyond just human faces**, such as pets, vehicles, or specific objects relevant to its environment. Additionally, color tracking allows the robot to follow or react to objects based on their color. 
 
-## Guidelines for the part 3 report
-
-- Screenshots for the machine vision part (put them in order in text editor with suitable titles for each figure), and a video of the face detection part is the submission for this part. 
-- The network connection between the computer and Arduino is not required for this project due to time limitations but if you ended up doing that even with Serial communication and could control the robot movement based on the vision input, you can get **extra credit** for that. Here is a schematic of what to do for the Serial communication:
+The network connection between the computer and Arduino is not required for this project due to time limitations but if you ended up doing that even with Serial communication and could control the robot movement based on the vision input, you can get **extra credit** for that. Here is a schematic of what to do for the Serial communication:
 
 <figure>
 <p align="center">
@@ -544,5 +541,23 @@ For the future, you can also experiment with **object detection and color tracki
 <figcaption> <p align="center"></figcaption> </p>
 </p>
 </figure>
-  
+
+## Creating Value: Final Solution and Demonstration
+
+This is where everything comes together. Your robot now has calibrated motion (Part 1), autonomous obstacle avoidance (Part 2), and computer vision capabilities (Part 3). You also have the optional ability to bridge Python vision processing with Arduino motor control via serial communication.
+
+**Your task:** Deliver a working proof-of-concept that demonstrates how your robot creates value for your identified stakeholders.
+
+## Guidelines for the Part 3 report and presentation
+
+The **presentation** guidelines are exactly like part 1 and 2, and this time you can include:
+- Results of computer vision tasks given above with brief explanation (**%**)
+- Result of your project output for this part (**%**)
+- Final refined proposal 
+- Working demonstration
+- Stakeholder feedback
+- Reflection on limitations and next steps
+
+The report guidelines, what to submit, and how the grade will be calculated are also like part 1 and 2.
+
 Good luck!
