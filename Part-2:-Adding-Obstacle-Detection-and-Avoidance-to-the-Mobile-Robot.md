@@ -49,8 +49,8 @@ If there is a **discrepancy between the actual position (from the potentiometer)
 Servo motors interpret control signals in the form of PWM signals. These signals consist of a repeating pulse, where the width of each pulse determines the position of the servo motor’s shaft:
 
 - A **pulse width of 1.5 milliseconds** typically corresponds to the **center position of the servo motor** (≈90°).
-- A pulse width less than 1.5 milliseconds moves the shaft **toward the minimum position** (e.g., ≈0°).
-- A pulse width greater than 1.5 milliseconds moves the shaft **toward the maximum position** (e.g., ≈180°).
+- A **pulse width less than 1.5 milliseconds** moves the shaft **toward the minimum position** (e.g., ≈0°).
+- A **pulse width greater than 1.5 milliseconds** moves the shaft **toward the maximum position** (e.g., ≈180°).
 
 <figure>
 <p align="center">
