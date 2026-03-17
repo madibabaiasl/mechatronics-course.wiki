@@ -99,6 +99,8 @@ void loop() {
 
 ## Obstacle Avoidance Using a Rotating Ultrasonic Sensor
 
+**Note that the codes are just for you to get started, but you can design your own decision-making algorithm as long as you satisfy the objectives of the project.**
+
 We need to create a code for wandering around with the mobile robot without hitting obstacles. This requires creating separate modular functions: **car motion module** (that you already implemented in part 1), **ultrasonic module** (which is largely done in labsson 9), **servo scan module**, **setup module** and **loop module**.
 
 ### Definitions and Global Variables
