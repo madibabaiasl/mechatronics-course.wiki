@@ -116,6 +116,8 @@ The figure below shows a **3x3 region from an image**, showing the individual co
 </p>
 </figure>
 
+This figure shows how an image is stored as **data**, in a structure called a **tensor** (specifically a rank-3 tensor with shape 3×3×3: rows × columns × channels). A 3×3 image is represented as three stacked 3×3 grids, one for each color channel (red, green, blue), with each cell holding an intensity value normalized to 0-1 instead of 0–255. For example, the pixel at row 0, column 0 has R=0.392, G=0.169, B=0.306, and these three numbers are exactly the intensities that would be sent to that pixel's red, green, and blue subpixels on a screen.
+
 ### Resizing and scaling using OpenCV
 
 Sometimes in image processing, we would like to change the **size of the photo or compress it**. This is usually done in **machine learning applications**, when certain features are required and those features are kind of 'big picture' features that do not require wasting time on a high-resolution image. **Reducing the size of the photo can help reduce computation time**. This also applied to many other applications. Let's resize the photo from our last exercise. Copy the following code into your code editor and run.
