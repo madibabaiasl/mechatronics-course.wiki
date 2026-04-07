@@ -146,7 +146,7 @@ cv.imshow('Image_rescaled', rescale(img))
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
-What this code does is that it implements a rescaling function called `rescale()`. This function takes a **copy of the image**, **counts the number of rows and columns**, then **multiplies that number by the scale** (set to 0.5 by default). The new size is **rounded to an integer**, because all image sizes have to be integer. A tuple is a container which contains the **new dimensions (width, height)**. OpenCV's built-in function `resize()` to **resize the image given the new dimensions** was used. Then the interpolation argument `INTER_AREA` for resizing is used. For more information about this API, you can refer to OpenCV's documentation. 
+What this code does is that it implements a rescaling function called `rescale()`. This function takes a **copy of the image**, **counts the number of rows and columns**, then **multiplies that number by the scale** (set to 0.5 in this case). The new size is **rounded to an integer**, because all image sizes have to be integer. A tuple is a container which contains the **new dimensions (width, height)**. OpenCV's built-in function `resize()` to **resize the image given the new dimensions** was used. Then the interpolation argument `INTER_AREA` for resizing is used. For more information about this API, you can refer to OpenCV's documentation. 
 
 ### Drawing shapes and writing text
 
