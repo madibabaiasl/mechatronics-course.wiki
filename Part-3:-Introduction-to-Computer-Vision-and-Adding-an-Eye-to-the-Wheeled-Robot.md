@@ -409,7 +409,7 @@ cv.destroyAllWindows()
 
 The **Laplacian operator**, often denoted as $`(\nabla^2)`$, is a **differential operator** used in image processing for edge detection and image enhancement. It calculates the **second derivative** of an image to highlight **regions of rapid intensity change**, which typically correspond to **edges**. Here's a brief overview of the theory behind the Laplacian operator in image processing:
 
-- **Second Derivative**: The Laplacian operator computes the **second derivative of an image** with respect to spatial coordinates (x and y in 2D). Mathematically, it is defined as the **sum of the second partial derivatives of the image intensity function**:
+- The Laplacian operator computes the **second derivative of an image** with respect to spatial coordinates (x and y in 2D). Mathematically, it is defined as the **sum of the second partial derivatives of the image intensity function**:
 
 $`\nabla^2 f(x, y) = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2}`$
 
