@@ -57,6 +57,15 @@ Apart from image formation, there's another term called **image sensing**. In th
 </p>
 </figure>
 
+**Example:** In the figure below, the left shows a grid of yellow pixels with one pixel singled out. The middle zooms into that pixel and reveals it is actually three tiny stripes (red, green, blue), each with its own 0-255 intensity (here 255, 255, 0). The right shows that your eye **blends** those stripes into the single yellow color you perceive, since the subpixels are too small to see individually.
+
+<figure>
+<p align="center">
+<img width="550" alt="RGB color model example" src="https://github.com/user-attachments/assets/b78474e8-540e-421e-a32f-d72da7ff5caa">
+<figcaption> <p align="center"></figcaption> </p>
+</p>
+</figure>
+
 ## Introduction to OpenCV
 
 OpenCV, short for **Open Source Computer Vision Library**, is an **open-source computer vision and machine learning software library**. It's designed to provide a **common infrastructure for computer vision applications** and to accelerate the development of **vision-based projects**. OpenCV offers the following utilities:
