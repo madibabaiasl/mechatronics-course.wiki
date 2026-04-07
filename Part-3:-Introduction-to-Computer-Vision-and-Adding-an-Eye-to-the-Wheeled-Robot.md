@@ -555,6 +555,18 @@ The network connection between the computer and Arduino is not required for this
 </p>
 </figure>
 
+**A little help to get you started:** The simplest way to bridge Python and Arduino is serial communication using the pyserial library (that you installed in Labsson 9). On the Python side, open the port with `serial.Serial('COM', 9600)` (replace COM with your Arduino's port) and send a single character command like 'L', 'R', 'F', or 'S' based on what your vision code detects (left, right, forward, stop). On the Arduino side (receiver), use `Serial.read()` inside `loop()` to read that character and call the corresponding motor function from Part 1. Make sure the baud rate matches on both sides, and close the Arduino Serial Monitor before running your Python script (only one program can use the port at a time).
+
+**Other ideas - ball tracking:** Instead of face detection, try making the robot follow a colored ball (for example, a bright red or green tennis ball). Color tracking is faster and more reliable than face detection on the ESP32 camera and gives a smoother demo. 
+
+**Note: Since you are using serial communication over a USB cable, your robot will be physically tethered to the computer, which limits how far it can move. For a quick proof-of-concept this is fine, you can just demonstrate that the robot turns and starts moving in the correct direction in response to what the camera sees, even if it cannot roam freely. If you want the robot to move around without a cable, here are a few options to consider:**
+
+- **WiFi through the ESP32 camera module on the robot.** Since you are already using the ESP32 to capture frames over WiFi (that is what urlopen('http://192.168.4.1/capture') is doing), you can have it also receive movement commands over the same WiFi connection. The idea is to add new endpoints to the ESP32 firmware, like /left, /right, /forward, and /stop, and have the ESP32 forward each received command to the Arduino through the TXD/RXD wires that already connect the two boards. On the Python side, you simply call urlopen('http://192.168.4.1/left') (and so on) right next to your existing capture line.
+
+- **Onboard computer (Raspberry Pi or similar)**. These is another solution as well. You can mount a small computer like a Raspberry Pi directly on the robot and run your Python vision code on it instead of on your laptop. The Pi then talks to the Arduino through a short USB cable that travels with the robot, so serial communication is still used, but the whole system is self-contained and mobile. This is the most powerful and flexible setup but also the most expensive, since it requires buying and configuring an extra computer.
+
+For this project, the WiFi option is the recommended one because your robot already has the ESP32 camera module on it, so no new hardware or pairing is needed and the same WiFi link handles both the video stream and the movement commands. If you do not have time to modify the ESP32 firmware, you can still earn the extra credit by demonstrating the wired serial version with the robot stationary, showing that it correctly responds to the ball's position even if it cannot drive toward it.
+
 ## Creating Value: Final Solution and Demonstration
 
 This is where everything comes together. Your robot now has calibrated motion (Part 1), autonomous obstacle avoidance (Part 2), and computer vision capabilities (Part 3). You also have the optional ability to bridge Python vision processing with Arduino motor control via serial communication.
@@ -571,6 +583,6 @@ The **presentation** guidelines are exactly like part 1 and 2, and this time you
 - Stakeholder feedback
 - Reflection on limitations and next steps
 
-The report guidelines, what to submit, and how the grade will be calculated are also like part 1 and 2.
+The report guidelines, what to submit, and how the grade will be calculated are also like part 1 and 2 + up to 10% extra if you do the optional part in the project.
 
 Good luck!
