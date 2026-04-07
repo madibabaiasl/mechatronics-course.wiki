@@ -417,7 +417,7 @@ This operation measures the **rate of change of intensity within the image**. Hi
 
 - **Edge Detection**. By calculating the Laplacian of an image, areas with significant intensity variations (i.e., edges) are highlighted. Edge pixels typically have **large positive** or **negative** Laplacian values, making them easy to detect.
 
-- **Image Enhancement**: In addition to edge detection, the Laplacian operator can be used for image enhancement tasks such as **sharpening**. By **adding the Laplacian of the image to the original image**, details and edges are emphasized, leading to a sharpened appearance.
+- In addition to edge detection, the Laplacian operator can be used for **image enhancement** tasks such as **sharpening**. By **adding the Laplacian of the image to the original image**, details and edges are emphasized, leading to a sharpened appearance.
 
 - **Implementation**: In practice, the Laplacian operator is applied using **convolution** with a **Laplacian kernel**, such as the 3x3 or 5x5 **Laplacian filter**. This kernel approximates the Laplacian operator by sampling the **second derivative** at discrete points in the image. For example, a simple 3x3 Laplacian kernel is:
 
