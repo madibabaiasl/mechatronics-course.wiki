@@ -116,7 +116,9 @@ The figure below shows a **3x3 region from an image**, showing the individual co
 </p>
 </figure>
 
-This figure shows how an image is stored as **data**, in a structure called a **tensor** (specifically a rank-3 tensor with shape 3×3×3: rows × columns × channels). A 3×3 image is represented as three stacked 3×3 grids, one for each color channel (red, green, blue), with each cell holding an intensity value normalized to 0-1 instead of 0–255. For example, the pixel at row 0, column 0 has R=0.392, G=0.169, B=0.306, and these three numbers are exactly the intensities that would be sent to that pixel's red, green, and blue subpixels on a screen.
+This figure shows how an image is stored as **data**, in a structure called a **tensor** (specifically a rank-3 tensor with shape 3×3×3: rows × columns × channels). A 3×3 image is represented as three stacked 3×3 grids, one for each color channel (red, green, blue), with each cell holding an intensity value normalized to 0-1 instead of 0–255 (By dividing each 0–255 intensity value by 255. That maps 0 to 0.0 and 255 to 1.0, with everything in between scaled proportionally. For example, 100/255 ≈ 0.392, which matches the R value of the top-left pixel in the figure). For example, the pixel at row 0, column 0 has R=0.392, G=0.169, B=0.306, and these three numbers are exactly the intensities that would be sent to that pixel's red, green, and blue subpixels on a screen.
+
+
 
 ### Resizing and scaling using OpenCV
 
