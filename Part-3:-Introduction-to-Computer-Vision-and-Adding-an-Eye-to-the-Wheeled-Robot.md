@@ -163,7 +163,7 @@ cv.imshow('Image', img) # Show the original image
 # 1. Let's change the color for a range of pixels (a rectangle on a character's face)
 # Note: Here, I'm covering the character's face by manually selecting face pixels
 img_face_mask = copy.deepcopy(img) # Make a deep copy of the original image
-img_face_mask[200:400, 200:350] = 0,255,0 # Change a range of pixels to green value
+img_face_mask[200:400, 200:350] = 0,255,0 # Change a range of pixels to green value. The numbers shows range of rows and range of columns.
 cv.imshow('Image_Face_Mask', img_face_mask) # Show the image with the green face rectangular mask
 
 # 2. Let's instead draw a bounding box on Image's face
