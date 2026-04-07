@@ -101,7 +101,7 @@ cv.imshow('Image', img) # Show the image in window, given the image variable tha
 cv.waitKey(0) # Keep showing the image till a key is pressed
 cv.destroyAllWindows() # Close all show windows
 ```
-This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file** (in this case I had a classic image in computer vision called 'Image.png' stored in my basics folder, you can change the name given your own photo). The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
+This code imports the OpenCV python library `cv2` and uses an alias `cv` in order to **make the name a bit shorter** (that's just for ease of use). We then **read the jpg/png file**. The code then shows the image on a separate window and keeps it **shown till the user presses any button to close it**.
 
 Now in order to see the size of the `img` variable in the code above do the following: You can use the `.shape` attribute to get the dimensions of the matrix. For example for the `img` matrix: `print(img.shape)` 
 
