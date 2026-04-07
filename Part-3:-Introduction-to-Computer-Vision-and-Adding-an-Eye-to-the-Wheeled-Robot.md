@@ -419,7 +419,7 @@ This operation measures the **rate of change of intensity within the image**. Hi
 
 - In addition to edge detection, the Laplacian operator can be used for **image enhancement** tasks such as **sharpening**. By **adding the Laplacian of the image to the original image**, details and edges are emphasized, leading to a sharpened appearance.
 
-- **Implementation**: In practice, the Laplacian operator is applied using **convolution** with a **Laplacian kernel**, such as the 3x3 or 5x5 **Laplacian filter**. This kernel approximates the Laplacian operator by sampling the **second derivative** at discrete points in the image. For example, a simple 3x3 Laplacian kernel is:
+- In practice, the Laplacian operator is applied using **convolution** with a **Laplacian kernel**, such as the 3x3 or 5x5 **Laplacian filter**. This kernel approximates the Laplacian operator by sampling the **second derivative** at discrete points in the image. For example, a simple 3x3 Laplacian kernel is:
 
 $`\begin{pmatrix}
 0 & 1 & 0\\
