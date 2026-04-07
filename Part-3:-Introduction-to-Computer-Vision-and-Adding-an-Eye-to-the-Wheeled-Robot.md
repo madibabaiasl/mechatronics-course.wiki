@@ -415,7 +415,7 @@ $`\nabla^2 f(x, y) = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\pa
 
 This operation measures the **rate of change of intensity within the image**. High positive values indicate regions of rapid increase in intensity (e.g., edges), while high negative values indicate regions of rapid decrease.
 
-- **Edge Detection**: By calculating the Laplacian of an image, areas with significant intensity variations (i.e., edges) are highlighted. Edge pixels typically have **large positive** or **negative** Laplacian values, making them easy to detect.
+- **Edge Detection**. By calculating the Laplacian of an image, areas with significant intensity variations (i.e., edges) are highlighted. Edge pixels typically have **large positive** or **negative** Laplacian values, making them easy to detect.
 
 - **Image Enhancement**: In addition to edge detection, the Laplacian operator can be used for image enhancement tasks such as **sharpening**. By **adding the Laplacian of the image to the original image**, details and edges are emphasized, leading to a sharpened appearance.
 
