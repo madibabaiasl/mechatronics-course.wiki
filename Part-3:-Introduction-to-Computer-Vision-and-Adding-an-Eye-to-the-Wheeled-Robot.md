@@ -582,6 +582,6 @@ The **presentation** guidelines are exactly like part 1 and 2, and this time you
 - Working demonstration of the solution (**25%**)
 - Reflection on limitations and next steps (**10%**)
 
-The report guidelines, what to submit, and how the grade will be calculated are also like part 1 and 2 + **up to 15% extra** if you do the optional part in the project.
+The report guidelines, what to submit, and how the grade will be calculated are also like part 1 and 2 + **up to 10% extra** + **5% for the creating value** if you do the optional part in the project.
 
 Good luck!
