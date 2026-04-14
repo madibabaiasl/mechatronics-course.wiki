@@ -571,7 +571,7 @@ For this project, the WiFi option is the recommended one because your robot alre
 
 This is where everything comes together. Your robot now has calibrated motion (Part 1), autonomous obstacle avoidance (Part 2), and computer vision capabilities (Part 3). You also have the optional ability to bridge Python vision processing with Arduino motor control via serial communication.
 
-**Your task:** Deliver a working proof-of-concept that demonstrates how your robot creates value for your identified stakeholders. You can scale down the problem so that your robot can solve it. 
+**Your task:** Deliver a concept that demonstrates how your robot creates value for your identified stakeholders. You can scale down the problem so that your robot can solve it. You do not have to implement it physically, but if you do so, you can get 5% more on your final score for this part. 
 
 ## Guidelines for the Part 3 report and presentation
 
