@@ -128,6 +128,8 @@ You **have already implemented the PID part** (easy-peasy right?), and now need 
 
 <!-- ![incremental_encoder_absolute_encoder](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/443b413c-f35d-43be-9d97-dfecc933924d) -->
 
+---
+
 **Absolute Encoder: Numerical Example**
 
 A 4-bit absolute encoder has 4 rings (like the animation above), so it can represent $`2^4 = 16`$ unique positions around one full rotation.
@@ -151,6 +153,8 @@ If the read head outputs **1100**, the shaft is at **270°**. Always. Even right
 
 A real 10-bit encoder would give $`2^{10} = 1024`$ positions, or $`0.35°`$ resolution.
 
+---
+
 **Incremental Encoder: Numerical Example**
 
 Say an incremental encoder has **1000 slots per revolution (PPR = 1000).**
@@ -169,6 +173,7 @@ But this only tells you how far it moved *from where it started*. If the shaft w
 
 $`\frac{1000 \text{ pulses}}{0.1 \text{ s}} \times \frac{1 \text{ rev}}{1000 \text{ pulses}} = 10 \text{ rev/s} = 600 \text{ RPM}`$
 
+---
 
 **The A and B Signals (Quadrature)**
 
