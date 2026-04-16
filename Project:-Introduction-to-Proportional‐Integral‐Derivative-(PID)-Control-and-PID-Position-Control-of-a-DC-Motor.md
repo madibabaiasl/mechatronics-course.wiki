@@ -149,12 +149,27 @@ So each binary code maps to a fixed angle:
 
 If the read head outputs **1100**, the shaft is at **270°**. Always. Even right after powering on.
 
-A real 10-bit encoder would give $`2^{10} = 1024`$ positions, or $`0.35°`$ resolution
+A real 10-bit encoder would give $`2^{10} = 1024`$ positions, or $`0.35°`$ resolution.
 
-The disc is a ring of identical slots. Two sensors (A and B) produce pulses as the slots pass by. The electronics count pulses to know how far the shaft moved, and they check which sensor pulsed first (A before B, or B before A) to know the direction. A third signal (Z) fires once per revolution and acts as the "home" marker.
+**Incremental Encoder: Numerical Example**
 
---
+Say an incremental encoder has **1000 slots per revolution (PPR = 1000).**
 
+Angular resolution per pulse:
+
+$`\frac{360°}{1000} = 0.36° \text{ per pulse}`$
+
+If the pulse counter reads **250** pulses after startup, the shaft has moved:
+
+$`250 \times 0.36° = 90°`$
+
+But this only tells you how far it moved *from where it started*. If the shaft was already at 45° when power came on, its actual position is $`45° + 90° = 135°`$, which the encoder cannot know until it sees the Z pulse (the once-per-revolution home marker) and resets its count to a known reference.
+
+**Speed** can also be computed by counting pulses over time. If 1000 pulses come in over 0.1 second:
+
+$`\frac{1000 \text{ pulses}}{0.1 \text{ s}} \times \frac{1 \text{ rev}}{1000 \text{ pulses}} = 10 \text{ rev/s} = 600 \text{ RPM}`$
+
+---
 
 One type of widely used incremental encoders is **optical encoders**. The components of **optical incremental encoders** could be listed as follows:
 - The **encoder disk** is a **rotating disk** with evenly spaced **slots** or **marks** around its circumference. As the shaft rotates, the slots pass through a light source and a photodetector, generating electrical pulses.
