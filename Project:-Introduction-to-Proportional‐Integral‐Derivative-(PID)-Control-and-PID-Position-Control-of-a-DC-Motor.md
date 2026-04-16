@@ -226,6 +226,8 @@ Here are the components and functionalities of a **Hall Effect encoder**:
 
 - **Output Signals.** Hall Effect encoders provide **two output signals**, typically known as **channels A and B** (like optical encoders). These signals are **phase-shifted**, usually by 90 degrees, to allow determination of both **the speed and direction of rotation**. The direction can be discerned by observing the order in which the signals change (similar to optical encoders again).
 
+<img width="660" height="600" alt="hall_effect_encoder" src="https://github.com/user-attachments/assets/67968584-982b-4bd1-91c7-6de9677127c1" />
+
 ***
 
 ## Implementing a PID position Controller for a DC Motor Using Arduino
