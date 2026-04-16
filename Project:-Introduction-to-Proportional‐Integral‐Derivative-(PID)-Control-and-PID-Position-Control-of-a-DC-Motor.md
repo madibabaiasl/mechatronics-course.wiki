@@ -272,10 +272,6 @@ To obtain true absolute position, the system must be **homed** at startup:
 
 This is why robotic arms, CNC machines, and 3D printers run a homing routine at startup, each axis moves until it hits a reference switch before the controller trusts any position reading.
 
----
-
-**Summary:** a Hall Effect encoder tracks position the same way you would track your location by counting footsteps. You always know how far you have walked from the door, but only if you remember where the door was.
-
 ***
 
 ## Implementing a PID position Controller for a DC Motor Using Arduino
