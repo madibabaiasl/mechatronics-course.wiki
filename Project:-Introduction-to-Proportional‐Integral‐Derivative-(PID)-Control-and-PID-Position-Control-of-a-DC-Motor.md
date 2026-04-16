@@ -517,13 +517,47 @@ To get more intuition to PID controller, watch the awesome videos by MATLAB belo
 
 https://www.youtube.com/playlist?list=PLn8PRpmsu08pQBgjxYFXSsODEF3Jqmm-y
 
-## Guidelines for the report
+## Guidelines for the Project 2 Report and Video Presentation
 
-Submit the following either via Canvas:
-- The complete code of the project
-- a video demonstration 
-- a written report showing the results for each part
+Since I am traveling, presentations for this project will be **pre-recorded videos** instead of live in-class presentations. Below is what each group needs to submit.
 
-Note: It will have a group presentation as well.
+### 1. Video Presentation (one per group)
 
-Good luck!
+Record a single video (roughly **10 minutes**) covering the same content you would have delivered live.
+
+**What the video must include:**
+- Introduce your group members and each person's contribution.
+- Walk through your slides explaining your PID implementation, encoder setup, and code.
+- **Discuss the impact of each gain** ($`k_p`$, $`k_i`$, $`k_d`$) on the system response, based on what you actually observed while tuning (not a textbook definition), and provide your plots as asked in the project tutorial above.
+- **Live demo of setpoint tracking:** motor reaching at least two different target positions (for example, 90° and 180°), with a disturbance test where you nudge the shaft by hand and watch it recover.
+- **Live demo of sinusoidal tracking:** motor following a sinusoidal reference signal. Discuss how well it tracks.
+- **Response plots** (position vs. time, reference vs. actual on the same axes) for both the setpoint and sinusoidal tests.
+
+### 2. Reflection Report (one per group)
+
+Submit a PDF covering:
+- Summary of what you built step by step, as asked in the project tutorial.
+- Challenges and how you solved them.
+- 
+
+### 3. Code Submission
+
+- Working, modular Arduino code with separate functions for encoder reading, PID, motor driving, and the main loop.
+
+### 4. Presentation Slides
+
+Submit the slide deck (PDF or PPTX) used in the recorded video.
+
+### 5. Feednack forms (should be submitted by each member separately, not as a common report)
+
+Each member should also submit electronic copies of [THIS FORM](https://docs.google.com/document/d/196lOnOAfiZI4jrIL2MSAWEvCU4KoO213DOiTWWyfxw0/edit?usp=sharing) **separately**. One copy should reflect your self-feedback, and the other one should reflect feedback to your lab partner. The final grade will be the average of two grades: your average grade for the presentation and report parts, and the average of your self-feedback score and the feedback of your lab partner about you. If you do not submit a score about yourself or your partner, that score will be considered zero and 100, respectively.
+
+### Submission Checklist
+
+- [ ] Video presentation (one per group)
+- [ ] Reflection report (PDF, one per group)
+- [ ] Working Arduino code
+- [ ] Presentation slides (PDF or PPTX)
+- [ ] Feedback forms
+
+Good luck, and have fun tuning!
