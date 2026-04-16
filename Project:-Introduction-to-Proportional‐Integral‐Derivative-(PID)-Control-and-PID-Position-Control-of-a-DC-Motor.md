@@ -126,7 +126,7 @@ You **have already implemented the PID part** (easy-peasy right?), and now need 
 
 <img width="660" height="600" alt="encoder_comparison" src="https://github.com/user-attachments/assets/e8d53406-f5c3-4330-aa4d-8e3fe784521f" />
 
-![incremental_encoder_absolute_encoder](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/443b413c-f35d-43be-9d97-dfecc933924d)
+<!-- ![incremental_encoder_absolute_encoder](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/443b413c-f35d-43be-9d97-dfecc933924d) -->
 
 One type of widely used incremental encoders is **optical encoders**. The components of **optical incremental encoders** could be listed as follows:
 - The **encoder disk** is a **rotating disk** with evenly spaced **slots** or **marks** around its circumference. As the shaft rotates, the slots pass through a light source and a photodetector, generating electrical pulses.
