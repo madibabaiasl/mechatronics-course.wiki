@@ -124,7 +124,7 @@ You **have already implemented the PID part** (easy-peasy right?), and now need 
 
 **Incremental encoders** are sensors used to **measure** the **rotational position**, **speed**, and **direction** of rotating machinery. Unlike **absolute encoders** that provide the **exact position of a shaft within a full rotation**, incremental encoders generate **pulses** or **counts** that indicate **changes in position relative to a reference point**. They are commonly used in applications such as motor control, robotics, and industrial automation.
 
-<img width="1320" height="770" alt="encoder_comparison" src="https://github.com/user-attachments/assets/2d9f90e1-1d7b-46f6-b91d-c21a89988f09" />
+<img width="1430" height="825" alt="encoder_comparison (1)" src="https://github.com/user-attachments/assets/7d8d935c-5f5f-4f73-91c1-011e2a591792" />
 
 ![incremental_encoder_absolute_encoder](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/443b413c-f35d-43be-9d97-dfecc933924d)
 
