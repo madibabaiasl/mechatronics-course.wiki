@@ -527,7 +527,7 @@ Record a single video (roughly **10 minutes**) covering the same content you wou
 
 **What the video must include:**
 - Introduce your group members and each person's contribution.
-- Walk through your slides explaining your PID implementation, encoder setup, and code.
+- Walk through your slides explaining your PID implementation, encoder setup, and code as requested in the project tutorial above.
 - **Discuss the impact of each gain** ($`k_p`$, $`k_i`$, $`k_d`$) on the system response, based on what you actually observed while tuning (not a textbook definition), and provide your plots as asked in the project tutorial above.
 - **Live demo of setpoint tracking:** motor reaching at least two different target positions (for example, 90° and 180°), with a disturbance test where you nudge the shaft by hand and watch it recover.
 - **Live demo of sinusoidal tracking:** motor following a sinusoidal reference signal. Discuss how well it tracks.
