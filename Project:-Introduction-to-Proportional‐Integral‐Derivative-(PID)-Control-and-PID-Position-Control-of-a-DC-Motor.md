@@ -169,6 +169,20 @@ But this only tells you how far it moved *from where it started*. If the shaft w
 
 $`\frac{1000 \text{ pulses}}{0.1 \text{ s}} \times \frac{1 \text{ rev}}{1000 \text{ pulses}} = 10 \text{ rev/s} = 600 \text{ RPM}`$
 
+
+**The A and B Signals (Quadrature)**
+
+An incremental encoder has **two sensors**, called **channel A** and **channel B**, placed slightly apart around the disc. As the slotted disc spins, each sensor produces its own square-wave pulse train, but the two waves are shifted by **90° out of phase** with each other. This phase-shifted pair is called **quadrature**.
+
+This 90° offset is what lets the encoder detect **direction**:
+
+- If **A rises before B**, the shaft is turning one way (say, clockwise).
+- If **B rises before A**, the shaft is turning the other way (counter-clockwise).
+
+Without the second channel, you could count pulses, but you would have no idea which way the shaft moved.
+
+The two channels also allow **higher resolution**. By detecting every edge (rising and falling) on both A and B, the electronics can register **4 counts per slot** instead of 1. This is called **4x decoding**, and it multiplies the encoder's effective resolution by four without changing the physical disc.
+
 ---
 
 One type of widely used incremental encoders is **optical encoders**. The components of **optical incremental encoders** could be listed as follows:
