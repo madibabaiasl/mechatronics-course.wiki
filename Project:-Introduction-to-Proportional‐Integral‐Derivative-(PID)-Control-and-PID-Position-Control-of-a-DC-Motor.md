@@ -128,6 +128,34 @@ You **have already implemented the PID part** (easy-peasy right?), and now need 
 
 <!-- ![incremental_encoder_absolute_encoder](https://github.com/madibabaiasl/mechatronics-course/assets/118206851/443b413c-f35d-43be-9d97-dfecc933924d) -->
 
+**Absolute Encoder: Numerical Example**
+
+A 4-bit absolute encoder has 4 rings (like the animation above), so it can represent $`2^4 = 16`$ unique positions around one full rotation.
+
+Angular resolution (smallest step it can detect):
+
+$`\frac{360°}{16} = 22.5° \text{ per step}`$
+
+So each binary code maps to a fixed angle:
+
+| Position | Binary Code | Angle    |
+|----------|-------------|----------|
+| 0        | 0000        | 0°       |
+| 1        | 0001        | 22.5°    |
+| 2        | 0010        | 45°      |
+| ...      | ...         | ...      |
+| 12       | 1100        | 270°     |
+| 15       | 1111        | 337.5°   |
+
+If the read head outputs **1100**, the shaft is at **270°**. Always. Even right after powering on.
+
+A real 10-bit encoder would give $`2^{10} = 1024`$ positions, or $`0.35°`$ resolution
+
+The disc is a ring of identical slots. Two sensors (A and B) produce pulses as the slots pass by. The electronics count pulses to know how far the shaft moved, and they check which sensor pulsed first (A before B, or B before A) to know the direction. A third signal (Z) fires once per revolution and acts as the "home" marker.
+
+--
+
+
 One type of widely used incremental encoders is **optical encoders**. The components of **optical incremental encoders** could be listed as follows:
 - The **encoder disk** is a **rotating disk** with evenly spaced **slots** or **marks** around its circumference. As the shaft rotates, the slots pass through a light source and a photodetector, generating electrical pulses.
 - Incremental encoders typically use an optical mechanism consisting of a light-emitting diode (LED) as the **light source** and a **photodetector** (such as a phototransistor or photodiode) to detect changes in light intensity caused by the passing slots on the encoder disk.
