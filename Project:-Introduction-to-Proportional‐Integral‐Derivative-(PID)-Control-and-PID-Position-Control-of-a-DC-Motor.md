@@ -228,6 +228,53 @@ Here are the components and functionalities of a **Hall Effect encoder**:
 
 <img width="660" height="600" alt="hall_effect_encoder" src="https://github.com/user-attachments/assets/67968584-982b-4bd1-91c7-6de9677127c1" />
 
+**How Does a Hall Effect Encoder Understand Position?**
+
+A Hall Effect encoder does **not** know its absolute position. It only knows how much the shaft has moved since counting began. Here is how position is built up, step by step.
+
+- Step 1: Count the Pulses
+
+Every time a North pole passes sensor A, the A signal goes from LOW to HIGH (a rising edge). The microcontroller counts these edges. Each edge means the shaft has rotated by a known fixed amount.
+
+**Example:** if the disc has 4 pole pairs, then one full revolution produces 4 rising edges on channel A:
+
+$`\text{angle per edge} = \frac{360°}{4} = 90°`$
+
+A typical hobby Hall encoder with gearing and 4x decoding might give 48 counts per revolution, so each count is:
+
+$`\frac{360°}{48} = 7.5° \text{ per count}`$
+
+- Step 2: Use A and B to Determine Direction
+
+Counting alone cannot tell forward from backward. The microcontroller also checks the **state of B at the moment A changes**:
+
+-- When A rises and B is **LOW** → counter **increments** (one direction)
+-- When A rises and B is **HIGH** → counter **decrements** (other direction)
+
+This same rule applies at every edge of A and B, which is the basis of 4x decoding.
+
+- Step 3: Calculate Position From the Count
+
+$`\text{position} = (\text{count}) \times (\text{degrees per count})`$
+
+If the count reads 20 and each count is 7.5°, the shaft has moved $`20 \times 7.5° = 150°`$ from its starting point.
+
+**The Catch: "From Where it Started"**
+
+The encoder only tracks **relative** motion. When the microcontroller powers on, the counter starts at zero, and whatever physical angle the shaft is at gets treated as "zero."
+
+To obtain true absolute position, the system must be **homed** at startup:
+
+1. Drive the motor slowly until a reference is triggered (a limit switch, mechanical stop, or index pulse)
+2. Reset the counter to a known value at that moment
+3. All subsequent counts now reflect real position relative to the home point
+
+This is why robotic arms, CNC machines, and 3D printers run a homing routine at startup, each axis moves until it hits a reference switch before the controller trusts any position reading.
+
+---
+
+**Summary:** a Hall Effect encoder tracks position the same way you would track your location by counting footsteps. You always know how far you have walked from the door, but only if you remember where the door was.
+
 ***
 
 ## Implementing a PID position Controller for a DC Motor Using Arduino
