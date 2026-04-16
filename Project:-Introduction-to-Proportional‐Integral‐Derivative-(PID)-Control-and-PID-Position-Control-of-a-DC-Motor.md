@@ -248,8 +248,9 @@ $`\frac{360°}{48} = 7.5° \text{ per count}`$
 
 Counting alone cannot tell forward from backward. The microcontroller also checks the **state of B at the moment A changes**:
 
--- When A rises and B is **LOW** → counter **increments** (one direction)
--- When A rises and B is **HIGH** → counter **decrements** (other direction)
+a) When A rises and B is **LOW** → counter **increments** (one direction)
+
+b) When A rises and B is **HIGH** → counter **decrements** (other direction)
 
 This same rule applies at every edge of A and B, which is the basis of 4x decoding.
 
