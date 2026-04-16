@@ -538,7 +538,6 @@ Record a single video (roughly **10 minutes**) covering the same content you wou
 Submit a PDF covering:
 - Summary of what you built step by step, as asked in the project tutorial.
 - Challenges and how you solved them.
-- 
 
 ### 3. Code Submission
 
